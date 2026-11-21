@@ -11,6 +11,7 @@
   - Web tra cứu 7 tab: Tình huống của tôi, Đội hình mạnh, Tướng, Tộc hệ, Trang bị, Lõi, Mẹo nhanh.
   - Skill tư vấn `tft-tu-van` (đọc ảnh chụp game).
   - Lần 2: nút Copy mã đội hình; khung "Đội đang nhắm" (mức khớp, việc nên làm, đồ cần, lõi hợp).
+  - Lần 10: đã push. 📒 Đội tự ghi: `web/guides.js` (sửa tay, `window.TFT_GUIDES`) → `GUIDE_COMPS` trong `web/app.js` đổi sang dạng đội MetaTFT (id `g:<id>`, tier `G`, `levellingVi` "📒 Tự ghi", không có avg / path / counters; đồ chủ lực lấy theo `unitItems`), thêm vào cuối `D.comps`. Hiện đầu tab Đội hình mạnh, Nhắm được (khung 📝 Cách chơi + bàn xếp vị trí), Nhắc việc mở khoá dùng chung. Bài đầu: Ngoại Đạo + Graves (Nâng Tầm TFT).
   - Lần 9: đã push.
     - Đọc màn hình bằng OCR của Windows (không cần Claude): bấm đúp `Doc-man-hinh.bat` → `scripts/ocr-live.ps1` cứ 2 giây chụp cửa sổ game (process `League of Legends` đang ở trên cùng), đọc vòng / cấp + XP / vàng / máu / 5 tướng cửa hàng / tộc hệ / tên + máu các nhà, ghi `web/live-ocr.js` khi có thay đổi (~0,8 giây mỗi lần đọc). Web: `applyOcr` (cập nhật ô số, đặt tên Nhà 1–7 + máu `o.hp`), khung 🛒 Cửa hàng (`shopCardHtml`: ✓ đã có, ★ trong đội nhắm / gợi ý số 1, ⚔ nhà khác giữ), so tên gần đúng `fuzzyPick` / `lev`.
     - Vùng đọc tính theo khung 1920x1080, tự co giãn (chỉ đúng màn 16:9). Chỉnh vùng: `-Image <ảnh> -Dump` in chữ thô từng vùng. Số nhỏ đọc bằng đen trắng + chữ mồi "Gold" (`Read-Number`). Máy chỉ có OCR tiếng Anh nên tên tộc hệ hay sai dấu / sót (vd Vệ Sĩ).
@@ -43,6 +44,7 @@
 - **File sửa thẳng:**
   - `scripts/update-data.mjs`: tải và rút gọn dữ liệu, dịch thẻ số trong mô tả.
   - `web/index.html`, `web/app.js` (phần tính toán ở đầu file, phần hiển thị theo từng tab), `web/style.css` (biến màu ở `:root`).
+  - `web/guides.js`: đội tự ghi từ bài hướng dẫn (cách thêm: skill `tft-tu-van`, mục Lưu bài hướng dẫn).
   - `.claude/skills/tft-tu-van/SKILL.md`.
 - **Nguồn dữ liệu (MetaTFT, không chính thức):**
   - `data.metatft.com/lookups/TFTSet19_latest_{en_us|vi_vn}.json`: tướng, tộc hệ, đồ, lõi.
@@ -59,6 +61,7 @@
 - **Lệnh quen của người dùng:**
   - "cập nhật dữ liệu" = chạy `node scripts/update-data.mjs` (đã được đồng ý sẵn, không cần hỏi lại).
   - Dán ảnh game / hỏi về TFT = tư vấn theo skill `tft-tu-van`, trả lời luôn.
+  - Dán bài đội hình + "note thêm bài này" = thêm vào `web/guides.js` (đã được đồng ý sẵn: chỉ ghi chữ, không lưu ảnh của người khác).
   - Trong ván: người dùng tự bấm đúp `Doc-man-hinh.bat` (đọc màn hình OCR), không cần chat.
   - "bắt đầu chơi" / "dừng chơi" = bật / tắt chế độ Claude đọc ảnh Win+PrtScn (chậm, dùng khi muốn hỏi sâu; skill `tft-tu-van`), làm luôn.
 

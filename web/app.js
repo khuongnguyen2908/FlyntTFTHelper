@@ -16,6 +16,24 @@ const RECIPE = new Map(); // "a|b" (đã sắp xếp) -> item
 D.items.filter(i => i.from.length === 2 && ['craftable', 'emblem', 'support'].includes(i.kind))
   .forEach(i => RECIPE.set([...i.from].sort().join('|'), i));
 const unitTraits = u => u.traits.map(id => T.get(id)).filter(Boolean);
+// Đội tự ghi (web/guides.js) đổi sang dạng giống đội MetaTFT, thêm vào cuối D.comps (không có số liệu hạng).
+// Đồ của chủ lực / tank lấy theo số liệu tướng (unitItems).
+const GUIDE_COMPS = (window.TFT_GUIDES || []).map(g => {
+  const units = (g.units || []).filter(u => U.has(u));
+  const buildOf = u => { const x = D.unitItems[u]; return x ? (x.builds?.[0]?.items || x.items.slice(0, 3).map(i => i.id)) : []; };
+  return {
+    id: 'g:' + g.id, guide: g, name: g.name, units,
+    carries: (g.carries || []).filter(u => U.has(u)),
+    traits: activeTraits(units).filter(x => x.on).map(x => ({ id: x.id })),
+    builds: [...(g.carries || []), ...(g.tanks || [])].filter(u => U.has(u)).map(u => ({ unit: u, items: buildOf(u), avg: null, count: null })),
+    topItems: [], count: 0, avg: null, share: null, tier: 'G',
+    levelling: g.levelling || '', levellingVi: '📒 Tự ghi',
+    extraUnits: (g.extraUnits || []).filter(u => U.has(u)),
+    path: {}, counters: [], selfMirror: null,
+    positions: g.positions ? Object.fromEntries(Object.entries(g.positions).map(([u, cell]) => [u, [{ cell, n: 1 }]])) : null,
+  };
+});
+D.comps.push(...GUIDE_COMPS);
 const COMP_BY_ID = new Map(D.comps.map(c => [c.id, c]));
 const LEVELS = [...new Set(D.comps.map(c => c.levellingVi))];
 const COSTS = [...new Set(D.units.map(u => u.cost))].sort((a, b) => a - b);
@@ -88,6 +106,15 @@ function compUnitsRow(c, opt = {}) {
     const b = c.builds.find(x => x.unit === u);
     return unitCell(u, b ? b.items : [], { carry: !!b, owned: mine?.has(u), contested: cont?.has(u), dim: opt.dimMissing && !mine?.has(u) });
   }).join('')}</div>`;
+}
+// Viên hạng TB; đội tự ghi (📒) không có số liệu nên hiện nhãn Tự ghi.
+const avgPill = c => c.guide ? '' : `<span class="pill">hạng TB <b>${fmt(c.avg)}</b></span>`;
+const GUIDE_PILL = '<span class="pill guide">📒 Tự ghi</span>';
+const mdBold = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+function guideStepsHtml(g) {
+  return `<div class="gsteps">${(g.steps || []).map(st => `<div class="gstep"><div class="sub-title">${esc(st.title)}</div>
+    <ul class="lines">${(st.lines || []).map(l => `<li><span class="ic">›</span><span>${mdBold(l)}</span></li>`).join('')}</ul></div>`).join('')}</div>
+    <div class="hint-inline">📒 Nguồn: ${esc(g.source || 'tự ghi')}${g.added ? ' · lưu ' + esc(g.added) : ''}</div>`;
 }
 const chipsHtml = (opts, cur, extraCls = () => '') =>
   opts.map(([v, label]) => `<span class="chip ${String(v) === String(cur) ? 'on' : ''} ${extraCls(v)}" data-v="${esc(v)}">${label}</span>`).join('');
@@ -433,7 +460,7 @@ function suggCard(r, opt = {}) {
   return `<div class="card sugg">
     <span class="tier ${esc(c.tier)}">${esc(c.tier)}</span>
     <div class="info">
-      <div class="name">${esc(c.name)} <span class="pill">${esc(c.levellingVi)}</span> <span class="pill">hạng TB <b>${fmt(c.avg)}</b></span></div>
+      <div class="name">${esc(c.name)} <span class="pill">${esc(c.levellingVi)}</span> ${avgPill(c)}</div>
       ${a && !a.empty ? `<div class="mini"><div class="mbar ${a.verdict[0]}"><i style="width:${a.match}%"></i></div><span class="verdict ${a.verdict[0]}" style="font-size:12.5px">${a.match}%</span><span class="why">${r.why.join(' · ')}</span></div>` : ''}
       ${compUnitsRow(c, { mine, cont, dimMissing: a && !a.empty })}
     </div>
@@ -566,7 +593,7 @@ function renderTargetView(c) {
 
   return `<div class="card hero" id="target-hero">
       <div class="hero-h"><span class="tier ${esc(c.tier)}">${esc(c.tier)}</span><span class="name">🎯 ${esc(c.name)}</span>
-        <span class="pill">${esc(c.levellingVi)}</span><span class="pill">hạng TB <b>${fmt(c.avg)}</b></span><span class="spacer"></span>
+        <span class="pill">${esc(c.levellingVi)}</span>${avgPill(c)}<span class="spacer"></span>
         <button class="btn" data-copy="comp:${esc(c.id)}">📋 Copy mã</button>
         <button class="icon-btn" data-comp-detail="${esc(c.id)}" data-tip-text="Xem chi tiết">ⓘ</button>
         <button class="icon-btn" data-untarget="1" data-tip-text="Bỏ nhắm">✕</button></div>
@@ -576,6 +603,8 @@ function renderTargetView(c) {
       ${compUnitsRow(c, { mine: a.mine, cont: a.cont, dimMissing: !a.empty })}
       <div style="margin-top:8px">${traitGoal}</div>
     </div>
+    ${c.guide ? `<div class="card guide"><div class="card-title">📝 Cách chơi <span class="hint-inline">${esc(c.levelling)}</span></div>${guideStepsHtml(c.guide)}
+      ${c.positions ? `<div class="sub-title">📍 Xếp vị trí</div>${hexBoardHtml(c, c.units, a.mine)}` : ''}</div>` : ''}
     ${lobbyCard(c)}
     ${levelPathCard(c, a.mine)}
     <div class="cards2">
@@ -1011,7 +1040,8 @@ function compCard(c) {
       <span class="pill">${esc(c.levellingVi)}</span><span class="spacer"></span>
       <button class="icon-btn target" data-set-target="${esc(c.id)}">🎯 Nhắm</button>${copyBtn('comp:' + c.id)}
       <button class="icon-btn" data-comp-detail="${esc(c.id)}" data-tip-text="Xem chi tiết">ⓘ</button></div>
-    <div class="icons" style="margin-top:6px"><span class="pill">hạng TB <b>${fmt(c.avg)}</b></span><span class="pill">${(c.count || 0).toLocaleString('vi-VN')} trận</span><span class="pill">tỉ lệ chơi <b>${pct(c.share)}</b></span></div>
+    ${c.guide ? `<div class="icons" style="margin-top:6px">${GUIDE_PILL}<span class="pill">${esc(c.levelling)}</span><span class="muted" style="font-size:12px">${esc(c.guide.source || '')}</span></div>`
+      : `<div class="icons" style="margin-top:6px"><span class="pill">hạng TB <b>${fmt(c.avg)}</b></span><span class="pill">${(c.count || 0).toLocaleString('vi-VN')} trận</span><span class="pill">tỉ lệ chơi <b>${pct(c.share)}</b></span></div>`}
     ${compUnitsRow(c)}
     <div>${traitChipsFor(c.units, true)}</div>
   </div>`;
@@ -1022,15 +1052,18 @@ function renderComps() {
   const list = D.comps.filter(c => (!ui.compLevel || c.levellingVi === ui.compLevel) && (!q || norm(c.name).includes(q) ||
     c.units.some(u => norm(U.get(u)?.name).includes(q) || norm(U.get(u)?.nameEn).includes(q)) ||
     c.traits.some(t => norm(T.get(t.id)?.name).includes(q) || norm(T.get(t.id)?.nameEn).includes(q))));
-  $('#comps-note').innerHTML = `ⓘ Số liệu ${esc(D.meta.compsQueue)} (${esc(D.meta.compsSet)}), ${(D.meta.compsGames || 0).toLocaleString('vi-VN')} lượt chơi. Bậc S–D theo hạng trung bình (thấp = tốt). Ở PBE số liệu còn dao động.`;
-  $('#comp-list').innerHTML = list.map(compCard).join('') || '<p class="muted">Không có đội nào khớp.</p>';
+  $('#comps-note').innerHTML = `ⓘ Số liệu ${esc(D.meta.compsQueue)} (${esc(D.meta.compsSet)}), ${(D.meta.compsGames || 0).toLocaleString('vi-VN')} lượt chơi. Bậc S–D theo hạng trung bình (thấp = tốt). Ở PBE số liệu còn dao động.${GUIDE_COMPS.length ? ` 📒 = đội tự ghi từ bài hướng dẫn (${GUIDE_COMPS.length}), không có số liệu.` : ''}`;
+  const sorted = [...list.filter(c => c.guide), ...list.filter(c => !c.guide)];
+  $('#comp-list').innerHTML = sorted.map(compCard).join('') || '<p class="muted">Không có đội nào khớp.</p>';
 }
 function compDetail(id) {
   const c = D.comps.find(x => x.id === id); if (!c) return;
   openDrawer(`<div class="hero-h"><span class="tier ${esc(c.tier)}">${esc(c.tier)}</span><h2>${esc(c.name)}</h2></div>
-    <div class="icons" style="margin:8px 0"><span class="pill">${esc(c.levellingVi)}</span><span class="pill">hạng TB <b>${fmt(c.avg)}</b></span><span class="pill">${(c.count || 0).toLocaleString('vi-VN')} trận</span><span class="pill">tỉ lệ chơi ${pct(c.share)}</span></div>
+    ${c.guide ? `<div class="icons" style="margin:8px 0">${GUIDE_PILL}<span class="pill">${esc(c.levelling)}</span></div>`
+      : `<div class="icons" style="margin:8px 0"><span class="pill">${esc(c.levellingVi)}</span><span class="pill">hạng TB <b>${fmt(c.avg)}</b></span><span class="pill">${(c.count || 0).toLocaleString('vi-VN')} trận</span><span class="pill">tỉ lệ chơi ${pct(c.share)}</span></div>`}
     <div class="icons"><button class="btn primary big" data-set-target="${esc(c.id)}">🎯 Nhắm đội này</button><button class="btn big" data-copy="comp:${esc(c.id)}">📋 Copy mã</button></div>
     <h3>Đội hình</h3>${compUnitsRow(c)}<div style="margin-top:6px">${traitChipsFor(c.units, true)}</div>
+    ${c.guide ? `<h3>📝 Cách chơi</h3>${guideStepsHtml(c.guide)}` : ''}
     ${pathLevels(c).length ? `<h3>🪜 Lộ trình theo cấp</h3>${pathLevels(c).map(L => {
       const lv = c.path[L];
       return `<div class="plevel"><div class="sub-title">Cấp ${L}${lv.stage ? ` · thường ở vòng <b>${esc(lv.stage)}</b>` : ''}</div>
@@ -1049,8 +1082,8 @@ function compDetail(id) {
         ${weak.length ? `<div class="sub-title bad">Yếu khi gặp</div>${weak.map(row).join('')}` : ''}
         ${similar.length || c.selfMirror != null ? `<div class="sub-title">Hay bị tranh tướng với</div>${c.selfMirror != null ? `<div class="build-row"><span>Chính đội này (2 nhà cùng chơi)</span><span class="pill bad">${signed(c.selfMirror)} hạng</span></div>` : ''}${similar.map(row).join('')}` : ''}`;
     })() : ''}
-    <h3>Lên đồ chủ lực</h3>${c.builds.map(b => `<div class="build-row"><span class="who">${uIcon(b.unit, { size: 'sm' })}${esc(uname(b.unit))}</span>${b.items.map(x => iIcon(x, 'md')).join('')}<span class="muted" style="font-size:12px">hạng TB ${fmt(b.avg)} · ${b.count} trận</span></div>`).join('')}
-    <h3>Đồ hay dùng trong đội</h3><div class="icons">${c.topItems.map(x => iIcon(x, 'md')).join('')}</div>
+    <h3>Lên đồ chủ lực${c.guide ? ' <span class="hint-inline">gợi ý theo số liệu từng tướng (MetaTFT), không phải từ bài</span>' : ''}</h3>${c.builds.map(b => `<div class="build-row"><span class="who">${uIcon(b.unit, { size: 'sm' })}${esc(uname(b.unit))}</span>${b.items.map(x => iIcon(x, 'md')).join('')}${b.avg != null ? `<span class="muted" style="font-size:12px">hạng TB ${fmt(b.avg)} · ${b.count} trận</span>` : ''}</div>`).join('')}
+    ${c.topItems.length ? `<h3>Đồ hay dùng trong đội</h3><div class="icons">${c.topItems.map(x => iIcon(x, 'md')).join('')}</div>` : ''}
     ${c.extraUnits.length ? `<h3>Thêm khi lên cấp</h3><div class="icons">${c.extraUnits.map(u => uIcon(u, { size: 'sm' })).join('')}</div>` : ''}`);
 }
 

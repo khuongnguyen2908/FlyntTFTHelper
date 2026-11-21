@@ -151,6 +151,12 @@ main { padding: 14px 18px 20px; }
 .tier.S { background: linear-gradient(180deg, #ff9a8b, #ff6a5a); } .tier.A { background: linear-gradient(180deg, #ffd27a, #f0a93a); }
 .tier.B { background: linear-gradient(180deg, #f3ee8a, #d6cf4a); } .tier.C { background: linear-gradient(180deg, #a6e3a6, #6fc06f); }
 .tier.D { background: linear-gradient(180deg, #a7c8f0, #6f9fd8); } .tier.\? { background: #4a5266; color: #ddd; }
+.tier.G { background: linear-gradient(180deg, #8fe8df, #0ac8b9); font-size: 0; } .tier.G::before { content: '📒'; font-size: 15px; }
+.tier.sm.G::before { font-size: 12px; }
+.pill.guide { border-color: var(--hex); color: var(--hex); }
+.guide { border-color: var(--hex); }
+.gsteps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 4px 14px; }
+.gstep .lines { margin: 2px 0 4px; }
 .tier.sm { width: 22px; height: 22px; font-size: 12px; border-radius: 6px; }
 .pill { display: inline-flex; align-items: center; gap: 4px; background: var(--panel2); border: 1px solid var(--line); border-radius: 20px; padding: 2px 9px; font-size: 12px; color: var(--muted); white-space: nowrap; }
 .pill b { color: var(--text); }
