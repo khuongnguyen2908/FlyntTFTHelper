@@ -13,7 +13,7 @@
    "2-1"
   ],
   "traits": [],
-  "desc": "Nhận 22 Vàng. Nâng cấp tiếp theo của bạn bị giảm 1 bậc.",
+  "desc": "Nhận 24 Vàng. Nâng cấp tiếp theo của bạn bị giảm 1 bậc.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_advancedloan.png"
  },
  {
@@ -39,12 +39,14 @@
   "nameEn": "Aim High",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "items"
+  ],
   "rounds": [
    "4-2"
   ],
   "traits": [],
-  "desc": "The first 2 times you purchase a unique unlockable 5-cost champion, gain a recommended item for them.",
+  "desc": "2 lần đầu tiên bạn mua 1 tướng 5 vàng có thể mở khóa riêng biệt, nhận 1 trang bị khuyên dùng cho tướng đó.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_aimhigh.png"
  },
  {
@@ -53,7 +55,10 @@
   "nameEn": "All That Shimmers",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "items",
+   "econ"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -67,7 +72,10 @@
   "nameEn": "All That Shimmers+",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "items",
+   "econ"
+  ],
   "rounds": [
    "3-2"
   ],
@@ -98,7 +106,10 @@
   "nameEn": "Armed and Generous",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat",
+   "items"
+  ],
   "rounds": [
    "2-1",
    "3-2",
@@ -114,7 +125,10 @@
   "nameEn": "Armor Stand",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat",
+   "items"
+  ],
   "rounds": [
    "2-1",
    "3-2"
@@ -193,18 +207,38 @@
  },
  {
   "id": "DA_BattleOfTheBands",
-  "name": "Battle of the Bands",
+  "name": "Ban Nhạc Đại Chiến",
   "nameEn": "Battle of the Bands",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat",
+   "trait"
+  ],
   "rounds": [
    "3-2",
    "4-2"
   ],
   "traits": [],
-  "desc": "If you have 2 or more active Bands, your team gains 18% Attack Damage and Ability Power.",
+  "desc": "Nếu bạn có 2 Ban Nhạc đang kích hoạt trở lên, đội của bạn nhận 18% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_battleofthebands.png"
+ },
+ {
+  "id": "DA_BigGrabBag",
+  "name": "Túi Đồ Cỡ Đại",
+  "nameEn": "Big Grab Bag",
+  "rarity": "Gold",
+  "type": "regular",
+  "tags": [
+   "items"
+  ],
+  "rounds": [
+   "3-2",
+   "4-2"
+  ],
+  "traits": [],
+  "desc": "Nhận 3 trang bị thành phần ngẫu nhiên, 2 vàng và 1 Búa Rèn.",
+  "icon": "https://cdn.metatft.com/file/metatft/augments/da_biggrabbag.png"
  },
  {
   "id": "DA_BirthdayPresent",
@@ -225,16 +259,18 @@
  },
  {
   "id": "DA_VIPAccess",
-  "name": "Blind Box",
+  "name": "Hộp Mù",
   "nameEn": "Blind Box",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "misc"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [],
-  "desc": "Gain a random Gold Augment, but lose 5 gold.",
+  "desc": "Nhận 1 Nâng Cấp Vàng ngẫu nhiên, nhưng mất 5 vàng.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_vipaccess.png"
  },
  {
@@ -243,7 +279,9 @@
   "nameEn": "Blind Box II",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "misc"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -257,7 +295,9 @@
   "nameEn": "Blind Box II",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "misc"
+  ],
   "rounds": [
    "3-2"
   ],
@@ -271,7 +311,9 @@
   "nameEn": "Blind Box",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "misc"
+  ],
   "rounds": [
    "3-2"
   ],
@@ -281,16 +323,18 @@
  },
  {
   "id": "DA_VIPAccessPlusPlus",
-  "name": "Blind Box",
+  "name": "Hộp Mù",
   "nameEn": "Blind Box",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "misc"
+  ],
   "rounds": [
    "4-2"
   ],
   "traits": [],
-  "desc": "Nhận 1 Nâng Cấp Vàng ngẫu nhiên, nhưng mất 11 vàng.",
+  "desc": "Nhận 1 Nâng Cấp Vàng ngẫu nhiên, nhưng mất 14 vàng.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_vipaccessplusplus.png"
  },
  {
@@ -322,7 +366,7 @@
    "2-1"
   ],
   "traits": [],
-  "desc": "Bất cứ khi nào bạn mở hộp vật phẩm, bạn có 25% cơ hội nhận được 1 hộp vật phẩm xám. Nhận 1 hộp vật phẩm xám.",
+  "desc": "Bất cứ khi nào bạn mở hộp vật phẩm, bạn có 35% cơ hội nhận được 1 hộp vật phẩm xám. Nhận 1 hộp vật phẩm xám.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_bonusgift.png"
  },
  {
@@ -338,7 +382,7 @@
    "3-2"
   ],
   "traits": [],
-  "desc": "Bất cứ khi nào bạn mở hộp vật phẩm, bạn có 25% cơ hội nhận được 1 hộp vật phẩm xám. Nhận 2 hộp vật phẩm xám.",
+  "desc": "Bất cứ khi nào bạn mở hộp vật phẩm, bạn có 35% cơ hội nhận được 1 hộp vật phẩm xám. Nhận 2 hộp vật phẩm xám.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_bonusgiftplus.png"
  },
  {
@@ -347,7 +391,9 @@
   "nameEn": "Booster Box",
   "rarity": "Prismatic",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -417,7 +463,7 @@
    "4-2"
   ],
   "traits": [],
-  "desc": "Đội của bạn nhận 30 Máu với mỗi tướng bắt đầu giao tranh ở hàng đầu.",
+  "desc": "Đội của bạn nhận 30 Máu với mỗi đồng minh bắt đầu giao tranh ở 2 hàng đầu.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_boxinglessons.png"
  },
  {
@@ -456,7 +502,7 @@
  },
  {
   "id": "DA_BronzeForLifeI",
-  "name": "Tất Tay Bậc Đồng I",
+  "name": "Tất Tay Bậc Đồng",
   "nameEn": "Bronze For Life",
   "rarity": "Gold",
   "type": "regular",
@@ -506,25 +552,29 @@
  },
  {
   "id": "DA_BundleOShrooms",
-  "name": "Bundle o' Shrooms",
+  "name": "Bó Nấm",
   "nameEn": "Bundle o' Shrooms II",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [],
-  "desc": "Nhận 6 nấm, mỗi cây cho 1 lượt đổi, 2 XP hoặc 3 Máu Linh Thú.\r\n\r\nNấm có một tỉ lệ nhỏ trở nên KHỔNG LỒ và cho gấp đôi chiến lợi phẩm.",
+  "desc": "Nhận 11 nấm, mỗi cây cho 1 lượt đổi, 2 XP hoặc 3 Máu Linh Thú.\r\n\r\nNấm có một tỉ lệ nhỏ trở nên KHỔNG LỒ và cho gấp đôi chiến lợi phẩm.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_bundleoshrooms.png"
  },
  {
   "id": "DA_BundleOShrooms",
-  "name": "Bundle o' Shrooms",
+  "name": "Bó Nấm",
   "nameEn": "Bundle o' Shrooms",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -566,7 +616,7 @@
  },
  {
   "id": "DA_CapitalGainsI",
-  "name": "Tăng Vốn I",
+  "name": "Tăng Vốn",
   "nameEn": "Capital Gains",
   "rarity": "Silver",
   "type": "regular",
@@ -602,7 +652,10 @@
   "nameEn": "Caretaker's Ally",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ",
+   "scaling"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -616,7 +669,9 @@
   "nameEn": "Caster Apprentice",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "items"
+  ],
   "rounds": [
    "3-2"
   ],
@@ -626,11 +681,13 @@
  },
  {
   "id": "DA_BeltSmith1",
-  "name": "Thợ Rèn Đai I",
+  "name": "Thợ Rèn Đai",
   "nameEn": "Beltsmith",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "items"
+  ],
   "rounds": [
    "4-2"
   ],
@@ -644,35 +701,41 @@
   "nameEn": "Beltsmith II",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "items"
+  ],
   "rounds": [
    "4-2"
   ],
   "traits": [],
-  "desc": "Gain 1 random completed item that builds from Giant's Belt now and another in 1 round.",
+  "desc": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên ghép từ Đai Khổng Lồ ngay lập tức và 1 trang bị nữa sau 1 vòng đấu.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_beltsmith2.png"
  },
  {
   "id": "DA_StaffSmith1",
-  "name": "Thợ Rèn Gậy I",
+  "name": "Thợ Rèn Gậy",
   "nameEn": "Staffsmith",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "items"
+  ],
   "rounds": [
    "4-2"
   ],
   "traits": [],
-  "desc": "Gain 1 random completed item that builds from Needlessly Large Rod.",
+  "desc": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên được ghép từ Gậy Quá Khổ.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_staffsmith1.png"
  },
  {
   "id": "DA_SwordSmith1",
-  "name": "Thợ Rèn Kiếm I",
+  "name": "Thợ Rèn Kiếm",
   "nameEn": "Swordsmith",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "items"
+  ],
   "rounds": [
    "4-2"
   ],
@@ -682,7 +745,7 @@
  },
  {
   "id": "DA_CelestialBlessingI",
-  "name": "Phước Lành Vũ Trụ I",
+  "name": "Thiên Giới Ban Phước",
   "nameEn": "Celestial Blessing",
   "rarity": "Silver",
   "type": "regular",
@@ -802,21 +865,26 @@
   "nameEn": "Champion Airdrop",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ",
+   "scaling"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [],
-  "desc": "Gain 3 2-cost champions now and 3 more after 5 rounds. After each airdrop, increase the round delay and the number of champions by 1.",
+  "desc": "Nhận ngay 3 tướng 2 vàng và thêm 3 tướng nữa cùng bậc giá sau 5 vòng. Sau mỗi lần thả vật phẩm, tăng thời gian chờ giữa các vòng và số lượng tướng thêm 1.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_championairdrop.png"
  },
  {
   "id": "DA_CheatCode",
-  "name": "Cheat Code",
+  "name": "Mã Gian Lận",
   "nameEn": "Cheat Code",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "misc"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -826,11 +894,13 @@
  },
  {
   "id": "DA_CheatCodeGold",
-  "name": "Cheat Code II",
+  "name": "Mã Gian Lận II",
   "nameEn": "Cheat Code II",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "misc"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -844,7 +914,9 @@
   "nameEn": "Cheat Code III",
   "rarity": "Prismatic",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "misc"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -891,12 +963,15 @@
   "nameEn": "Cloning",
   "rarity": "Prismatic",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ",
+   "scaling"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [],
-  "desc": "Sau mỗi giao tranh người chơi, nhận 1 bản sao của một tướng ngẫu nhiên trên bàn đấu của bạn.\r\n\r\nNếu bạn có ít hơn 3 tướng khác nhau, bạn có thể nhận vàng thay vì tướng",
+  "desc": "Sau mỗi giao tranh người chơi, nhận 1 bản sao của một tướng ngẫu nhiên trên bàn đấu của bạn.\r\n\r\nNếu bạn có ít hơn 3 tướng khác nhau, bạn có thể nhận vàng thay vì tướng.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_cloning.png"
  },
  {
@@ -1032,45 +1107,37 @@
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_corrosion.png"
  },
  {
-  "id": "DA_CountingStars",
-  "name": "Đếm Những Vì Sao",
-  "nameEn": "Counting Stars",
-  "rarity": "Gold",
-  "type": "regular",
-  "tags": [],
-  "rounds": [
-   "2-1"
-  ],
-  "traits": [],
-  "desc": "Nhận 5 vàng. Mỗi khi nâng một tướng lên 3 sao, nhận 5 vàng với mỗi tướng 3 sao đang sở hữu.",
-  "icon": "https://cdn.metatft.com/file/metatft/augments/da_countingstars.png"
- },
- {
   "id": "DA_CritQuintessence",
-  "name": "Ngọc Chí Mạng +",
+  "name": "Ngọc Chí Mạng+",
   "nameEn": "Crit Rune",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat",
+   "econ"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [],
-  "desc": "Gain 8 gold. Your team gains 1% Critical Strike Chance.",
+  "desc": "Nhận 8 vàng. Đội của bạn nhận 1% Tỉ Lệ Chí Mạng.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_critquintessence.png"
  },
  {
   "id": "DA_CritQuintessence",
-  "name": "Ngọc Chí Mạng +",
+  "name": "Ngọc Chí Mạng+",
   "nameEn": "Crit Rune+",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat",
+   "econ"
+  ],
   "rounds": [
    "3-2"
   ],
   "traits": [],
-  "desc": "Gain 14 gold. Your team gains 1% Critical Strike Chance.",
+  "desc": "Nhận 14 vàng. Đội của bạn nhận 1% Tỉ Lệ Chí Mạng.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_critquintessence.png"
  },
  {
@@ -1216,13 +1283,16 @@
   "nameEn": "Double Trouble",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat",
+   "misc"
+  ],
   "rounds": [
    "2-1",
    "3-2"
   ],
   "traits": [],
-  "desc": "Khi triển khai đúng 2 bản sao của một tướng, cả 2 tướng đó được tăng 25% SMCK & SMPT, và 25 Giáp & Kháng Phép. Khi ghép tướng 3 sao, nhận 1 bản sao 2 sao.",
+  "desc": "Khi triển khai đúng 2 bản sao của một tướng, cả 2 tướng đó được tăng 30% SMCK & SMPT, và 30 Giáp & Kháng Phép. Khi ghép tướng 3 sao, nhận 1 bản sao 2 sao.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_doubletrouble.png"
  },
  {
@@ -1231,7 +1301,10 @@
   "nameEn": "Duo Queue",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "items",
+   "econ"
+  ],
   "rounds": [
    "4-2"
   ],
@@ -1241,16 +1314,19 @@
  },
  {
   "id": "DA_DuplicatorDeal",
-  "name": "Duplicator Deal",
+  "name": "Ưu Đãi Nhân Bản",
   "nameEn": "Duplicator Deal",
   "rarity": "Prismatic",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ",
+   "misc"
+  ],
   "rounds": [
    "4-2"
   ],
   "traits": [],
-  "desc": "Gain 3 Champion Duplicators. You can no longer 3-star champions.",
+  "desc": "Nhận 3 Máy Sao Chép Tướng. Bạn không thể nâng tướng lên 3 sao nữa.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_duplicatordeal.png"
  },
  {
@@ -1273,7 +1349,7 @@
  },
  {
   "id": "DA_ElectrochargeI",
-  "name": "Tụ Điện I",
+  "name": "Tụ Điện",
   "nameEn": "Electrocharge",
   "rarity": "Silver",
   "type": "regular",
@@ -1304,7 +1380,7 @@
    "4-2"
   ],
   "traits": [],
-  "desc": "Mỗi khi đồng minh nhận 4 đòn đánh, họ sẽ gây 35 - 120 (dựa trên Giai Đoạn hiện tại) sát thương phép lên kẻ địch gần đó (1 giây hồi chiêu).",
+  "desc": "Mỗi khi đồng minh nhận 4 đòn đánh, họ sẽ gây 55 - 110 (dựa trên Giai Đoạn hiện tại) sát thương phép lên kẻ địch gần đó (1 giây hồi chiêu).",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_electrochargeii.png"
  },
  {
@@ -1390,7 +1466,7 @@
  },
  {
   "id": "DA_FeelingLucky",
-  "name": "Feeling Lucky+",
+  "name": "Cảm Thấy May Mắn+",
   "nameEn": "Feeling Lucky",
   "rarity": "Silver",
   "type": "regular",
@@ -1407,7 +1483,7 @@
  },
  {
   "id": "DA_FeelingLucky",
-  "name": "Feeling Lucky+",
+  "name": "Cảm Thấy May Mắn+",
   "nameEn": "Feeling Lucky+",
   "rarity": "Silver",
   "type": "regular",
@@ -1419,7 +1495,7 @@
    "4-2"
   ],
   "traits": [],
-  "desc": "Nhận 12 vàng, sau đó tung đồng xu. Nếu ra mặt ngửa, nhận thêm 4 vàng.",
+  "desc": "Nhận 18 vàng, sau đó tung đồng xu. Nếu ra mặt ngửa, nhận thêm 6 vàng.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_feelinglucky.png"
  },
  {
@@ -1428,7 +1504,9 @@
   "nameEn": "Fighter Apprentice",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "items"
+  ],
   "rounds": [
    "3-2"
   ],
@@ -1442,22 +1520,26 @@
   "nameEn": "Fighter Flight II",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat"
+  ],
   "rounds": [
    "3-2",
    "4-2"
   ],
   "traits": [],
-  "desc": "Các Đấu Sĩ và Sát Thủ của bạn di chuyển nhanh hơn và nhận thêm 18% Morgana Thần Sứ. Những chỉ số cộng thêm này được nhân đôi khi dưới 50% 1907 Fenerbahçe Esports MSI 2021.",
+  "desc": "Tướng Đấu Sĩ và Sát Thủ của bạn di chuyển nhanh hơn và nhận 18% Tốc Độ Đánh. Các hiệu ứng thưởng này được nhân đôi khi còn dưới 50% Máu.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_fighterflightii.png"
  },
  {
   "id": "DA_FighterFlight",
-  "name": "Chiến hoặc Chạy",
+  "name": "Phi Đội Đấu Sĩ",
   "nameEn": "Fighter Flight",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -1523,12 +1605,14 @@
   "nameEn": "4/4 Time",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ"
+  ],
   "rounds": [
    "3-2"
   ],
   "traits": [],
-  "desc": "Gain 4 gold, 4 player Health, and 4 rerolls now, and a random 4-cost champion in 4 rounds.",
+  "desc": "Nhận 4 vàng, 4 Máu Người Chơi, và 4 lượt đổi ngay bây giờ, cùng 1 tướng 4 vàng ngẫu nhiên trong 4 vòng đấu.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_fourfourtime.png"
  },
  {
@@ -1537,12 +1621,14 @@
   "nameEn": "3/4 Time",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [],
-  "desc": "Gain 3 gold, 3 player Health, and 3 rerolls now, and a random 3-cost champion in 4 rounds.",
+  "desc": "Nhận 3 vàng, 3 Máu Người Chơi, và 3 lượt đổi ngay bây giờ, cùng 1 tướng 3 vàng ngẫu nhiên trong 4 vòng đấu.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_threefourtime.png"
  },
  {
@@ -1599,7 +1685,7 @@
  {
   "id": "DA_GainGold",
   "name": "Tải Xuống Tri Thức II",
-  "nameEn": "Gain 21 Gold+",
+  "nameEn": "Gain 28 Gold",
   "rarity": "Gold",
   "type": "regular",
   "tags": [
@@ -1648,7 +1734,7 @@
  },
  {
   "id": "DA_GlassCannon_Silver",
-  "name": "Lấy Công Bù Thủ I",
+  "name": "Lấy Công Bù Thủ",
   "nameEn": "Glass Cannon",
   "rarity": "Silver",
   "type": "regular",
@@ -1699,7 +1785,7 @@
  },
  {
   "id": "DA_GoodForSomethingI",
-  "name": "Được Cái Này Mất Cái Kia I",
+  "name": "Được Cái Này Mất Cái Kia",
   "nameEn": "Good For Something",
   "rarity": "Silver",
   "type": "regular",
@@ -1710,7 +1796,7 @@
    "2-1"
   ],
   "traits": [],
-  "desc": "Tướng không mang trang bị có 40% xác suất rơi ra 1 vàng khi hy sinh.",
+  "desc": "Tướng không mang trang bị có 45% xác suất rơi ra 1 vàng khi hy sinh.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_goodforsomethingi.png"
  },
  {
@@ -1719,7 +1805,9 @@
   "nameEn": "Good FOURtune",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ"
+  ],
   "rounds": [
    "4-2"
   ],
@@ -1729,7 +1817,7 @@
  },
  {
   "id": "DA_GroupHugI",
-  "name": "Ôm Tập Thể I",
+  "name": "Ôm Tập Thể",
   "nameEn": "Group Hug",
   "rarity": "Silver",
   "type": "regular",
@@ -1741,7 +1829,7 @@
    "4-2"
   ],
   "traits": [],
-  "desc": "Bắt đầu giao tranh: Các tướng sẽ tăng cho các tướng liền kề khác 7 Giáp và Kháng Phép. Hiệu ứng này có thể cộng dồn.",
+  "desc": "Bắt đầu giao tranh: Đồng minh sẽ tăng cho các đồng minh liền kề khác 7 Giáp và Kháng Phép. Hiệu ứng này có thể cộng dồn.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_grouphugi.png"
  },
  {
@@ -1758,7 +1846,7 @@
    "4-2"
   ],
   "traits": [],
-  "desc": "Bắt đầu giao tranh: Các tướng sẽ tăng cho các tướng liền kề khác 10 Giáp và Kháng Phép. Hiệu ứng này có thể cộng dồn.",
+  "desc": "Bắt đầu giao tranh: Đồng minh sẽ tăng cho các đồng minh liền kề khác 10 Giáp và Kháng Phép. Hiệu ứng này có thể cộng dồn.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_grouphugii.png"
  },
  {
@@ -1780,7 +1868,7 @@
  },
  {
   "id": "DA_HealingOrbsI",
-  "name": "Cầu Hồi Phục I",
+  "name": "Cầu Hồi Phục",
   "nameEn": "Healing Orbs",
   "rarity": "Silver",
   "type": "regular",
@@ -1842,7 +1930,7 @@
    "4-2"
   ],
   "traits": [],
-  "desc": "Các tướng ở 2 hàng sau nhận 11% Sức Mạnh Phép Thuật và 11% Sức Mạnh Công Kích với mỗi tướng bắt đầu giao tranh ở hàng trên.",
+  "desc": "Các đồng minh ở 2 hàng sau nhận 11% Sức Mạnh Phép Thuật và 11% Sức Mạnh Công Kích với mỗi đồng minh bắt đầu giao tranh ở hàng trên.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_holdtheline.png"
  },
  {
@@ -1863,7 +1951,7 @@
  },
  {
   "id": "DA_InvestmentStrategyI",
-  "name": "Chiến Thuật Đầu Tư I",
+  "name": "Chiến Thuật Đầu Tư",
   "nameEn": "Investment Strategy",
   "rarity": "Gold",
   "type": "regular",
@@ -1917,7 +2005,7 @@
  },
  {
   "id": "DA_JeweledLotus_I",
-  "name": "Khảm Bảo Thạch I",
+  "name": "Khảm Bảo Thạch",
   "nameEn": "Jeweled Lotus",
   "rarity": "Gold",
   "type": "regular",
@@ -1955,7 +2043,9 @@
   "nameEn": "Keeping Tempo",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -1998,11 +2088,13 @@
  },
  {
   "id": "DA_KnowledgeDownload",
-  "name": "Knowledge Download",
+  "name": "Tải Xuống Tri Thức",
   "nameEn": "Knowledge Download",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ"
+  ],
   "rounds": [
    "4-2"
   ],
@@ -2110,11 +2202,13 @@
  },
  {
   "id": "DA_MadScience",
-  "name": "Mad Science",
+  "name": "Khoa Học Điên Rồ",
   "nameEn": "Mad Science",
   "rarity": "Prismatic",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -2125,7 +2219,7 @@
  },
  {
   "id": "DA_MakeshiftArmorI",
-  "name": "Giáp Tự Chế I",
+  "name": "Giáp Tự Chế",
   "nameEn": "Makeshift Armor",
   "rarity": "Silver",
   "type": "regular",
@@ -2177,7 +2271,9 @@
   "nameEn": "Marksman Apprentice",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "items"
+  ],
   "rounds": [
    "3-2"
   ],
@@ -2292,12 +2388,14 @@
   "nameEn": "One Twos Three",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [],
-  "desc": "Nhận 2 tướng 1 vàng, 2 tướng 2 vàng và 1 tướng 3 vàng",
+  "desc": "Nhận 2 tướng 1 vàng, 2 tướng 2 vàng và 1 tướng 3 vàng.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_onetwosthree.png"
  },
  {
@@ -2323,7 +2421,11 @@
   "nameEn": "Pandora's Box",
   "rarity": "Prismatic",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "items",
+   "econ",
+   "misc"
+  ],
   "rounds": [
    "3-2"
   ],
@@ -2369,7 +2471,10 @@
   "nameEn": "Piñata",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "items",
+   "econ"
+  ],
   "rounds": [
    "2-1",
    "3-2"
@@ -2414,100 +2519,125 @@
  },
  {
   "id": "DA_19_PyramidScheme",
-  "name": "Mô Hình Đa Cấp",
+  "name": "Mô Hình Đa Cấp Độ",
   "nameEn": "Pyramid Scheme",
   "rarity": "Prismatic",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ",
+   "scaling",
+   "misc"
+  ],
   "rounds": [
    "4-2"
   ],
   "traits": [],
-  "desc": "After fighting a player who isn't in the Pyramid Scheme, steal 3 gold from them and give them a weaker copy of this augment. \r\n\r\nRound Start: Gain 1 gold per player in the Scheme, or 10 gold if all players are in the Scheme",
+  "desc": "Sau khi giao đấu với một người chơi chưa nằm trong Mô Hình Đa Cấp Độ, đánh cắp 3 vàng từ họ và cho họ một bản sao yếu hơn của nâng cấp này.\r\n\r\nBắt Đầu Vòng Đấu: Nhận 1 vàng với mỗi người chơi trong Mô Hình, hoặc 10 vàng nếu tất cả người chơi đều trong Mô Hình",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_pyramidscheme.png"
  },
  {
   "id": "DA_19_PyramidScheme_Level2",
-  "name": "Mô Hình Đa Cấp, Cấp 2",
+  "name": "Mô Hình Đa Cấp Độ, Cấp 2",
   "nameEn": "Pyramid Scheme, Level 2",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ",
+   "misc"
+  ],
   "rounds": [],
   "traits": [],
-  "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp, đánh cắp 2 vàng từ họ và cho họ một bản sao yếu hơn của nâng cấp này.",
+  "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp Độ, đánh cắp 2 vàng từ họ và cho họ một bản sao yếu hơn của nâng cấp này.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_pyramidscheme_level2.png"
  },
  {
   "id": "DA_19_PyramidScheme_Level3",
-  "name": "Pyramid Scheme, Level 3",
+  "name": "Mô Hình Đa Cấp Độ, Cấp 3",
   "nameEn": "Pyramid Scheme, Level 3",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ",
+   "misc"
+  ],
   "rounds": [],
   "traits": [],
-  "desc": "Combat start: If your opponent isn't already in the Pyramid Scheme, steal 2 gold from them and give them a weaker copy of this augment.",
+  "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp Độ, đánh cắp 1 vàng từ họ và cho họ một bản sao yếu hơn của nâng cấp này.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_pyramidscheme_level3.png"
  },
  {
   "id": "DA_19_PyramidScheme_Level4",
-  "name": "Mô Hình Đa Cấp, Cấp 4",
+  "name": "Mô Hình Đa Cấp Độ, Cấp 4",
   "nameEn": "Pyramid Scheme, Level 4",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ",
+   "misc"
+  ],
   "rounds": [],
   "traits": [],
-  "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp, đánh cắp 2 vàng từ họ và cho họ 1 bản sao yếu hơn của nâng cấp này.",
+  "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp, đánh cắp 1 vàng từ họ và cho họ 1 bản sao yếu hơn của nâng cấp này.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_pyramidscheme_level4.png"
  },
  {
   "id": "DA_19_PyramidScheme_Level5",
-  "name": "Pyramid Scheme, Level 5",
+  "name": "Mô Hình Đa Cấp Độ, Cấp 5",
   "nameEn": "Pyramid Scheme, Level 5",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ",
+   "misc"
+  ],
   "rounds": [],
   "traits": [],
-  "desc": "Combat start: If your opponent isn't already in the Pyramid Scheme, steal 2 gold from them and give them a weaker copy of this augment.",
+  "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp Độ, đánh cắp 1 vàng từ họ và cho họ một bản sao yếu hơn của nâng cấp này.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_pyramidscheme_level5.png"
  },
  {
   "id": "DA_19_PyramidScheme_Level6",
-  "name": "Mô Hình Đa Cấp, Cấp 6",
+  "name": "Mô Hình Đa Cấp Độ, Cấp 6",
   "nameEn": "Pyramid Scheme, Level 6",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ",
+   "misc"
+  ],
   "rounds": [],
   "traits": [],
-  "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp, đánh cắp 2 vàng từ họ và cho họ 1 bản sao yếu hơn của nâng cấp này.",
+  "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp Độ, đánh cắp 1 vàng từ họ và cho họ 1 bản sao yếu hơn của nâng cấp này.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_pyramidscheme_level6.png"
  },
  {
   "id": "DA_19_PyramidScheme_Level7",
-  "name": "Pyramid Scheme, Level 7",
+  "name": "Mô Hình Đa Cấp Độ, Cấp 7",
   "nameEn": "Pyramid Scheme, Level 7",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ",
+   "misc"
+  ],
   "rounds": [],
   "traits": [],
-  "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp, đánh cắp ? vàng từ họ và cho họ một bản sao yếu hơn của nâng cấp này.",
+  "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp Độ, đánh cắp ? vàng từ họ và cho họ một bản sao yếu hơn của nâng cấp này.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_pyramidscheme_level7.png"
  },
  {
   "id": "DA_19_PyramidScheme_Level8",
-  "name": "Mô Hình Đa Cấp, Cấp 8",
+  "name": "Mô Hình Đa Cấp Độ, Cấp 8",
   "nameEn": "Pyramid Scheme, Level 8",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ",
+   "misc"
+  ],
   "rounds": [],
   "traits": [],
-  "desc": "Combat start: If your opponent isn't already in the Pyramid Scheme, steal 2 gold from them and give them a weaker copy of this augment.",
+  "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp Độ, đánh cắp 1 vàng từ họ và cho họ một bản sao yếu hơn của nâng cấp này.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_pyramidscheme_level8.png"
  },
  {
@@ -2532,13 +2662,15 @@
   "nameEn": "Rare Collection",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat"
+  ],
   "rounds": [
    "3-2",
    "4-2"
   ],
   "traits": [],
-  "desc": "Đội của bạn nhận 50 Máu và 3% Tốc Độ Đánh với mỗi tướng có thể mở khóa khác nhau được triển khai.",
+  "desc": "Đội của bạn nhận 40 Máu và 3% Tốc Độ Đánh với mỗi tướng có thể mở khóa khác nhau được triển khai.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_rarecollection.png"
  },
  {
@@ -2547,26 +2679,30 @@
   "nameEn": "Reunion Show",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ"
+  ],
   "rounds": [
    "3-2"
   ],
   "traits": [],
-  "desc": "Nhận các tướng có tổng trị giá 10 vàng sở hữu chung một tộc/hệ.",
+  "desc": "Nhận các tướng có tổng giá trị 10 vàng cùng chung 1 tộc/hệ.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_reunionshowi.png"
  },
  {
   "id": "DA_ReunionShowII",
-  "name": "Reunion Show II",
+  "name": "Chương Trình Đoàn Tụ II",
   "nameEn": "Reunion Show II",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "econ"
+  ],
   "rounds": [
    "3-2"
   ],
   "traits": [],
-  "desc": "Gain 16g of champions that all share a trait.",
+  "desc": "Nhận các tướng có tổng giá trị 16 vàng cùng chung 1 tộc/hệ.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_reunionshowii.png"
  },
  {
@@ -2592,7 +2728,11 @@
   "nameEn": "Royalties",
   "rarity": "Prismatic",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "items",
+   "econ",
+   "scaling"
+  ],
   "rounds": [
    "4-2"
   ],
@@ -2606,14 +2746,16 @@
   "nameEn": "Sacrificial Dummy",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat"
+  ],
   "rounds": [
    "2-1",
    "3-2",
    "4-2"
   ],
   "traits": [],
-  "desc": "Nhận 1 Hình Nhân với 50% Chống Chịu. Khi nó còn sống, mọi sát thương các tướng của bạn phải gánh chịu sẽ được chuyển hướng sang hình nhân.",
+  "desc": "Nhận 1 Hình Nhân với 60% Chống Chịu. Khi nó còn sống, mọi sát thương các tướng của bạn phải gánh chịu sẽ được chuyển hướng sang hình nhân.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_omelas.png"
  },
  {
@@ -2698,16 +2840,20 @@
    "4-2"
   ],
   "traits": [],
-  "desc": "Tướng của bạn nhận 1.5% Sức Mạnh Công Kích và 1.5% Sức Mạnh Phép Thuật mỗi Tộc/Hệ không phải duy nhất được kích hoạt trong đội hình.",
+  "desc": "Đội của bạn nhận 1.5% Sức Mạnh Công Kích và 1.5% Sức Mạnh Phép Thuật với mỗi tộc/hệ không phải duy nhất đang kích hoạt.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_standunited.png"
  },
  {
   "id": "DA_StarOfTheShow",
-  "name": "Star of the Show",
+  "name": "Ngôi Sao Tâm Điểm",
   "nameEn": "Star of the Show",
   "rarity": "Prismatic",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "items",
+   "econ",
+   "trait"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -2717,16 +2863,19 @@
  },
  {
   "id": "DA_StatsOnStats",
-  "name": "Stats On Stats",
+  "name": "Bội Thu Chỉ Số",
   "nameEn": "Stats On Stats",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat",
+   "scaling"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [],
-  "desc": "Ngay lập tức và sau mỗi 5 vòng, nhận 3 vật phẩm tiêu thụ tăng chỉ số.",
+  "desc": "Ngay lập tức và sau mỗi 5 vòng, nhận 2 vật phẩm tiêu thụ tăng chỉ số.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_statsonstats.png"
  },
  {
@@ -2735,21 +2884,26 @@
   "nameEn": "Stats On Stats II",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat",
+   "scaling"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [],
-  "desc": "Ngay lập tức và sau mỗi 5 vòng, nhận 4 vật phẩm tiêu thụ tăng chỉ số.",
+  "desc": "Ngay lập tức và sau mỗi 5 vòng, nhận 3 vật phẩm tiêu thụ tăng chỉ số.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_statsonstatsii.png"
  },
  {
   "id": "DA_DangerousDuetII",
-  "name": "Strange Duet II",
+  "name": "Song Ca Kỳ Lạ II",
   "nameEn": "Strange Duet II",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -2760,11 +2914,13 @@
  },
  {
   "id": "DA_DangerousDuetIII",
-  "name": "Strange Duet III",
+  "name": "Song Ca Kỳ Lạ III",
   "nameEn": "Strange Duet III",
   "rarity": "Prismatic",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -2775,11 +2931,13 @@
  },
  {
   "id": "DA_DangerousDuet",
-  "name": "Strange Duet",
+  "name": "Song Ca Kỳ Lạ",
   "nameEn": "Strange Duet",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -2794,13 +2952,15 @@
   "nameEn": "Submit to the Pit",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat"
+  ],
   "rounds": [
    "3-2",
    "4-2"
   ],
   "traits": [],
-  "desc": "Đồng minh nhận 3% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật với mỗi giây họ đứng trong 4 hàng trung tâm của chiến trường.",
+  "desc": "2 hàng đầu của bạn và đối thủ là Đấu Trường. Đồng minh nhận 3% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật cho mỗi giây họ ở trong Đấu Trường.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_submittothepit.png"
  },
  {
@@ -2809,7 +2969,10 @@
   "nameEn": "Chalice of Power",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat",
+   "items"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -2824,7 +2987,10 @@
   "nameEn": "Randuin's Omen",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat",
+   "items"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -2839,7 +3005,10 @@
   "nameEn": "Zeke's Herald",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat",
+   "items"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -2850,18 +3019,21 @@
  },
  {
   "id": "DA_ZZRotAugment",
-  "name": "Zz'Rot Portal",
+  "name": "Thông Đạo Zz'rot",
   "nameEn": "Zz'Rot Portal",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat",
+   "items"
+  ],
   "rounds": [
    "2-1",
    "3-2",
    "4-2"
   ],
   "traits": [],
-  "desc": "Gain a Zz'Rot Portal, an item which summons a large Voidspawn.",
+  "desc": "Nhận 1 Thông Đạo Zz'rot, một trang bị triệu hồi 1 Bọ Hư Không lớn.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_zzrotaugment.png"
  },
  {
@@ -2870,7 +3042,9 @@
   "nameEn": "Tank Apprentice",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "items"
+  ],
   "rounds": [
    "3-2"
   ],
@@ -2884,7 +3058,10 @@
   "nameEn": "Espresso",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat",
+   "items"
+  ],
   "rounds": [
    "2-1",
    "3-2",
@@ -2900,13 +3077,15 @@
   "nameEn": "The Drop II",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat"
+  ],
   "rounds": [
    "3-2",
    "4-2"
   ],
   "traits": [],
-  "desc": "After 12 seconds of combat, your team heals 24% max Health and enemies take 12% max Health true damage.",
+  "desc": "Sau 12 giây giao tranh, đội của bạn hồi máu bằng 16% Máu tối đa và kẻ địch chịu sát thương chuẩn bằng 12% Máu tối đa.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_thedropgold.png"
  },
  {
@@ -2915,13 +3094,15 @@
   "nameEn": "The Drop",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat"
+  ],
   "rounds": [
    "3-2",
    "4-2"
   ],
   "traits": [],
-  "desc": "Sau 12 giây giao tranh, đội của bạn hồi máu bằng 18% Máu tối đa và kẻ địch chịu sát thương chuẩn bằng 8% Máu tối đa.",
+  "desc": "Sau 12 giây giao tranh, đội của bạn hồi máu bằng 12% Máu tối đa và kẻ địch chịu sát thương chuẩn bằng 8% Máu tối đa.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_thedrop.png"
  },
  {
@@ -2930,7 +3111,10 @@
   "nameEn": "Three Steps Ahead",
   "rarity": "Prismatic",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "items",
+   "econ"
+  ],
   "rounds": [
    "4-2"
   ],
@@ -3056,7 +3240,7 @@
  },
  {
   "id": "DA_VerticalityI",
-  "name": "Chỉ Một Con Đường I",
+  "name": "Chỉ Một Con Đường",
   "nameEn": "Verticality",
   "rarity": "Silver",
   "type": "regular",
@@ -3069,7 +3253,7 @@
    "4-2"
   ],
   "traits": [],
-  "desc": "Các Tướng nhận được 1.5% Sức Mạnh Công Kích, 1.5% Sức Mạnh Phép Thuật, 1.5 Giáp và 1.5 Kháng Phép cho mỗi đồng minh có cùng tộc/hệ với họ.",
+  "desc": "Các Tướng nhận được 1% Sức Mạnh Công Kích, 1% Sức Mạnh Phép Thuật, 1.5 Giáp và 1.5 Kháng Phép cho mỗi đồng minh có cùng tộc/hệ với họ.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_verticalityi.png"
  },
  {
@@ -3087,7 +3271,7 @@
    "4-2"
   ],
   "traits": [],
-  "desc": "Các Tướng nhận được 2.5% Sức Mạnh Công Kích, 2.5% Sức Mạnh Phép Thuật, 2 Giáp và 2 Kháng Phép cho mỗi đồng minh có cùng tộc/hệ với họ.",
+  "desc": "Các Tướng nhận được 2% Sức Mạnh Công Kích, 2% Sức Mạnh Phép Thuật, 2 Giáp và 2 Kháng Phép cho mỗi đồng minh có cùng tộc/hệ với họ.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_verticalityii.png"
  },
  {
@@ -3105,7 +3289,7 @@
    "4-2"
   ],
   "traits": [],
-  "desc": "Các Tướng nhận được 4% Sức Mạnh Công Kích, 4% Sức Mạnh Phép Thuật, 3.5 Giáp và 3.5 Kháng Phép cho mỗi đồng minh có cùng tộc/hệ với họ.",
+  "desc": "Các Tướng nhận được 3.5% Sức Mạnh Công Kích, 3.5% Sức Mạnh Phép Thuật, 3 Giáp và 3 Kháng Phép cho mỗi đồng minh có cùng tộc/hệ với họ.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_verticalityiii.png"
  },
  {
@@ -3131,7 +3315,9 @@
   "nameEn": "World Tour",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "items"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -3395,7 +3581,7 @@
  },
  {
   "id": "DA_Staffsmith",
-  "name": "Staffsmith II",
+  "name": "Thợ Rèn Gậy II",
   "nameEn": "Staffsmith II",
   "rarity": "Gold",
   "type": "regular",
@@ -3406,12 +3592,12 @@
    "4-2"
   ],
   "traits": [],
-  "desc": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên được ghép từ Gậy Quá Khổ ngay lập tức và sau 1 lượt.",
+  "desc": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên được ghép từ Gậy Quá Khổ ngay lập tức và sau 1 vòng đấu.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_staffsmith.png"
  },
  {
   "id": "DA_Swordsmith",
-  "name": "Swordsmith II",
+  "name": "Thợ Rèn Kiếm II",
   "nameEn": "Swordsmith II",
   "rarity": "Gold",
   "type": "regular",
@@ -3422,7 +3608,7 @@
    "4-2"
   ],
   "traits": [],
-  "desc": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên được ghép từ Kiếm B.F. ngay lập tức và sau 1 lượt.",
+  "desc": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên được ghép từ Kiếm B.F. ngay lập tức và sau 1 vòng đấu.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_swordsmith.png"
  },
  {
@@ -3452,7 +3638,7 @@
   ],
   "rounds": [],
   "traits": [],
-  "desc": "Mỗi khi nhận 1 trang bị thành phần, nó biến đổi thành gói trang bị thành phần. Nhận 1 trang bị thành phần ngẫu nhiên. Gói trang bị cho bạn 4 lựa chọn.",
+  "desc": "Mỗi khi nhận 1 trang bị thành phần, nó biến đổi thành gói trang bị thành phần. Nhận 1 trang bị thành phần ngẫu nhiên. Gói trang bị này sẽ đưa ra 4 lựa chọn.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_componentbuffet.png"
  },
  {
@@ -3487,7 +3673,7 @@
    "2-1"
   ],
   "traits": [],
-  "desc": "Khi bắt đầu mỗi vòng đấu, tất cả đồng minh đang mang trang bị Xẻng Vàng hoặc Chảo Vàng sẽ vĩnh viễn tăng cho tướng gần nhất 70 Máu. Nhận 1 Chảo Vàng.",
+  "desc": "Khi bắt đầu mỗi vòng đấu, tất cả các đồng minh đang mang trang bị Xẻng Vàng hoặc Chảo Vàng sẽ vĩnh viễn tăng cho tướng gần nhất 70 Máu. Nhận 1 Chảo Vàng.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_cookingpot.png"
  },
  {
@@ -3643,7 +3829,7 @@
    "2-1"
   ],
   "traits": [],
-  "desc": "Khi bắt đầu giao tranh, mất đi vị tướng ở ô ngoài cùng bên phải hàng dự bị. Sau khi tổng giá tướng mất đi theo cách này là 33 vàng, nhận một phần thưởng mạnh mẽ. Nhận ngay 1 tướng 3 vàng.",
+  "desc": "Khi bắt đầu mỗi vòng đấu, mất đi vị tướng ở ô ngoài cùng bên phải hàng dự bị. Sau khi tổng giá tướng mất đi theo cách này là 33 vàng, nhận một phần thưởng mạnh mẽ. Nhận ngay 1 tướng 3 vàng.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_expedition.png"
  },
  {
@@ -3678,7 +3864,7 @@
    "2-1"
   ],
   "traits": [],
-  "desc": "Nhận 1 Ấn ngẫu nhiên. Khi bắt đầu mỗi Giai Đoạn, nhận 1 Ấn ngẫu nhiên. Đội của bạn nhận 30 Máu với mỗi Ấn mà họ đang mang.",
+  "desc": "Nhận 1 Ấn ngẫu nhiên. Khi bắt đầu mỗi Giai Đoạn, nhận 1 Ấn ngẫu nhiên. Đội của bạn nhận 18 Máu với mỗi Ấn mà họ đang mang.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_flexible.png"
  },
  {
@@ -3787,24 +3973,6 @@
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_goldengambleplusplus.png"
  },
  {
-  "id": "DA_HardCommit",
-  "name": "Chỉ Một Con Đường",
-  "nameEn": "Hard Commit",
-  "rarity": "Prismatic",
-  "type": "regular",
-  "tags": [
-   "items",
-   "econ",
-   "trait"
-  ],
-  "rounds": [
-   "2-1"
-  ],
-  "traits": [],
-  "desc": "Nhận 1 ấn ngẫu nhiên. Ngay lập tức và khi bắt đầu mỗi giai đoạn, nhận 1 tướng 1 sao cùng tộc/hệ, có giá bằng với Giai Đoạn hiện tại (tối đa 5) và 3 vàng.",
-  "icon": "https://cdn.metatft.com/file/metatft/augments/da_hardcommit.png"
- },
- {
   "id": "DA_HeartOfSteel",
   "name": "Trái Tim Sắt Đá",
   "nameEn": "Heart of Steel",
@@ -3880,9 +4048,11 @@
    "combat",
    "items"
   ],
-  "rounds": [],
+  "rounds": [
+   "2-1"
+  ],
   "traits": [],
-  "desc": "Nhận ngay 3 vàng. Tại Vòng 3-7, nhận 1 Tam Luyện Kiếm. Tam Luyện Kiếm trao cho các đồng minh cùng hàng một lá chắn bằng 12% Máu.\r\n\r\nGiải Vô Địch Quái Vật Tấn Công, 2023",
+  "desc": "Nhận ngay 5 vàng. Tại Vòng 3-7, nhận 1 Tam Luyện Kiếm. Tam Luyện Kiếm trao cho các đồng minh cùng hàng một lá chắn bằng 15% Máu.\r\n\r\nGiải Vô Địch Quái Vật Tấn Công, 2023",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_infinityprotection.png"
  },
  {
@@ -3936,7 +4106,7 @@
  },
  {
   "id": "DA_ItemGrabBag",
-  "name": "Tiếp Tế Trang Bị I",
+  "name": "Tiếp Tế Trang Bị",
   "nameEn": "Item Grab Bag",
   "rarity": "Silver",
   "type": "regular",
@@ -3963,7 +4133,7 @@
    "2-1"
   ],
   "traits": [],
-  "desc": "Sau 8 giao tranh với người chơi, nhận 1 Gói Trang Bị Tạo Tác.",
+  "desc": "Sau 8 giao tranh người chơi, nhận 1 Gói Trang Bị Tạo Tác.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_latentforge.png"
  },
  {
@@ -4189,7 +4359,7 @@
  },
  {
   "id": "DA_PandorasItemsI",
-  "name": "Hộp Pandora I",
+  "name": "Trang Bị Pandora",
   "nameEn": "Pandora's Items",
   "rarity": "Silver",
   "type": "regular",
@@ -4202,8 +4372,24 @@
    "4-2"
   ],
   "traits": [],
-  "desc": "Bắt đầu vòng đấu: Các trang bị trên hàng dự bị được đánh tráo ngẫu nhiên.\r\n\r\nNhận 1 trang bị thành phần ngẫu nhiên.",
+  "desc": "Bắt đầu vòng đấu: Các trang bị trên hàng chờ được đánh tráo ngẫu nhiên.\r\n\r\nNhận 1 trang bị thành phần ngẫu nhiên.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_pandorasitemsi.png"
+ },
+ {
+  "id": "DA_PandorasItemsIIMinus",
+  "name": "Trang Bị Pandora II",
+  "nameEn": "Pandora's Items II",
+  "rarity": "Gold",
+  "type": "regular",
+  "tags": [
+   "items"
+  ],
+  "rounds": [
+   "2-1"
+  ],
+  "traits": [],
+  "desc": "Bắt đầu vòng đấu: Các trang bị trên hàng chờ được đánh tráo ngẫu nhiên.\r\n\r\nNhận 2 trang bị thành phần ngẫu nhiên và 1 vàng.",
+  "icon": "https://cdn.metatft.com/file/metatft/augments/da_pandorasitemsiiminus.png"
  },
  {
   "id": "DA_PandorasItemsIIPlus",
@@ -4218,12 +4404,28 @@
    "3-2"
   ],
   "traits": [],
-  "desc": "Bắt đầu vòng đấu: Các trang bị trên hàng chờ được đánh tráo ngẫu nhiên. \r\n\r\nNhận 2 trang bị thành phần ngẫu nhiên và 4 vàng.",
+  "desc": "Bắt đầu vòng đấu: Các trang bị trên hàng chờ được đánh tráo ngẫu nhiên.\r\n\r\nNhận 2 trang bị thành phần ngẫu nhiên và 4 vàng.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_pandorasitemsiiplus.png"
  },
  {
+  "id": "DA_PandorasItemsIIPlusPlus",
+  "name": "Trang Bị Pandora II++",
+  "nameEn": "Pandora's Items II++",
+  "rarity": "Gold",
+  "type": "regular",
+  "tags": [
+   "items"
+  ],
+  "rounds": [
+   "4-2"
+  ],
+  "traits": [],
+  "desc": "Bắt đầu vòng đấu: Các trang bị trên hàng chờ được đánh tráo ngẫu nhiên.\r\n\r\nNhận 2 trang bị thành phần ngẫu nhiên và 7 vàng.",
+  "icon": "https://cdn.metatft.com/file/metatft/augments/da_pandorasitemsiiplusplus.png"
+ },
+ {
   "id": "DA_PandorasItemsIII",
-  "name": "Hộp Pandora III",
+  "name": "Trang Bị Pandora III",
   "nameEn": "Pandora's Items III",
   "rarity": "Prismatic",
   "type": "regular",
@@ -4235,7 +4437,7 @@
    "3-2"
   ],
   "traits": [],
-  "desc": "Bắt đầu vòng đấu: Các trang bị trên hàng dự bị được đánh tráo ngẫu nhiên.\r\n\r\nNhận 1 Trang Bị Ánh Sáng.",
+  "desc": "Bắt đầu vòng đấu: Các trang bị trên hàng chờ được đánh tráo ngẫu nhiên.\r\n\r\nNhận 1 trang bị Ánh Sáng.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_pandorasitemsiii.png"
  },
  {
@@ -4251,7 +4453,7 @@
    "3-2"
   ],
   "traits": [],
-  "desc": "Mỗi vòng đấu, nhận 1 bản sao 1 sao của tướng đầu tiên bạn tiêu diệt ở giao tranh trước. Lần đầu tiên bạn nhận được số lượng tướng trị giá 21 vàng theo cách này, nhận 1 Găng Đạo Tặc.",
+  "desc": "Mỗi vòng đấu, nhận 1 bản sao 1 sao của tướng đầu tiên bạn tiêu diệt ở vòng giao tranh trước. Lần đầu tiên bạn nhận được số lượng tướng trị giá 21 vàng theo cách này, nhận 1 Găng Đạo Tặc.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_pilfer.png"
  },
  {
@@ -4564,7 +4766,7 @@
    "3-2"
   ],
   "traits": [],
-  "desc": "Nhận 1 Giáp Tâm Linh. Mỗi 5 giây, Giáp Tâm Linh hồi lại cho các đồng minh trong phạm vi 1 ô 9% Máu đã mất của họ.",
+  "desc": "Nhận 1 Giáp Tâm Linh. Mỗi 5 giây, Giáp Tâm Linh hồi lại cho các đồng minh trong phạm vi 1 ô 8% Máu đã mất của họ.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_spiritofredemption.png"
  },
  {
@@ -4778,7 +4980,7 @@
    "4-2"
   ],
   "traits": [],
-  "desc": "Nhận 1 Xẻng Vàng. Các tướng mang Xẻng Vàng hoặc Chảo Vàng nhận thêm 20% Tốc Độ Đánh và 3 Hồi Năng Lượng.",
+  "desc": "Nhận 1 Xẻng Vàng. Xẻng Vàng và Chảo Vàng nhận thêm 20% Tốc Độ Đánh và 3 Hồi Năng Lượng.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_urf.png"
  },
  {
@@ -4872,16 +5074,18 @@
  },
  {
   "id": "DA_Annie19_HeroAugment",
-  "name": "Tibbers! I Can't See the Stage",
+  "name": "Tibbers! Tôi Không Thể Nhìn Thấy Sân Khấu",
   "nameEn": "Tibbers! I Can't See the Stage",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [],
-  "desc": "Nhận 1 Annie và mở khóa Tibbers. Annie mạnh nhất của bạn trở thành một Thuật Sư Phép, sẽ nhảy lên Tibbers mạnh nhất của bạn khi bắt đầu giao tranh.",
+  "desc": "Nhận 1 Annie và mở khóa Tibbers. Annie mạnh nhất của bạn trở thành một Thuật Sư Phép và sẽ nhảy lên Tibbers mạnh nhất của bạn khi bắt đầu giao tranh.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_annie19_heroaugment.png"
  },
  {
@@ -4890,12 +5094,14 @@
   "nameEn": "Bite Marks",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [],
-  "desc": "Gain an Elise. Your strongest Elise becomes a Magic Assassin with a bite that she recasts on low Health enemies on kill.",
+  "desc": "Nhận 1 Elise. Elise mạnh nhất của bạn trở thành một Sát Thủ Phép với cú cắn có thể tái thi triển lên kẻ địch thấp Máu mỗi khi hạ gục mục tiêu.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_elise19_heroaugment.png"
  },
  {
@@ -4904,12 +5110,15 @@
   "nameEn": "He's Electric",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat",
+   "scaling"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [],
-  "desc": "Nhận 1 Kennen. Kennen mạnh nhất của bạn trở thành Sát Thủ Phép, được cộng thêm vĩnh viễn Sát Thương Chuẩn vào kỹ năng của hắn khi hạ gục.",
+  "desc": "Nhận 1 Kennen. Kennen mạnh nhất của bạn trở thành Sát Thủ Phép, vĩnh viễn cộng thêm Sát Thương Chuẩn vào Kỹ Năng của mình khi hạ gục kẻ địch.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_kennen19_heroaugment.png"
  },
  {
@@ -4918,7 +5127,9 @@
   "nameEn": "Dancin' n' Prancin'",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -4932,7 +5143,9 @@
   "nameEn": "Axe Crescendo",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -4946,7 +5159,9 @@
   "nameEn": "Lifeguard on Duty",
   "rarity": "Gold",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -4956,11 +5171,13 @@
  },
  {
   "id": "DA_Sett19_HeroAugment",
-  "name": "Punch Line",
+  "name": "Cú Chốt",
   "nameEn": "Punch Line",
   "rarity": "Silver",
   "type": "regular",
-  "tags": [],
+  "tags": [
+   "combat"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -4974,7 +5191,10 @@
   "nameEn": "Arcanist Circlet",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -4982,7 +5202,7 @@
   "traits": [
    "DA_Arcanist19"
   ],
-  "desc": "Nhận 1 Ấn Pháp Sư, 1 Nước Mắt Nữ Thần và 1 Ahri.",
+  "desc": "Nhận 1 Ấn Pháp Sư, 1 Nước Mắt Nữ Thần và 1 Swain.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_arcanistcirclet.png"
  },
  {
@@ -4991,7 +5211,10 @@
   "nameEn": "Arcanist Crown",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -5007,7 +5230,10 @@
   "nameEn": "Choreographer Circlet",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -5024,7 +5250,10 @@
   "nameEn": "Choreographer Crown",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -5040,14 +5269,17 @@
   "nameEn": "Dance Party",
   "rarity": "Gold",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "econ",
+   "trait"
+  ],
   "rounds": [
    "3-2"
   ],
   "traits": [
    "DA_Choreographer19"
   ],
-  "desc": "When you win combat, each surviving champion has a 5% chance to drop 1 gold. The chance increases by 15% for each Choreographer you're fielding. Gain 2 Choreographers.",
+  "desc": "Khi bạn thắng giao tranh, mỗi tướng sống sót có 5% tỉ lệ rơi ra 1 vàng. Tỉ lệ này tăng thêm 15% với mỗi tướng Biên Đạo bạn đang triển khai. Nhận 2 tướng Biên Đạo.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_choreographer19_danceparty.png"
  },
  {
@@ -5056,7 +5288,10 @@
   "nameEn": "Rock Circlet",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -5064,7 +5299,7 @@
   "traits": [
    "DA_DemonVision19"
   ],
-  "desc": "Nhận 1 Ấn Rock, 1 Gậy Quá Khổ và 1 Locke.",
+  "desc": "Nhận 1 Ấn Rock, 1 Gậy Quá Khổ và 1 Swain.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_demonvisioncirclet.png"
  },
  {
@@ -5073,7 +5308,10 @@
   "nameEn": "Rock Crown",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -5089,14 +5327,18 @@
   "nameEn": "Deathbringer",
   "rarity": "Gold",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "combat",
+   "trait",
+   "scaling"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [
    "DA_DemonVision19"
   ],
-  "desc": "Sau mỗi 2 mạng hạ gục của các tướng Rock hoặc Thần Tượng Hỏa Ngục, hắn nhận vĩnh viễn 15 Máu cùng 2% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật. Nhận 3 tướng Rock.",
+  "desc": "Sau mỗi 2 mạng hạ gục của các tướng Rock hoặc Thần Tượng Hỏa Ngục, hắn nhận vĩnh viễn 15 Máu cùng 2% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật. Nhận 1 Varus, 1 Olaf và 1 Camille.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_demonvision19_deathbringer.png"
  },
  {
@@ -5105,7 +5347,10 @@
   "nameEn": "Rock All Nite",
   "rarity": "Gold",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "combat",
+   "trait"
+  ],
   "rounds": [
    "2-1",
    "3-2",
@@ -5114,7 +5359,7 @@
   "traits": [
    "DA_DemonVision19"
   ],
-  "desc": "Rock champions gain 10% Attack Damage and Ability Power. Every 2 seconds the Infernal Idol lives, they gain 1% more. Gain 3 Rock champions.",
+  "desc": "Các tướng Rock nhận 10% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật. Mỗi 2 giây Thần Tượng Hỏa Ngục tồn tại, họ nhận thêm 1%. Nhận 1 Varus, 1 Olaf và 1 Camille.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_demonvision19_rockallnite.png"
  },
  {
@@ -5123,7 +5368,11 @@
   "nameEn": "reroll.exe",
   "rarity": "Gold",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "econ",
+   "trait",
+   "scaling"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -5139,7 +5388,10 @@
   "nameEn": "Big Solo",
   "rarity": "Gold",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "combat",
+   "trait"
+  ],
   "rounds": [
    "2-1",
    "3-2",
@@ -5148,7 +5400,7 @@
   "traits": [
    "DA_Heartsteel19"
   ],
-  "desc": "Các Bias Heartsteel của bạn nhận thêm 150% mọi hiệu ứng thưởng Heartsteel đang kích hoạt. Nhận 3 tướng Heartsteel.",
+  "desc": "Các Bias Heartsteel của bạn nhận thêm 150% mọi hiệu ứng thưởng Heartsteel đang kích hoạt. Nhận 1 Sett, 1 Kayn và 1 Ezreal.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_augment19_heartsteel_bigsolo.png"
  },
  {
@@ -5157,7 +5409,10 @@
   "nameEn": "Heartsteel Circlet",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -5165,7 +5420,7 @@
   "traits": [
    "DA_Heartsteel19"
   ],
-  "desc": "Gain a Heartsteel Emblem, a Sparring Gloves, and a K'Sante.",
+  "desc": "Nhận 1 Ấn Heartsteel, 1 Găng Đấu Tập và 1 K'Sante.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_heartsteelcirclet.png"
  },
  {
@@ -5174,7 +5429,10 @@
   "nameEn": "Heartsteel Crown",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -5186,27 +5444,33 @@
  },
  {
   "id": "DA_19_HeartsteelPrismaticTour",
-  "name": "Heartsteel Prismatic Tour",
+  "name": "Heartsteel Nhạc Hội Muôn Màu",
   "nameEn": "Heartsteel Prismatic Tour",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "trait",
+   "misc"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [
    "DA_Heartsteel19"
   ],
-  "desc": "Gain the Heartsteel Prismatic Quest, 3 Heartsteel champions, a Lucky Item Chest, and 7 gold.\r\n\r\nHave Heartsteel allies deal damage, block damage, and heal health with 7 Heartsteel active!",
+  "desc": "Nhận Nhiệm Vụ Kim Cương Heartsteel, 3 tướng Heartsteel, 1 Rương Trang Bị May Mắn và 7 vàng.\r\n\r\nĐể các đồng đội Heartsteel gây sát thương, chặn sát thương và hồi máu khi đang kích hoạt 7 Heartsteel!",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_heartsteelprismatictour.png"
  },
  {
   "id": "DA_19_HeartsteelPrismaticTourPlus",
-  "name": "Heartsteel Prismatic Tour+",
+  "name": "Heartsteel Nhạc Hội Muôn Màu+",
   "nameEn": "Heartsteel Prismatic Tour+",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "trait",
+   "misc"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -5223,7 +5487,10 @@
   "nameEn": "Small Squad",
   "rarity": "Gold",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "combat",
+   "trait"
+  ],
   "rounds": [
    "2-1",
    "3-2",
@@ -5232,7 +5499,7 @@
   "traits": [
    "DA_Heartsteel19"
   ],
-  "desc": "Khi triển khai ít hơn 3 tướng Heartsteel, tăng các chỉ số cộng thêm của họ thêm 100%. Nhận 2 tướng Heartsteel.",
+  "desc": "Khi triển khai ít hơn 3 tướng Heartsteel, tăng các chỉ số cộng thêm của họ thêm 125%. Nhận 1 Sett và 1 Ezreal.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_augment19_heartsteel_smallsquad.png"
  },
  {
@@ -5241,14 +5508,17 @@
   "nameEn": "The Immortal Journey",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "3-2"
   ],
   "traits": [
    "DA_Heavenscale19"
   ],
-  "desc": "Gain a Xayah, a Spear of Shojin and 3 gold.",
+  "desc": "Nhận 1 Xayah, 1 Ngọn Giáo Shojin và 10 vàng.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_heavenscale19_theimmortaljourney.png"
  },
  {
@@ -5257,7 +5527,10 @@
   "nameEn": "Hitmaker Circlet",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -5265,7 +5538,7 @@
   "traits": [
    "DA_Hitmaker19"
   ],
-  "desc": "Gain a Hitmaker Emblem, a B.F. Sword, and a Senna.",
+  "desc": "Nhận 1 Ấn Hitmaker, 1 Kiếm B.F. và 1 Senna.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_hitmakercirclet.png"
  },
  {
@@ -5274,7 +5547,10 @@
   "nameEn": "Hitmaker Crown",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -5290,7 +5566,10 @@
   "nameEn": "Illbeats Circlet",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -5307,23 +5586,29 @@
   "nameEn": "Illbeats Crown",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [
    "DA_Illbeats19"
   ],
-  "desc": "Nhận 1 Ấn Illbeats, 1 Thú Tượng Thạch Giáp và 1 Braum.",
+  "desc": "Nhận 1 Ấn Illbeats, 1 Ngọn Giáo Shojin và 1 Draven.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_illbeatscrown.png"
  },
  {
   "id": "DA_19_IonicSparkCirclet",
-  "name": "Mordekaiser Poro Cổ Vũ",
+  "name": "Vòng Tròn Ionic Spark",
   "nameEn": "Ionic Spark Circlet",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -5331,7 +5616,7 @@
   "traits": [
    "DA_IonicSpark19"
   ],
-  "desc": "Gain an Ionic Spark Emblem, a Needlessly Large Rod, and a Briar.",
+  "desc": "Nhận 1 Ấn Ionic Spark, 1 Gậy Quá Khổ và 1 Briar.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_ionicsparkcirclet.png"
  },
  {
@@ -5340,14 +5625,17 @@
   "nameEn": "Ionic Spark Crown",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [
    "DA_IonicSpark19"
   ],
-  "desc": "Nhận 1 Ấn Ionic Spark, 1 Nỏ Sét và 1 Annie.",
+  "desc": "Nhận 1 Ấn Ionic Spark, 1 Áo Choàng Bạc và 1 Elise.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_ionicsparkcrown.png"
  },
  {
@@ -5356,14 +5644,18 @@
   "nameEn": "Forever Burning Brighter",
   "rarity": "Gold",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "combat",
+   "trait",
+   "scaling"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [
    "DA_IonicSpark19"
   ],
-  "desc": "Các tướng Ionic Spark của bạn nhận 8% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật, tăng vĩnh viễn thêm 1% với mỗi 30 món quà từ người hâm mộ. Nhận 3 tướng Ionic Spark.",
+  "desc": "Các tướng Ionic Spark của bạn nhận 5% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật, tăng vĩnh viễn thêm 1% với mỗi 50 món quà từ người hâm mộ. Nhận 1 Elise, 1 Yunara và 1 Annie.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_ionicspark19_foreverburningbrighter.png"
  },
  {
@@ -5372,23 +5664,29 @@
   "nameEn": "Ionic Spark Prismatic Tour",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "trait",
+   "misc"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [
    "DA_IonicSpark19"
   ],
-  "desc": "Gain the Ionic Spark Prismatic Quest, 3 Ionic Spark champions, a Lucky Item Chest, and 7 gold.\r\n\r\nWith 7 Ionic Spark active, collect album signatures over 10 rounds, then field 10 Ionic Spark!",
+  "desc": "Nhận Nhiệm Vụ Kim Cương Ionic Spark, 3 tướng Ionic Spark, 1 Rương Trang Bị May Mắn và 7 vàng.\r\n\r\nKhi 7 Ionic Spark đang kích hoạt, thu thập chữ ký album trong 10 vòng đấu, rồi triển khai 10 Ionic Spark!",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_ionicsparkprismatictour.png"
  },
  {
   "id": "DA_19_IonicSparkPrismaticTourPlus",
-  "name": "Ionic Spark Prismatic Tour+",
+  "name": "Ionic Spark Nhạc Hội Muôn Màu+",
   "nameEn": "Ionic Spark Prismatic Tour+",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "trait",
+   "misc"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -5405,7 +5703,10 @@
   "nameEn": "Light up the Sky",
   "rarity": "Gold",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "combat",
+   "trait"
+  ],
   "rounds": [
    "2-1",
    "3-2",
@@ -5414,7 +5715,7 @@
   "traits": [
    "DA_IonicSpark19"
   ],
-  "desc": "Sau mỗi 3 giây, 3 kẻ địch có Máu cao nhất chịu sát thương phép bằng 5% Máu tối đa + 1% với mỗi tướng Ionic Spark bạn đang triển khai. Nhận 3 tướng Ionic Spark.",
+  "desc": "Sau mỗi 3 giây, 3 kẻ địch có Máu cao nhất chịu sát thương phép bằng 5% Máu tối đa + 1% với mỗi tướng Ionic Spark bạn đang triển khai. Nhận 1 Elise, 1 Yunara và 1 Annie.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_ionicspark19_lightupthesky.png"
  },
  {
@@ -5423,7 +5724,10 @@
   "nameEn": "Our Hearts Aligned",
   "rarity": "Gold",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "combat",
+   "trait"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -5431,16 +5735,19 @@
   "traits": [
    "DA_IonicSpark19"
   ],
-  "desc": "Every time Ionic Spark champions collectively spend 600 Mana, they all gain a 10% max Health Shield for 6 seconds. Gain 3 Ionic Spark champions.",
+  "desc": "Mỗi khi các tướng Ionic Spark tiêu hao tổng cộng 650 Năng Lượng, họ nhận được Lá Chắn bằng 10% Máu tối đa trong 6 giây. Nhận 1 Elise, 1 Yunara và 1 Annie.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_ionicspark19_ourheartsaligned.png"
  },
  {
   "id": "DA_19_JazzCirclet",
-  "name": "Vòng Tròn Hiền Giả",
+  "name": "Vòng Tròn Jazz",
   "nameEn": "Jazz Circlet",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -5448,7 +5755,7 @@
   "traits": [
    "DA_Jazz19"
   ],
-  "desc": "Gain a Jazz Emblem, a Recurve Bow, and a Bard.",
+  "desc": "Nhận 1 Ấn Jazz, 1 Cung Gỗ và 1 Bard.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_jazzcirclet.png"
  },
  {
@@ -5457,14 +5764,17 @@
   "nameEn": "Jazz Crown",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [
    "DA_Jazz19"
   ],
-  "desc": "Nhận 1 Ấn Jazz, 1 Ngọn Giáo Shojin và 1 Lucian.",
+  "desc": "Nhận 1 Ấn Jazz, 1 Giáp Tâm Linh và 1 Galio.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_jazzcrown.png"
  },
  {
@@ -5473,7 +5783,10 @@
   "nameEn": "Dig on This",
   "rarity": "Gold",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "combat",
+   "trait"
+  ],
   "rounds": [
    "2-1",
    "3-2"
@@ -5490,7 +5803,10 @@
   "nameEn": "K/DA Circlet",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -5498,7 +5814,7 @@
   "traits": [
    "DA_KDA19"
   ],
-  "desc": "Nhận 1 Ấn K/DA, 1 Gậy Quá Khổ và 1 Leona.",
+  "desc": "Nhận 1 Ấn K/DA, 1 Gậy Quá Khổ và 1 Kai'Sa.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_kdacirclet.png"
  },
  {
@@ -5507,14 +5823,17 @@
   "nameEn": "K/DA Crown",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [
    "DA_KDA19"
   ],
-  "desc": "Nhận 1 Ấn K/DA, 1 Cuồng Đao Guinsoo và 1 Kai'Sa.",
+  "desc": "Nhận 1 Ấn K/DA, 1 Gậy Quá Khổ và 1 Neeko.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_kdacrown.png"
  },
  {
@@ -5523,7 +5842,10 @@
   "nameEn": "K/DA Prismatic Tour",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "trait",
+   "misc"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -5539,14 +5861,17 @@
   "nameEn": "K/DA Prismatic Tour+",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "trait",
+   "misc"
+  ],
   "rounds": [
    "3-2"
   ],
   "traits": [
    "DA_KDA19"
   ],
-  "desc": "Nhận Nhiệm Vụ Kim Cương K/DA, 3 tướng K/DA, 2 Máy Sao Chép Tí Hon, 2 Máy Sao Chép Tướng Cỡ Nhỏ và 6 lượt làm mới miễn phí.\r\n\r\nĐạt 21 cấp sao tướng K/DA!",
+  "desc": "Nhận Nhiệm Vụ Kim Cương K/DA, 3 tướng K/DA, 1 Máy Sao Chép Tí Hon, 1 Máy Sao Chép Tướng Cỡ Nhỏ và 6 lượt làm mới miễn phí.\r\n\r\nĐạt 21 cấp sao tướng K/DA!",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_kdaprismatictourplus.png"
  },
  {
@@ -5555,7 +5880,10 @@
   "nameEn": "Running Wild",
   "rarity": "Gold",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "combat",
+   "trait"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -5563,7 +5891,7 @@
   "traits": [
    "DA_KDA19"
   ],
-  "desc": "Khi bắt đầu giao tranh, những tướng Cầu Vồng Tối Thượng mạnh nhất của bạn không có trang bị 3 sẽ nhận được một trang bị đề xuất tạm thời và 250 1907 Fenerbahçe Esports MSI 2021. \"Nhận 1 Neeko và 1 Mũi Giáo Shojin.",
+  "desc": "Khi Bắt Đầu Giao Tranh, 2 tướng K/DA mạnh nhất không có 3 trang bị của bạn sẽ nhận một trang bị khuyên dùng tạm thời và 30 Máu. Nhận 1 Neeko và 1 Lillia.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_kda19_runningwild.png"
  },
  {
@@ -5572,14 +5900,17 @@
   "nameEn": "Star Power",
   "rarity": "Gold",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "econ",
+   "trait"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [
    "DA_KDA19"
   ],
-  "desc": "When you 2-star a K/DA champion, gain a free K/DA champion. Gain a Lillia and a Neeko.",
+  "desc": "Khi bạn nâng 1 tướng K/DA lên 2 sao, nhận miễn phí 1 tướng K/DA. Nhận 1 Lillia và 1 Neeko.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_kda19_starpower.png"
  },
  {
@@ -5588,46 +5919,57 @@
   "nameEn": "Management Track",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "econ",
+   "trait"
+  ],
   "rounds": [
    "3-2"
   ],
   "traits": [
    "DA_Manager19"
   ],
-  "desc": "Gain a Manager Emblem and a Leona. When champions gain bonuses from Manager there is a 40% chance to gain 1 gold. \r\n\r\nAfter collecting 40 gold from the Manager trait, gain a Dr. Mundo and a Warmog's Armor.",
+  "desc": "Nhận 1 Ấn Quản Lý và 1 Leona. Khi tướng nhận hiệu ứng thưởng từ Quản Lý, có 50% tỉ lệ nhận 1 vàng.\r\n\r\nSau khi thu được 35 vàng từ tộc/hệ Quản Lý, nhận 1 Dr. Mundo và 1 Giáp Máu Warmog.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_augment19_manager_managementtrack.png"
  },
  {
   "id": "DA_Augment19_Manager_ManagementTrackPlus",
-  "name": "Management Track+",
+  "name": "Tiến Trình Quản Lý+",
   "nameEn": "Management Track+",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "econ",
+   "trait"
+  ],
   "rounds": [
    "4-2"
   ],
   "traits": [
    "DA_Manager19"
   ],
-  "desc": "Gain a Manager Emblem and a Leona. When champions gain bonuses from Manager there is a 40% chance to gain 1 gold. \r\n\r\nAfter collecting 40 gold from the Manager trait, gain a Dr. Mundo and a Warmog's Armor.",
+  "desc": "Nhận 1 Ấn Quản Lý và 1 Leona. Khi tướng nhận hiệu ứng thưởng từ Quản Lý, có 50% tỉ lệ nhận 1 vàng.\r\n\r\nSau khi thu được 25 vàng từ tộc/hệ Quản Lý, nhận 1 Dr. Mundo và 1 Giáp Máu Warmog.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_augment19_manager_managementtrackplus.png"
  },
  {
   "id": "DA_Augment19_Manager_StakeholderMeeting",
-  "name": "Quản lý các bên liên quan",
+  "name": "Quản Lý Cổ Đông",
   "nameEn": "Stakeholder Management",
   "rarity": "Gold",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "combat",
+   "trait"
+  ],
   "rounds": [
    "3-2"
   ],
   "traits": [
    "DA_Manager19"
   ],
-  "desc": "Nhận thêm 2 ô Quản Lý. Tướng Quản Lý đặt ở ô Quản Lý nhận thêm 10% Máu tối đa và thêm 50% hiệu ứng thưởng từ ô. Sau 4 vòng đấu, nhận 1 Leona.",
+  "desc": "Nhận thêm 2 ô Quản Lý. Tướng Quản Lý đặt ở ô Quản Lý nhận thêm 10% Máu tối đa và thêm 50% hiệu ứng thưởng từ ô. Sau 4 vòng đấu, nhận 1 Leona và 2 tướng Phi Thường.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_augment19_manager_stakeholdermeeting.png"
  },
  {
@@ -5636,14 +5978,17 @@
   "nameEn": "Stakeholder Management+",
   "rarity": "Gold",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "combat",
+   "trait"
+  ],
   "rounds": [
    "4-2"
   ],
   "traits": [
    "DA_Manager19"
   ],
-  "desc": "Nhận thêm 2 ô Quản Lý. Tướng Quản Lý đặt ở ô Quản Lý nhận thêm 10% Máu tối đa và thêm 50% hiệu ứng thưởng từ ô. Nhận 1 Leona.",
+  "desc": "Nhận thêm 2 ô Quản Lý. Tướng Quản Lý đặt ở ô Quản Lý nhận thêm 10% Máu tối đa và thêm 50% hiệu ứng thưởng từ ô. Nhận 1 Leona và 2 tướng Phi Thường.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_augment19_manager_stakeholdermeetinglate.png"
  },
  {
@@ -5652,7 +5997,10 @@
   "nameEn": "Slayer Circlet",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -5660,7 +6008,7 @@
   "traits": [
    "DA_Mosher19"
   ],
-  "desc": "Nhận 1 Ấn Đồ Tể, 1 Giáp Lưới và 1 Yone.",
+  "desc": "Nhận 1 Ấn Đồ Tể, 1 Giáp Lưới và 1 Briar.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_moshercirclet.png"
  },
  {
@@ -5669,23 +6017,29 @@
   "nameEn": "Slayer Crown",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [
    "DA_Mosher19"
   ],
-  "desc": "Gain a Slayer Emblem, a Titan's Resolve, and a Briar.",
+  "desc": "Nhận 1 Ấn Đồ Tể, 1 Quyền Năng Khổng Lồ và 1 Camille.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_moshercrown.png"
  },
  {
   "id": "DA_19_OceanSongCirclet",
-  "name": "Beach Pop Circlet",
+  "name": "Vòng Tròn Beach Pop",
   "nameEn": "Beach Pop Circlet",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -5693,7 +6047,7 @@
   "traits": [
    "DA_OceanSong19"
   ],
-  "desc": "Nhận 1 Ấn Beach Pop, 1 Găng Đấu Tập và 1 Graves.",
+  "desc": "Nhận 1 Ấn Beach Pop, 1 Găng Đấu Tập và 1 Syndra.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_oceansongcirclet.png"
  },
  {
@@ -5702,14 +6056,17 @@
   "nameEn": "Beach Pop Crown",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [
    "DA_OceanSong19"
   ],
-  "desc": "Nhận một Quái Đá Krug Bãi Biển Pop, một Lee Sin và một Syndra.",
+  "desc": "Nhận 1 Ấn Beach Pop, 1 Bùa Xanh và 1 Syndra.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_oceansongcrown.png"
  },
  {
@@ -5718,7 +6075,10 @@
   "nameEn": "Unearthed Treasure",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "econ",
+   "trait"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -5734,7 +6094,10 @@
   "nameEn": "Pentakill Circlet",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -5742,7 +6105,7 @@
   "traits": [
    "DA_Pentakill19"
   ],
-  "desc": "Gain a Pentakill Emblem, a Negatron Cloak, and a Viego.",
+  "desc": "Nhận 1 Ấn Pentakill, 1 Áo Choàng Bạc và 1 Viego.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_pentakillcirclet.png"
  },
  {
@@ -5751,14 +6114,17 @@
   "nameEn": "Pentakill Crown",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [
    "DA_Pentakill19"
   ],
-  "desc": "Nhận 1 Ấn Pentakill, 1 Diệt Khổng Lồ và 1 Viego.",
+  "desc": "Nhận 1 Ấn Pentakill, 1 Cung Gỗ và 1 Gnar.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_pentakillcrown.png"
  },
  {
@@ -5767,14 +6133,18 @@
   "nameEn": "Gathering Storm",
   "rarity": "Gold",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "combat",
+   "trait",
+   "scaling"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [
    "DA_Pentakill19"
   ],
-  "desc": "Các tướng Pentakill của bạn nhận vĩnh viễn 8 Máu mỗi khi tộc/hệ Pentakill hành quyết một kẻ địch. Nhận 3 tướng Pentakill.",
+  "desc": "Các tướng Pentakill của bạn nhận vĩnh viễn 8 Máu mỗi khi tộc/hệ Pentakill hành quyết một kẻ địch. Nhận 1 Olaf, 1 Gnar và 1 Karthus.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_pentakill19_gatheringstorm.png"
  },
  {
@@ -5783,23 +6153,29 @@
   "nameEn": "Pentakill Prismatic Tour",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "trait",
+   "misc"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [
    "DA_Pentakill19"
   ],
-  "desc": "Gain the Pentakill Prismatic Quest, 3 Pentakill champions, a Lucky Item Chest, and 7 gold.\r\n\r\nWith 7 Pentakill active, have the Lightbringer get kills and reach level 10!",
+  "desc": "Nhận Nhiệm Vụ Kim Cương Pentakill, 3 tướng Pentakill, 1 Rương Trang Bị May Mắn và 7 vàng.\r\n\r\nKhi kích hoạt mốc 7 Pentakill, hãy để Lightbringer hạ gục kẻ địch và đạt cấp 10!",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_pentakillprismatictour.png"
  },
  {
   "id": "DA_19_PentakillPrismaticTourPlus",
-  "name": "Pentakill Prismatic Tour+",
+  "name": "Pentakill Nhạc Hội Muôn Màu+",
   "nameEn": "Pentakill Prismatic Tour+",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "trait",
+   "misc"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -5807,16 +6183,19 @@
   "traits": [
    "DA_Pentakill19"
   ],
-  "desc": "Nhận Nhiệm Vụ Kim Cương Pentakill, 3 tướng Pentakill, 2 trang bị thành phần và 10 vàng.\r\n\r\nĐạt cấp 10 và để một đồng minh Pentakill đạt chuỗi nhiều điểm hạ gục với 7 tướng Pentakill được kích hoạt!",
+  "desc": "Nhận Nhiệm Vụ Kim Cương Pentakill, 3 tướng Pentakill, 2 trang bị thành phần và 10 vàng.\r\n\r\nKhi kích hoạt mốc 7 Pentakill, hãy để Lightbringer hạ gục kẻ địch và đạt cấp 10!",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_pentakillprismatictourplus.png"
  },
  {
   "id": "DA_19_RenegadeCirclet",
-  "name": "Vương Miện Ngoại Đạo",
+  "name": "Vòng Tròn Ngoại Đạo",
   "nameEn": "Renegade Circlet",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -5824,7 +6203,7 @@
   "traits": [
    "DA_Renegade19"
   ],
-  "desc": "Gain a Renegade Emblem, a Sparring Gloves, and a 2-star Qiyana.",
+  "desc": "Nhận 1 Ấn Ngoại Đạo, 1 Găng Đấu Tập và 1 Qiyana 2 sao.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_renegadecirclet.png"
  },
  {
@@ -5833,14 +6212,17 @@
   "nameEn": "Renegade Crown",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [
    "DA_Renegade19"
   ],
-  "desc": "Gain a Renegade Emblem, a Hand of Justice, and a Qiyana.",
+  "desc": "Nhận 1 Ấn Ngoại Đạo, 1 Bàn Tay Công Lý và 1 Qiyana.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_renegadecrown.png"
  },
  {
@@ -5849,7 +6231,10 @@
   "nameEn": "High Rolling",
   "rarity": "Gold",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "econ",
+   "trait"
+  ],
   "rounds": [
    "2-1",
    "3-2"
@@ -5857,16 +6242,19 @@
   "traits": [
    "DA_Renegade19"
   ],
-  "desc": "Renegade kills have a chance to drop loot, scaling with Critical Strike Chance. The value of the loot given can also critically strike, granting even more loot. Gain a Qiyana.",
+  "desc": "Khi tướng Ngoại Đạo tiêu diệt kẻ địch, có cơ hội rớt ra báu vật, xác suất tăng theo Tỉ Lệ Chí Mạng. Giá trị của báu vật cũng có thể chí mạng, cho ra báu vật còn giá trị hơn. Nhận 1 Qiyana.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_renegade19_highrolling.png"
  },
  {
   "id": "DA_19_SwiftstrikerCirclet",
-  "name": "Swiftstriker Circlet",
+  "name": "Vòng Tròn Tốc Kích",
   "nameEn": "Swiftstriker Circlet",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -5883,14 +6271,17 @@
   "nameEn": "Swiftstriker Crown",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [
    "DA_Swiftstriker19"
   ],
-  "desc": "Nhận 1 Ấn Tốc Kích, 1 Kiếm Súng Hextech và 1 Bard.",
+  "desc": "Nhận 1 Ấn Tốc Kích, 1 Mũ Phù Thủy Rabadon và 1 Bard.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_swiftstrikercrown.png"
  },
  {
@@ -5899,14 +6290,18 @@
   "nameEn": "Death by a Thousand Cuts",
   "rarity": "Gold",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "econ",
+   "trait"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [
    "DA_Swiftstriker19"
   ],
-  "desc": "After 250 and 1000 Swiftstriker attacks, gain a Completed Item Anvil and 12 Gold. Gain a Ziggs and a Yunara.",
+  "desc": "Sau 250 và 1000 đòn đánh của tướng Tốc Kích, nhận 1 Gói Trang Bị Hoàn Chỉnh và 12 Vàng. Nhận 1 Ziggs và 1 Yunara.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_swiftstriker19_deathbyathousandcuts.png"
  },
  {
@@ -5915,7 +6310,10 @@
   "nameEn": "True Damage Circlet",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -5923,7 +6321,7 @@
   "traits": [
    "DA_TrueDamage19"
   ],
-  "desc": "Gain a True Damage Emblem, a Giant's Belt, and an Ekko.",
+  "desc": "Nhận 1 Ấn True Damage, 1 Đai Khổng Lồ và 1 Ekko.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_truedamagecirclet.png"
  },
  {
@@ -5932,7 +6330,10 @@
   "nameEn": "True Damage Crown",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "2-1"
   ],
@@ -5948,23 +6349,30 @@
   "nameEn": "Pain into Passion",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "combat",
+   "econ",
+   "trait"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [
    "DA_TrueDamage19"
   ],
-  "desc": "Ở Mặt A, tướng True Damage nhận 1% Tốc Độ Đánh và 10 Máu cho mỗi 30 Hào Nhoáng thu thập được. Ở Mặt B, nhận 3 Vàng sau khi thua giao tranh.\r\n\r\nNhận 3 tướng True Damage.",
+  "desc": "Ở Mặt A, tướng True Damage nhận 1% Tốc Độ Đánh và 10 Máu cho mỗi 30 Hào Nhoáng thu thập được. Ở Mặt B, nhận 3 Vàng sau khi thua giao tranh.\r\n\r\nNhận 1 Kennen, 1 Qiyana và 1 Senna.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_truedamage19_painintopassion.png"
  },
  {
   "id": "DA_19_TrueDamagePrismaticTour",
-  "name": "True Damage Prismatic Tour",
+  "name": "True Damage Nhạc Hội Muôn Màu",
   "nameEn": "True Damage Prismatic Tour",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "trait",
+   "misc"
+  ],
   "rounds": [
    "4-2"
   ],
@@ -5980,7 +6388,10 @@
   "nameEn": "Immortalized in Theater",
   "rarity": "Gold",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "combat",
+   "trait"
+  ],
   "rounds": [
    "2-1",
    "3-2",
@@ -5998,7 +6409,10 @@
   "nameEn": "Classical Circlet",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "3-2",
    "4-2"
@@ -6006,23 +6420,26 @@
   "traits": [
    "DA_Virtuosos19"
   ],
-  "desc": "Nhận 1 Ấn Cổ Điển, 1 Kiếm B.F. và 1 Jhin.",
+  "desc": "Nhận 1 Ấn Cổ Điển, 1 Nước Mắt Nữ Thần và 1 Renata 2 sao.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_virtuososcirclet.png"
  },
  {
   "id": "DA_19_VirtuososCrown",
-  "name": "Classical Crown",
+  "name": "Vương Miện Cổ Điển",
   "nameEn": "Classical Crown",
   "rarity": "Prismatic",
   "type": "trait",
-  "tags": [],
+  "tags": [
+   "items",
+   "trait"
+  ],
   "rounds": [
    "2-1"
   ],
   "traits": [
    "DA_Virtuosos19"
   ],
-  "desc": "Nhận 1 Ấn Cổ Điển, 1 Giáp Tâm Linh và 1 Nasus.",
+  "desc": "Nhận 1 Ấn Cổ Điển, 1 Thú Tượng Thạch Giáp và 1 Nasus.",
   "icon": "https://cdn.metatft.com/file/metatft/augments/da_19_virtuososcrown.png"
  }
 ]

@@ -4,7 +4,7 @@
   "name": "Freestyle",
   "nameEn": "Freestyle",
   "type": "unique",
-  "desc": "Akali nhận một nội tại khác nhau ở mỗi mặt của đĩa nhạc True Damage. Mặt A sinh vàng. Mặt B hồi Máu Người Chơi.",
+  "desc": "Akali nhận một nội tại khác nhau ở mỗi mặt của đĩa nhạc True Damage. Mặt A sinh vàng. Mặt B hồi máu người chơi.",
   "steps": [
    {
     "min": 1,
@@ -20,10 +20,10 @@
  },
  {
   "id": "DA_Alistar19_UniqueTrait",
-  "name": "Country",
+  "name": "Đồng Quê",
   "nameEn": "Country",
   "type": "unique",
-  "desc": "Bắt Đầu Giao Tranh: Nếu Alistar mạnh nhất của bạn có trên 500 Máu cộng thêm, hắn nhận 15% Chống Chịu.\r\n\r\nHiện Tại: ? Cộng Thêm",
+  "desc": "Bắt đầu giao tranh: Nếu Alistar mạnh nhất của bạn có trên 450 Máu cộng thêm, hắn nhận 15% Chống Chịu.\r\n\r\nHiện Tại: ? Cộng Thêm",
   "steps": [
    {
     "min": 1,
@@ -58,10 +58,10 @@
  },
  {
   "id": "DA_BaronNashor19_UniqueTrait",
-  "name": "One Monster Band",
+  "name": "Quái Vật Solo",
   "nameEn": "One Monster Band",
   "type": "unique",
-  "desc": "Baron Nashor takes up 2 team slots and is unstoppable. \r\n\r\nAfter the first time Baron Nashor casts, he envelops the board in song, stealing 5% Attack Damage, Ability Power, Attack Speed, and Critical Strike Chance from all enemies.",
+  "desc": "Baron Nashor chiếm 2 vị trí trong đội hình và không thể bị cản phá.\r\n\r\nSau lần đầu tiên Baron Nashor tung chiêu, hắn bao phủ bàn cờ trong tiếng hát, đánh cắp 5% Sức Mạnh Công Kích, Sức Mạnh Phép Thuật, Tốc Độ Đánh và Tỉ Lệ Chí Mạng từ tất cả kẻ địch.",
   "steps": [
    {
     "min": 1,
@@ -118,7 +118,7 @@
   "name": "Du Dương",
   "nameEn": "Melodic Heart",
   "type": "unique",
-  "desc": "For the first 12 seconds of combat, your strongest Gwen is surrounded by Mist and cannot be targeted by attacks. Allies gain 10% Durability while within the Mist.",
+  "desc": "Trong 12 giây đầu tiên của giao tranh, Gwen mạnh nhất của bạn sẽ được Màn Sương bao bọc và không thể bị các đòn đánh chọn làm mục tiêu. Đồng đội tăng 10% Chống Chịu khi đứng trong Màn Sương.",
   "steps": [
    {
     "min": 1,
@@ -137,7 +137,7 @@
   "name": "Ân Phong",
   "nameEn": "Windblessed",
   "type": "unique",
-  "desc": "Bắt Đầu Giao Tranh: Janna mạnh nhất của bạn phóng ra 1 cơn lốc di chuyển về phía trước, hất tung những kẻ địch trên đường bay trong 1.25 giây.",
+  "desc": "Bắt Đầu Giao Tranh: Janna mạnh nhất của bạn phóng ra 1 cơn lốc di chuyển về phía trước, hất tung những kẻ địch trên đường bay trong 1.25/1.75/99 giây.",
   "steps": [
    {
     "min": 1,
@@ -153,10 +153,10 @@
  },
  {
   "id": "DA_Malzahar19_UniqueTrait",
-  "name": "Composer",
+  "name": "Nhạc Sĩ",
   "nameEn": "Composer",
   "type": "unique",
-  "desc": "Nhạc Cụ có thể xuất hiện trong cửa hàng của bạn! Mỗi bậc độ hiếm có 1 nhạc cụ.\r\n\r\nVới mỗi nhạc cụ bạn sở hữu, đội của bạn nhận thêm 3% Sức Mạnh Phép Thuật. Malzahar nhận gấp đôi.\r\n\r\nNếu đã gây 60000 sát thương và bạn sở hữu đủ 5 nhạc cụ, Malzahar sẽ sáng tác nên kiệt tác của mình, mở khóa Baron Nashor.",
+  "desc": "Nhạc Cụ có thể xuất hiện trong Cửa Hàng của bạn! Mỗi bậc độ hiếm có 1 nhạc cụ.\r\n\r\nVới mỗi nhạc cụ bạn sở hữu, đội của bạn nhận thêm 3% Sức Mạnh Phép Thuật. Malzahar nhận gấp đôi.\r\n\r\nNếu đã gây 60000 sát thương và bạn sở hữu đủ 5 nhạc cụ, Malzahar sẽ sáng tác nên kiệt tác của mình, mở khóa Baron Nashor.",
   "steps": [
    {
     "min": 1,
@@ -213,7 +213,7 @@
   "name": "Disco",
   "nameEn": "Disco",
   "type": "unique",
-  "desc": "Your team heals for 0.8% max Health per second. \r\n\r\nEnter Disco Fever after casting 6 times, granting your team 125% Attack Speed.",
+  "desc": "Đội của bạn hồi 0.8% Máu tối đa mỗi giây. \r\n\r\nTiến vào trạng thái Cơn Sốt Disco sau 6 lần thi triển, cho đội của bạn 125% Tốc Độ Đánh.",
   "steps": [
    {
     "min": 1,
@@ -232,7 +232,7 @@
   "name": "Boy Band",
   "nameEn": "Boy Band",
   "type": "unique",
-  "desc": "Rakan được hộ tống bởi 2 phân thân có thể đặt trên bàn đấu, mỗi phân thân sở hữu 50% Máu tối đa của Rakan, gây 30% sát thương và sao chép các Trang Bị Hoàn Chỉnh, Trang Bị Ánh Sáng và trang bị Ấn của anh.",
+  "desc": "Rakan được hộ tống bởi 2 phân thân có thể đặt trên bàn đấu, mỗi phân thân sở hữu 50% Máu tối đa của Rakan, gây 30% sát thương và sao chép các trang bị hoàn chỉnh, Trang Bị Ánh Sáng và trang bị Ấn của anh.",
   "steps": [
    {
     "min": 1,
@@ -251,7 +251,7 @@
   "name": "Phối Nhịp",
   "nameEn": "Beat Master",
   "type": "unique",
-  "desc": "At 50% max Health, Rell mounts up and fully heals over 2 seconds.\r\n\r\nWhile mounted, her max Mana is reduced by 40 and every 3rd attack deals 1/1/500% of her total Armor and Magic Resist as magic damage in a line.",
+  "desc": "Ở mức 50% Máu, Rell lên ngựa và hồi đầy máu trong 1.5 giây.\r\n\r\nKhi cưỡi ngựa, Năng Lượng tối đa của cô giảm đi 45 và mỗi đòn đánh thứ 3 sẽ gây sát thương phép trên một đường thẳng bằng 1/1/500% tổng Giáp và Kháng Phép của cô.",
   "steps": [
    {
     "min": 1,
@@ -267,7 +267,7 @@
  },
  {
   "id": "DA_Seraphine19_IndieTrait",
-  "name": "Ca Sĩ Độc Lập",
+  "name": "Indie",
   "nameEn": "Indie",
   "type": "unique",
   "desc": "Sau giao tranh, Seraphine thu hút người theo dõi mới, cho bạn 1 tướng ngẫu nhiên.\r\n\r\nKhi bạn nâng 1 tướng lên 3 sao, cô ấy trở thành Tân Binh, nâng cấp Kỹ Năng của mình và cho bạn 1 phần thưởng đặc biệt dành cho người đăng ký.\r\n\r\nSau khi nâng 4 tướng lên 3 sao, cô ấy trở thành Siêu Sao!",
@@ -314,7 +314,7 @@
     "min": 1,
     "max": 1000,
     "style": 6,
-    "desc": "Whenever a Hyperpop champion deals 2500 damage or takes 2500 damage, store an extra Hyperpop Hype.\r\n\r\nHype Stored This Combat: ?"
+    "desc": "Mỗi khi một tướng Hyperpop gây 2500 sát thương hoặc chịu 2500 sát thương, tích thêm 1 điểm Phấn Khích cho Hyperpop.\r\n\r\nĐiểm Phấn Khích Đã Tích Trong Giao Tranh Này: ?"
    }
   ],
   "units": [
@@ -377,13 +377,13 @@
     "min": 4,
     "max": 5,
     "style": 3,
-    "desc": "(4) 18% SMPT, 50% SMPT với Pháp Sư"
+    "desc": "(4) 18% SMPT, 0% SMPT cho Pháp Sư"
    },
    {
     "min": 6,
     "max": 1000,
     "style": 4,
-    "desc": "(6) 30% SMPT, 70% SMPT cho Pháp Sư"
+    "desc": "(6) 30% SMPT, 75% SMPT cho Pháp Sư"
    }
   ],
   "units": [
@@ -439,31 +439,31 @@
   "name": "Biên Đạo",
   "nameEn": "Choreographer",
   "type": "class",
-  "desc": "Đồng minh bắt đầu ở 2 hàng trước sẽ nhận Lá Chắn. Tất cả các đồng minh khác sẽ nhận Khuếch Đại Sát Thương. Biên Đạo nhận gấp đôi.",
+  "desc": "Đồng minh bắt đầu ở 2 hàng trước sẽ nhận Lá Chắn. Tất cả các đồng minh khác sẽ nhận Khuếch Đại Sát Thương. Tướng Biên Đạo nhận gấp đôi.",
   "steps": [
    {
     "min": 2,
     "max": 2,
     "style": 1,
-    "desc": "(2) 150 Shield; 6% Khuếch đại ST"
+    "desc": "(2) 150 Lá Chắn; 6% Khuếch đại ST"
    },
    {
     "min": 3,
     "max": 3,
     "style": 3,
-    "desc": "(3) 225 Lá Chắn; 10% Khuếch đại ST"
+    "desc": "(3) 225 Lá Chắn; 9% Khuếch đại ST"
    },
    {
     "min": 4,
     "max": 4,
     "style": 3,
-    "desc": "(4) 375 Lá Chắn; 10% Khuếch đại ST"
+    "desc": "(4) 375 Lá Chắn; 13% Khuếch đại ST"
    },
    {
     "min": 5,
     "max": 1000,
     "style": 4,
-    "desc": "(5) 550 Lá Chắn; 20% Khuếch đại ST"
+    "desc": "(5) 550 Lá Chắn; 18% Khuếch đại ST"
    }
   ],
   "units": [
@@ -489,13 +489,13 @@
     "min": 3,
     "max": 4,
     "style": 1,
-    "desc": "(3) 8% SMCK+SMPT"
+    "desc": "(3) 12% SMCK+SMPT"
    },
    {
     "min": 5,
     "max": 1000,
     "style": 4,
-    "desc": "(5) 20% SMCK+SMPT"
+    "desc": "(5) 22% SMCK+SMPT"
    }
   ],
   "units": [
@@ -520,19 +520,19 @@
     "min": 4,
     "max": 4,
     "style": 3,
-    "desc": "(4) He heals for 10% of damage dealt by Rock champions."
+    "desc": "(4) Hắn hồi máu bằng 10% sát thương do tướng Rock gây ra."
    },
    {
     "min": 5,
     "max": 6,
     "style": 3,
-    "desc": "(5) On cast, he fires a massive blast through the most enemies!"
+    "desc": "(5) Khi tung chiêu, hắn tung ra 1 phát bắn khổng lồ xuyên qua nhiều kẻ địch nhất!"
    },
    {
     "min": 7,
     "max": 300,
     "style": 4,
-    "desc": "(7) Sau mỗi 3 giây nó tồn tại, 2 tia đạn bắn vào kẻ địch ở gần, lặp lại 15% sát thương các tướng Rock đã gây ra dưới dạng sát thương phép."
+    "desc": "(7) Sau mỗi 3 giây nó tồn tại, 2 tia đạn bắn vào kẻ địch ở gần, lặp lại 18% sát thương các tướng Rock đã gây ra dưới dạng sát thương phép."
    }
   ],
   "units": [
@@ -571,7 +571,7 @@
   "name": "Encore",
   "nameEn": "Encore",
   "type": "class",
-  "desc": "Khi các tướng Encore bắn ra đường đạn bằng kỹ năng của mình, họ bắn thêm một đường đạn với hiệu quả giảm đi.",
+  "desc": "Khi các tướng Encore bắn ra đường đạn bằng Kỹ Năng của mình, họ bắn thêm một đường đạn với hiệu quả giảm đi.",
   "steps": [
    {
     "min": 2,
@@ -583,7 +583,7 @@
     "min": 4,
     "max": 1000,
     "style": 4,
-    "desc": "(4) 50% effectiveness"
+    "desc": "(4) 50% hiệu lực"
    }
   ],
   "units": [
@@ -608,13 +608,13 @@
     "min": 2,
     "max": 3,
     "style": 1,
-    "desc": "(2) 15% Máu, tăng thành 25% Máu"
+    "desc": "(2) 15% Máu, tăng lên thành 25% Máu"
    },
    {
     "min": 4,
     "max": 5,
     "style": 3,
-    "desc": "(4) 22% Máu, increased to 40% Máu"
+    "desc": "(4) 22% Máu, tăng lên thành 40% Máu"
    },
    {
     "min": 6,
@@ -642,7 +642,7 @@
   "name": "Hyperpop",
   "nameEn": "Hyperpop",
   "type": "origin",
-  "desc": "Tướng Hyperpop nhận Máu và Tốc Độ Đánh. Sau giao tranh người chơi, họ tạo ra 4/6/12/40 Phấn Khích dựa trên cấp sao của mình + 1 Phấn Khích với mỗi lần tham gia hạ gục.\r\n\r\nMỗi khi bạn đạt Cấp Phấn Khích mới, nhận các phần thưởng đặc biệt! Ở các mốc hệ cao hơn, nhận thêm Phấn Khích!",
+  "desc": "Tướng Hyperpop nhận Máu và Tốc Độ Đánh. Sau giao tranh người chơi, họ tạo ra 3/6/12/40 Phấn Khích dựa trên cấp sao của mình + 1 Phấn Khích với mỗi lần tham gia hạ gục.\r\n\r\nMỗi khi bạn đạt Cấp Phấn Khích mới, nhận các phần thưởng đặc biệt! Ở các mốc hệ cao hơn, nhận thêm Phấn Khích!",
   "steps": [
    {
     "min": 2,
@@ -654,19 +654,19 @@
     "min": 3,
     "max": 3,
     "style": 3,
-    "desc": "(3) 100 Máu, 15% Tốc đánh, 1.5x Phấn Khích"
+    "desc": "(3) 100 Máu, 10% Tốc đánh, 1.5x Phấn Khích"
    },
    {
     "min": 4,
     "max": 4,
     "style": 3,
-    "desc": "(4) 250 Máu, 25% Tốc đánh, 3x Phấn Khích"
+    "desc": "(4) 200 Máu, 20% Tốc đánh, 2.5x Phấn Khích"
    },
    {
     "min": 5,
     "max": 1000,
     "style": 4,
-    "desc": "(5) 400 Máu, 40% Tốc đánh, 3.5x Phấn Khích"
+    "desc": "(5) 350 Máu, 33% Tốc đánh, 3x Phấn Khích"
    }
   ],
   "units": [
@@ -689,13 +689,13 @@
     "min": 1,
     "max": 2,
     "style": 1,
-    "desc": "(1) Heartsteel members grant your team bonuses."
+    "desc": "(1) Các thành viên Heartsteel trao cho đội của bạn hiệu ứng thưởng."
    },
    {
     "min": 3,
     "max": 4,
     "style": 3,
-    "desc": "(3) Choose a Bias, empowering their Ability."
+    "desc": "(3) Chọn 1 Bias, cường hóa Kỹ Năng của tướng đó."
    },
    {
     "min": 5,
@@ -707,13 +707,13 @@
     "min": 7,
     "max": 6,
     "style": 4,
-    "desc": "(7) Tướng Heartsteel nhận thêm 150% hiệu ứng thưởng Heartsteel đang kích hoạt."
+    "desc": "(7) Tướng Heartsteel nhận thêm 120% hiệu ứng thưởng Heartsteel đang kích hoạt."
    },
    {
     "min": 7,
     "max": 300,
     "style": 5,
-    "desc": "(7) Heartsteel champions gain an additional 150% of active Heartsteel bonuses.\r\nPrismatic: Buckle up—HEARTSTEEL IS BACK!"
+    "desc": "(7) Tướng Heartsteel nhận thêm 120% hiệu ứng thưởng Heartsteel đang kích hoạt.\r\nKim Cương: Hãy chuẩn bị tinh thần - HEARTSTEEL ĐÃ TRỞ LẠI!"
    }
   ],
   "units": [
@@ -773,13 +773,13 @@
     "min": 2,
     "max": 3,
     "style": 1,
-    "desc": "(2) 0 Tai To Mặt Lớn, 20% SMCK"
+    "desc": "(2) 0 Tai To Mặt Lớn, 0% SMCK"
    },
    {
     "min": 4,
     "max": 1000,
     "style": 4,
-    "desc": "(4) 2 Tai To Mặt Lớn, 35% SMCK"
+    "desc": "(4) 2 Tai To Mặt Lớn, 40% SMCK"
    }
   ],
   "units": [
@@ -803,19 +803,19 @@
     "min": 2,
     "max": 2,
     "style": 1,
-    "desc": "(2) 10 Decibels"
+    "desc": "(2) 10 Decibel"
    },
    {
     "min": 3,
     "max": 3,
     "style": 3,
-    "desc": "(3) 10 Decibels"
+    "desc": "(3) 15 Decibel"
    },
    {
     "min": 4,
     "max": 300,
     "style": 4,
-    "desc": "(4) 18 Decibels. The mix is 50% stronger."
+    "desc": "(4) 18 Decibel. Bản phối sẽ mạnh hơn 65%."
    }
   ],
   "units": [
@@ -843,13 +843,13 @@
     "min": 5,
     "max": 6,
     "style": 3,
-    "desc": "(5) 250 Máu; Những món quà được cá nhân hóa, cho 25% SMCK hoặc 25% SMPT"
+    "desc": "(5) 225 Máu; Những món quà được cá nhân hóa, cho 22% SMCK hoặc 22% SMPT"
    },
    {
     "min": 7,
     "max": 9,
     "style": 4,
-    "desc": "(7) 550 Máu; Sau mỗi 2 giao tranh người chơi, nhận vàng và 1 vật phẩm tiêu thụ!"
+    "desc": "(7) 400 Máu; Sau mỗi 2 giao tranh người chơi, nhận vàng và 1 vật phẩm tiêu thụ!"
    },
    {
     "min": 10,
@@ -884,19 +884,19 @@
     "min": 2,
     "max": 2,
     "style": 1,
-    "desc": "(2) 1.5% , 1%"
+    "desc": "(2) 1% , 1%"
    },
    {
     "min": 3,
     "max": 3,
     "style": 3,
-    "desc": "(3) 2.5% , 1.5%"
+    "desc": "(3) 1.5% , 1.5%"
    },
    {
     "min": 4,
     "max": 300,
     "style": 4,
-    "desc": "(4) 3.5% , 2%"
+    "desc": "(4) 2% , 1.75%"
    }
   ],
   "units": [
@@ -912,19 +912,19 @@
   "name": "Dũng Sĩ",
   "nameEn": "Juggernaut",
   "type": "class",
-  "desc": "Juggernauts gain Durability, increasing based on their missing Health.",
+  "desc": "Các tướng Dũng Sĩ nhận Chống Chịu, tăng thêm dựa trên Máu đã mất của họ.",
   "steps": [
    {
     "min": 2,
     "max": 3,
     "style": 1,
-    "desc": "(2) 15% Bền bỉ đến 25% Bền bỉ"
+    "desc": "(2) 18% Bền bỉ - 25% Bền bỉ"
    },
    {
     "min": 4,
     "max": 5,
     "style": 3,
-    "desc": "(4) 15% Bền bỉ - 35% Bền bỉ"
+    "desc": "(4) 28% Bền bỉ - 35% Bền bỉ"
    },
    {
     "min": 6,
@@ -951,25 +951,25 @@
   "name": "K/DA",
   "nameEn": "K/DA",
   "type": "origin",
-  "desc": "Các tướng K/DA phát hành bài hát mới dựa trên tổng cấp sao của họ. Khi Bắt Đầu Giao Tranh và sau 8 giây, họ nhận sức mạnh với mỗi bài hát của mình.",
+  "desc": "Các tướng K/DA phát hành bài hát mới dựa trên tổng cấp sao của họ. Khi bắt đầu giao tranh và sau 8 giây, họ nhận sức mạnh với mỗi bài hát của mình.",
   "steps": [
    {
     "min": 3,
     "max": 4,
     "style": 1,
-    "desc": "(3) POP/STARS: Giảm 10% Năng Lượng tối đa."
+    "desc": "(3) POP/STARS: Kỹ Năng tiêu hao ít hơn 10% Năng Lượng."
    },
    {
     "min": 5,
     "max": 6,
     "style": 3,
-    "desc": "(5) DRUM GO DUM: 12% Shield for 8 seconds."
+    "desc": "(5) DRUM GO DUM: 12% Lá chắn trong 8 giây."
    },
    {
     "min": 7,
     "max": 9,
     "style": 3,
-    "desc": "(7) VILLAIN: 60% giảm dần theo thời gian trong 8 giây."
+    "desc": "(7) VILLAIN: 45% giảm dần theo thời gian trong 8 giây."
    },
    {
     "min": 10,
@@ -981,13 +981,13 @@
     "min": 13,
     "max": 14,
     "style": 3,
-    "desc": "(13) WATCH ME: Làm Choáng tất cả kẻ địch trong 1 giây."
+    "desc": "(13) WATCH ME: Làm Choáng tất cả kẻ địch trong 0.8 giây."
    },
    {
     "min": 15,
     "max": 20,
     "style": 4,
-    "desc": "(15) FIRESTARTER: Kẻ địch chịu 12% sát thương phép theo Máu tối đa trong 8 giây."
+    "desc": "(15) FIRESTARTER: Kẻ địch chịu 8% sát thương phép theo Máu tối đa trong 8 giây."
    },
    {
     "min": 21,
@@ -1014,7 +1014,7 @@
   "name": "Quản Lý",
   "nameEn": "Manager",
   "type": "class",
-  "desc": "Thần Tượng - Nhận 1 ô hào quang. Đồng minh bắt đầu giao tranh trong đó nhận được các chỉ số cộng thêm khi bắt đầu giao tranh và mỗi 5 giây.",
+  "desc": "Nhận 1 ô hào quang. Đồng minh đứng trên ô đó nhận hiệu ứng thưởng khi bắt đầu giao tranh và sau mỗi 5 giây.",
   "steps": [
    {
     "min": 2,
@@ -1032,7 +1032,7 @@
     "min": 4,
     "max": 1000,
     "style": 4,
-    "desc": "(4) AND they drop 1 Gold! (Total: ?)"
+    "desc": "(4) VÀ họ rơi ra 1 Vàng! (Tổng cộng: ?)"
    }
   ],
   "units": [
@@ -1059,13 +1059,13 @@
     "min": 4,
     "max": 5,
     "style": 3,
-    "desc": "(4) 40% Tốc đánh, 10% Hút máu toàn phần"
+    "desc": "(4) 35% Tốc đánh, 10% Hút máu toàn phần"
    },
    {
     "min": 6,
     "max": 1000,
     "style": 4,
-    "desc": "(6) 65% Tốc đánh, 12% Hút máu toàn phần"
+    "desc": "(6) 55% Tốc đánh, 12% Hút máu toàn phần"
    }
   ],
   "units": [
@@ -1134,7 +1134,7 @@
     "min": 3,
     "max": 4,
     "style": 1,
-    "desc": "(3) 0% , 2 enemies"
+    "desc": "(3) 0% , 2 kẻ địch"
    },
    {
     "min": 5,
@@ -1146,7 +1146,7 @@
     "min": 7,
     "max": 6,
     "style": 4,
-    "desc": "(7) 35% , 4 kẻ địch. Kẻ địch đầu tiên bị hạ gục thay vào đó sẽ triệu hồi Hầm Mộ Thép."
+    "desc": "(7) 35% , 4 kẻ địch. Kẻ địch đầu tiên bị hạ gục thay vào đó sẽ triệu hồi Nữ Kỵ Sĩ Thép."
    },
    {
     "min": 7,
@@ -1226,19 +1226,19 @@
     "min": 3,
     "max": 3,
     "style": 3,
-    "desc": "(3) 15% Chí mạng, 18% ST chí mạng"
+    "desc": "(3) 15% Chí mạng, 12% ST chí mạng"
    },
    {
     "min": 4,
     "max": 4,
     "style": 3,
-    "desc": "(4) 25% Chí mạng, 22% ST chí mạng"
+    "desc": "(4) 25% Chí mạng, 20% ST chí mạng"
    },
    {
     "min": 5,
     "max": 1000,
     "style": 4,
-    "desc": "(5) 35% Chí mạng, 25% ST chí mạng Ngoài ra, Ngoại Đạo nhận 10% Chống Chịu."
+    "desc": "(5) 35% Chí mạng, 22% ST chí mạng Ngoài ra, Ngoại Đạo nhận 10% Chống Chịu."
    }
   ],
   "units": [
@@ -1262,13 +1262,13 @@
     "min": 1,
     "max": 1,
     "style": 1,
-    "desc": "(1) Đội của bạn chịu ít hơn 6% sát thương từ các kỹ năng."
+    "desc": "(1) Đội của bạn chịu ít hơn 6% sát thương từ các Kỹ Năng."
    },
    {
     "min": 2,
     "max": 300,
     "style": 4,
-    "desc": "(2) Mel và Rell mạnh nhất của bạn được liên kết linh hồn. 70% sát thương Mel phải nhận sẽ được chuyển sang Rell. Rell hồi máu bằng 20% sát thương do Mel gây ra."
+    "desc": "(2) Mel và Rell mạnh nhất của bạn được liên kết linh hồn. 70% sát thương Mel phải nhận sẽ được chuyển sang Rell. Rell hồi máu bằng 25% sát thương do Mel gây ra."
    }
   ],
   "units": [
@@ -1282,7 +1282,7 @@
   "name": "Tốc Kích",
   "nameEn": "Swiftstriker",
   "type": "class",
-  "desc": "Your team gains 10% Attack Speed. \r\n\r\nSwiftstrikers gain more every 2 seconds, up to 5 times.",
+  "desc": "Đội của bạn nhận thêm 10% Tốc Độ Đánh. \r\n\r\nTướng Tốc Kích nhận nhiều hơn sau mỗi 2 giây, tối đa 5 lần.",
   "steps": [
    {
     "min": 2,
@@ -1294,19 +1294,19 @@
     "min": 3,
     "max": 3,
     "style": 3,
-    "desc": "(3) 7% Tốc đánh per stack"
+    "desc": "(3) 8% Tốc đánh mỗi cộng dồn"
    },
    {
     "min": 4,
     "max": 4,
     "style": 3,
-    "desc": "(4) 13% Tốc đánh per stack"
+    "desc": "(4) 8% Tốc đánh mỗi cộng dồn"
    },
    {
     "min": 5,
     "max": 1000,
     "style": 4,
-    "desc": "(5) 20% Tốc đánh per stack"
+    "desc": "(5) 22% Tốc đánh mỗi cộng dồn"
    }
   ],
   "units": [
@@ -1323,28 +1323,28 @@
  },
  {
   "id": "DA_Trickshot19",
-  "name": "Trickshot",
+  "name": "Xạ Thuật Sư",
   "nameEn": "Trickshot",
   "type": "class",
-  "desc": "Trickshots' attacks and Abilities ricochet. Each ricochet deals a percentage of the previous bounce's damage.",
+  "desc": "Đòn Đánh và Kỹ Năng của tướng Xạ Thuật Sư có thể nảy bật. Mỗi lần nảy sẽ gây một phần sát thương của lần nảy bật trước đó.",
   "steps": [
    {
     "min": 2,
     "max": 2,
     "style": 1,
-    "desc": "(2) 1 richochet; 22% of previous damage"
+    "desc": "(2) 1 lần nảy; 22% sát thương trước đó"
    },
    {
     "min": 3,
     "max": 3,
     "style": 3,
-    "desc": "(3) 1 lần nảy; 33% sát thương của lần trước"
+    "desc": "(3) 1 lần nảy; 30% sát thương của lần trước"
    },
    {
     "min": 4,
     "max": 300,
     "style": 4,
-    "desc": "(4) 2 lần nảy; 33% sát thương của lần trước"
+    "desc": "(4) 2 lần nảy; 30% sát thương của lần trước"
    }
   ],
   "units": [
@@ -1362,7 +1362,7 @@
   "name": "True Damage",
   "nameEn": "True Damage",
   "type": "origin",
-  "desc": "Khi ở phe A, nhận Bling khi thắng giao tranh với người chơi. Ở phe B-Side, nhận Bling khi thua.Cứ mỗi 4 vòng, hãy chọn đổi Bling lấy phần thưởng hoặc Tiếp Tục Tích Lũy.",
+  "desc": "Khi ở Mặt A, nhận Hào Nhoáng khi thắng giao tranh người chơi. Khi ở Mặt B, nhận Hào Nhoáng khi thua.\r\n\r\nMỗi 4 vòng, hãy chọn chuyển Hào Nhoáng thành phần thưởng hoặc Tiếp Tục Vươn Lên.",
   "steps": [
    {
     "min": 3,
@@ -1374,7 +1374,7 @@
     "min": 3,
     "max": 4,
     "style": 1,
-    "desc": "Mặt B: Thua\r\n3) Sau khi thua, nhận 14 Hào Nhoáng + 6 cho mỗi trận thua liên tiếp ở Mặt B. Nếu bạn thắng, mất đi 50% Hào Nhoáng."
+    "desc": "Mặt B: Thua\r\n3) Sau khi thua, nhận 20 Hào Nhoáng + 4 cho mỗi trận thua liên tiếp ở Mặt B. Nếu bạn thắng, mất đi 20% Hào Nhoáng."
    },
    {
     "min": 5,
@@ -1386,13 +1386,13 @@
     "min": 5,
     "max": 4,
     "style": 5,
-    "desc": "5) 67% sát thương chuẩn. Nhận 10 Hào Nhoáng khi hạ gục kẻ địch và thêm 30 Hào Nhoáng nếu thắng giao tranh.\r\nKim Cương: KNOW MY NAME vang lên từ máy hát đĩa!\r\nCác thành viên True Damage gây thêm 99% sát thương chuẩn và nhận gấp đôi hào nhoáng."
+    "desc": "5) 67% sát thương chuẩn. 10 Hào Nhoáng khi hạ gục + 30 nếu bạn thắng giao tranh.\r\nKim Cương: KNOW MY NAME vang lên từ máy phát nhạc!\r\nCác thành viên True Damage gây 99% sát thương chuẩn cộng thêm và nhận gấp đôi hào nhoáng."
    },
    {
     "min": 5,
     "max": 4,
     "style": 4,
-    "desc": "5) Each round after combat, heal 2 player Health and gain 2 XP."
+    "desc": "5) Mỗi vòng đấu sau giao tranh, hồi 2 Máu người chơi và nhận 2 XP."
    },
    {
     "min": 5,
@@ -1417,19 +1417,19 @@
   "name": "Cổ Điển",
   "nameEn": "Classical",
   "type": "origin",
-  "desc": "Classical champions Captivate enemies in unique ways. They gain Damage Amp, increased by 1% every 6 seconds an enemy is Captivated.",
+  "desc": "Các tướng Cổ Điển sẽ Mê Hoặc kẻ địch theo những cách độc đáo. Họ nhận Khuếch Đại Sát Thương, tăng thêm 1% sau mỗi 6 giây kẻ địch bị Mê Hoặc.",
   "steps": [
    {
     "min": 2,
     "max": 3,
     "style": 1,
-    "desc": "(2) 8% Khuếch đại ST; những kẻ bị Mê Hoặc gây 10% sát thương giảm."
+    "desc": "(2) 8% Khuếch đại ST; kẻ bị Mê Hoặc gây ít đi10% sát thương."
    },
    {
     "min": 4,
     "max": 5,
     "style": 3,
-    "desc": "(4) 20% Khuếch đại ST; những kẻ bị Thu Hút sẽ ném hoa hồng khi bị hạ gục, hồi máu cho một tướng Cổ Điển bằng 10% Máu"
+    "desc": "(4) 20% Khuếch đại ST; những kẻ bị Mê Hoặc sẽ ném hoa hồng khi bị hạ gục, hồi máu cho một tướng Cổ Điển bằng 10% Máu"
    },
    {
     "min": 6,

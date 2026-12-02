@@ -1,650 +1,82 @@
 {
- "DA_Kobuko19": {
-  "items": [
-   {
-    "id": "DA_GargoyleStoneplate",
-    "count": 13478,
-    "avg": 2.31
-   },
-   {
-    "id": "DA_SpiritVisage",
-    "count": 6739,
-    "avg": 2.31
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427000",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage"
-    ],
-    "avg": 2.2587,
-    "count": 6261
-   },
-   {
-    "comp": "427001",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage"
-    ],
-    "avg": 2.9289,
-    "count": 478
-   }
-  ]
- },
- "DA_Ziggs19": {
-  "items": [
-   {
-    "id": "DA_GuinsoosRageblade",
-    "count": 7686,
-    "avg": 2.62
-   },
-   {
-    "id": "DA_JeweledGauntlet",
-    "count": 7550,
-    "avg": 2.61
-   },
-   {
-    "id": "DA_StrikersFlail",
-    "count": 7550,
-    "avg": 2.61
-   },
-   {
-    "id": "DA_ArchangelsStaff",
-    "count": 136,
-    "avg": 3.1
-   },
-   {
-    "id": "DA_HextechGunblade",
-    "count": 136,
-    "avg": 3.1
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427000",
-    "items": [
-     "DA_GuinsoosRageblade",
-     "DA_JeweledGauntlet",
-     "DA_StrikersFlail"
-    ],
-    "avg": 2.6102,
-    "count": 7550
-   },
-   {
-    "comp": "427001",
-    "items": [
-     "DA_ArchangelsStaff",
-     "DA_GuinsoosRageblade",
-     "DA_HextechGunblade"
-    ],
-    "avg": 3.1029,
-    "count": 136
-   }
-  ]
- },
- "DA_Teemo19": {
-  "items": [
-   {
-    "id": "DA_SpearOfShojin",
-    "count": 3854,
-    "avg": 1.96
-   },
-   {
-    "id": "DA_Morellonomicon",
-    "count": 3424,
-    "avg": 1.89
-   },
-   {
-    "id": "DA_VoidStaff",
-    "count": 3424,
-    "avg": 1.89
-   },
-   {
-    "id": "DA_JeweledGauntlet",
-    "count": 430,
-    "avg": 2.49
-   },
-   {
-    "id": "DA_StrikersFlail",
-    "count": 430,
-    "avg": 2.49
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427000",
-    "items": [
-     "DA_Morellonomicon",
-     "DA_SpearOfShojin",
-     "DA_VoidStaff"
-    ],
-    "avg": 1.8893,
-    "count": 3424
-   },
-   {
-    "comp": "427001",
-    "items": [
-     "DA_JeweledGauntlet",
-     "DA_SpearOfShojin",
-     "DA_StrikersFlail"
-    ],
-    "avg": 2.4884,
-    "count": 430
-   }
-  ]
- },
- "DA_Lulu19": {
-  "items": [
-   {
-    "id": "DA_Morellonomicon",
-    "count": 1030,
-    "avg": 2.85
-   },
-   {
-    "id": "DA_SpearOfShojin",
-    "count": 1030,
-    "avg": 2.85
-   },
-   {
-    "id": "DA_VoidStaff",
-    "count": 1030,
-    "avg": 2.85
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427000",
-    "items": [
-     "DA_Morellonomicon",
-     "DA_SpearOfShojin",
-     "DA_VoidStaff"
-    ],
-    "avg": 2.8515,
-    "count": 1030
-   }
-  ]
- },
- "DA_Malzahar19": {
-  "items": [
-   {
-    "id": "DA_JeweledGauntlet",
-    "count": 8713,
-    "avg": 2.76
-   },
-   {
-    "id": "DA_RabadonsDeathcap",
-    "count": 8713,
-    "avg": 2.76
-   },
-   {
-    "id": "DA_StrikersFlail",
-    "count": 8713,
-    "avg": 2.76
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427010",
-    "items": [
-     "DA_JeweledGauntlet",
-     "DA_RabadonsDeathcap",
-     "DA_StrikersFlail"
-    ],
-    "avg": 2.695,
-    "count": 4698
-   },
-   {
-    "comp": "427008",
-    "items": [
-     "DA_JeweledGauntlet",
-     "DA_RabadonsDeathcap",
-     "DA_StrikersFlail"
-    ],
-    "avg": 2.8334,
-    "count": 4015
-   }
-  ]
- },
- "DA_Alune19": {
-  "items": [
-   {
-    "id": "DA_Morellonomicon",
-    "count": 1800,
-    "avg": 3.75
-   },
-   {
-    "id": "DA_VoidStaff",
-    "count": 1800,
-    "avg": 3.75
-   },
-   {
-    "id": "DA_SpearOfShojin",
-    "count": 1379,
-    "avg": 4.12
-   },
-   {
-    "id": "DA_BlueBuff",
-    "count": 421,
-    "avg": 2.52
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427022",
-    "items": [
-     "DA_Morellonomicon",
-     "DA_SpearOfShojin",
-     "DA_VoidStaff"
-    ],
-    "avg": 4.1204,
-    "count": 1379
-   },
-   {
-    "comp": "427010",
-    "items": [
-     "DA_BlueBuff",
-     "DA_Morellonomicon",
-     "DA_VoidStaff"
-    ],
-    "avg": 2.5178,
-    "count": 421
-   }
-  ]
- },
- "DA_Ekko19": {
-  "items": [
-   {
-    "id": "DA_GargoyleStoneplate",
-    "count": 3110,
-    "avg": 2.75
-   },
-   {
-    "id": "DA_WarmogsArmor",
-    "count": 1805,
-    "avg": 3.05
-   },
-   {
-    "id": "DA_SpiritVisage",
-    "count": 1692,
-    "avg": 2.94
-   },
-   {
-    "id": "DA_AdaptiveHelm",
-    "count": 1418,
-    "avg": 2.53
-   },
-   {
-    "id": "DA_Crownguard",
-    "count": 1418,
-    "avg": 2.53
-   },
-   {
-    "id": "DA_Evenshroud",
-    "count": 113,
-    "avg": 4.77
-   },
-   {
-    "id": "DA_SunfireCape",
-    "count": 113,
-    "avg": 4.77
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427008",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 2.9379,
-    "count": 1692
-   },
-   {
-    "comp": "427010",
-    "items": [
-     "DA_AdaptiveHelm",
-     "DA_Crownguard",
-     "DA_GargoyleStoneplate"
-    ],
-    "avg": 2.531,
-    "count": 1418
-   },
-   {
-    "comp": "427043",
-    "items": [
-     "DA_Evenshroud",
-     "DA_SunfireCape",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 4.7699,
-    "count": 113
-   }
-  ]
- },
- "DA_BaronNashor19": {
-  "items": [
-   {
-    "id": "DA_Bloodthirster",
-    "count": 368,
-    "avg": 2.05
-   },
-   {
-    "id": "DA_SteraksGage",
-    "count": 368,
-    "avg": 2.05
-   },
-   {
-    "id": "DA_TitansResolve",
-    "count": 368,
-    "avg": 2.05
-   },
-   {
-    "id": "DA_EdgeOfNight",
-    "count": 305,
-    "avg": 1.98
-   },
-   {
-    "id": "DA_HandOfJustice",
-    "count": 305,
-    "avg": 1.98
-   },
-   {
-    "id": "DA_InfinityEdge",
-    "count": 305,
-    "avg": 1.98
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427010",
-    "items": [
-     "DA_Bloodthirster",
-     "DA_SteraksGage",
-     "DA_TitansResolve"
-    ],
-    "avg": 2.0489,
-    "count": 368
-   },
-   {
-    "comp": "427008",
-    "items": [
-     "DA_EdgeOfNight",
-     "DA_HandOfJustice",
-     "DA_InfinityEdge"
-    ],
-    "avg": 1.9836,
-    "count": 305
-   }
-  ]
- },
- "DA_Neeko19": {
-  "items": [
-   {
-    "id": "DA_JeweledGauntlet",
-    "count": 4803,
-    "avg": 3.25
-   },
-   {
-    "id": "DA_SpearOfShojin",
-    "count": 4803,
-    "avg": 3.25
-   },
-   {
-    "id": "DA_StrikersFlail",
-    "count": 4803,
-    "avg": 3.25
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427005",
-    "items": [
-     "DA_JeweledGauntlet",
-     "DA_SpearOfShojin",
-     "DA_StrikersFlail"
-    ],
-    "avg": 3.2463,
-    "count": 4803
-   }
-  ]
- },
- "DA_Gragas19": {
-  "items": [
-   {
-    "id": "DA_Crownguard",
-    "count": 1071,
-    "avg": 2.73
-   },
-   {
-    "id": "DA_GargoyleStoneplate",
-    "count": 1071,
-    "avg": 2.73
-   },
-   {
-    "id": "DA_WarmogsArmor",
-    "count": 1071,
-    "avg": 2.73
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427005",
-    "items": [
-     "DA_Crownguard",
-     "DA_GargoyleStoneplate",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 2.7348,
-    "count": 1071
-   }
-  ]
- },
- "DA_AkaliKDA19": {
-  "items": [
-   {
-    "id": "DA_EdgeOfNight",
-    "count": 2752,
-    "avg": 2.77
-   },
-   {
-    "id": "DA_HandOfJustice",
-    "count": 1835,
-    "avg": 2.87
-   },
-   {
-    "id": "DA_InfinityEdge",
-    "count": 1835,
-    "avg": 2.87
-   },
-   {
-    "id": "DA_Bloodthirster",
-    "count": 917,
-    "avg": 2.57
-   },
-   {
-    "id": "DA_RedBuff",
-    "count": 917,
-    "avg": 2.57
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427005",
-    "items": [
-     "DA_EdgeOfNight",
-     "DA_HandOfJustice",
-     "DA_InfinityEdge"
-    ],
-    "avg": 2.8698,
-    "count": 1835
-   },
-   {
-    "comp": "427007",
-    "items": [
-     "DA_Bloodthirster",
-     "DA_EdgeOfNight",
-     "DA_RedBuff"
-    ],
-    "avg": 2.5747,
-    "count": 917
-   }
-  ]
- },
- "DA_Lillia19": {
-  "items": [
-   {
-    "id": "DA_GargoyleStoneplate",
-    "count": 463,
-    "avg": 3.2
-   },
-   {
-    "id": "DA_IonicSpark",
-    "count": 463,
-    "avg": 3.2
-   },
-   {
-    "id": "DA_WarmogsArmor",
-    "count": 463,
-    "avg": 3.2
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427005",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_IonicSpark",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 3.1965,
-    "count": 463
-   }
-  ]
- },
- "DA_Braum19": {
-  "items": [
-   {
-    "id": "DA_GargoyleStoneplate",
-    "count": 1319,
-    "avg": 3.95
-   },
-   {
-    "id": "DA_SpiritVisage",
-    "count": 981,
-    "avg": 4.41
-   },
-   {
-    "id": "DA_WarmogsArmor",
-    "count": 981,
-    "avg": 4.41
-   },
-   {
-    "id": "DA_Crownguard",
-    "count": 169,
-    "avg": 2.62
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427037",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 4.3783,
-    "count": 875
-   },
-   {
-    "comp": "427008",
-    "items": [
-     "DA_Crownguard",
-     "DA_GargoyleStoneplate",
-     "DA_GargoyleStoneplate"
-    ],
-    "avg": 2.6154,
-    "count": 169
-   },
-   {
-    "comp": "427034",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 4.6415,
-    "count": 106
-   }
-  ]
- },
  "DA_Jinx19": {
   "items": [
    {
     "id": "DA_GuinsoosRageblade",
-    "count": 12493,
-    "avg": 3.56
+    "count": 39943,
+    "avg": 3.63
    },
    {
     "id": "DA_InfinityEdge",
-    "count": 12040,
-    "avg": 3.55
+    "count": 39943,
+    "avg": 3.63
    },
    {
     "id": "DA_LastWhisper",
-    "count": 11998,
-    "avg": 3.55
-   },
-   {
-    "id": "DA_Deathblade",
-    "count": 453,
-    "avg": 3.85
-   },
-   {
-    "id": "DA_KrakensFury",
-    "count": 453,
-    "avg": 3.85
+    "count": 39754,
+    "avg": 3.63
    },
    {
     "id": "DA_RedBuff",
-    "count": 42,
-    "avg": 3.71
+    "count": 122,
+    "avg": 3.7
+   },
+   {
+    "id": "DA_Mosher19_Emblem",
+    "count": 67,
+    "avg": 3.34
    }
   ],
   "builds": [
    {
-    "comp": "427004",
+    "comp": "429018",
     "items": [
      "DA_GuinsoosRageblade",
      "DA_InfinityEdge",
      "DA_LastWhisper"
     ],
-    "avg": 3.5479,
-    "count": 11998
+    "avg": 3.3713,
+    "count": 26292
    },
    {
-    "comp": "427009",
+    "comp": "429012",
     "items": [
-     "DA_Deathblade",
      "DA_GuinsoosRageblade",
-     "DA_KrakensFury"
+     "DA_InfinityEdge",
+     "DA_LastWhisper"
     ],
-    "avg": 3.8521,
-    "count": 453
+    "avg": 4.1392,
+    "count": 13462
    },
    {
-    "comp": "427039",
+    "comp": "429026",
     "items": [
      "DA_GuinsoosRageblade",
      "DA_InfinityEdge",
      "DA_RedBuff"
     ],
-    "avg": 3.7143,
-    "count": 42
+    "avg": 3.8737,
+    "count": 95
+   },
+   {
+    "comp": "429045",
+    "items": [
+     "DA_GuinsoosRageblade",
+     "DA_InfinityEdge",
+     "DA_Mosher19_Emblem"
+    ],
+    "avg": 3.3433,
+    "count": 67
+   },
+   {
+    "comp": "429010",
+    "items": [
+     "DA_GuinsoosRageblade",
+     "DA_InfinityEdge",
+     "DA_RedBuff"
+    ],
+    "avg": 3.0741,
+    "count": 27
    }
   ]
  },
@@ -652,1103 +84,90 @@
   "items": [
    {
     "id": "DA_GargoyleStoneplate",
-    "count": 7163,
-    "avg": 3.3
+    "count": 13102,
+    "avg": 3.39
    },
    {
     "id": "DA_SpiritVisage",
-    "count": 7163,
-    "avg": 3.3
+    "count": 13090,
+    "avg": 3.39
    },
    {
     "id": "DA_WarmogsArmor",
-    "count": 7163,
-    "avg": 3.3
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427004",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 3.2404,
-    "count": 6510
+    "count": 12723,
+    "avg": 3.4
    },
    {
-    "comp": "427009",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 3.7933,
-    "count": 387
-   },
-   {
-    "comp": "427039",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 4.1779,
-    "count": 208
-   },
-   {
-    "comp": "427017",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 3.4828,
-    "count": 58
-   }
-  ]
- },
- "DA_Gwen19": {
-  "items": [
-   {
-    "id": "DA_HandOfJustice",
-    "count": 1192,
-    "avg": 3.02
-   },
-   {
-    "id": "DA_JeweledGauntlet",
-    "count": 1192,
-    "avg": 3.02
-   },
-   {
-    "id": "DA_StrikersFlail",
-    "count": 1080,
-    "avg": 2.97
-   },
-   {
-    "id": "DA_NashorsTooth",
-    "count": 56,
-    "avg": 3.52
-   },
-   {
-    "id": "DA_EdgeOfNight",
-    "count": 56,
-    "avg": 3.54
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427004",
-    "items": [
-     "DA_HandOfJustice",
-     "DA_JeweledGauntlet",
-     "DA_StrikersFlail"
-    ],
-    "avg": 2.9657,
-    "count": 1080
-   },
-   {
-    "comp": "427017",
-    "items": [
-     "DA_HandOfJustice",
-     "DA_JeweledGauntlet",
-     "DA_NashorsTooth"
-    ],
-    "avg": 3.5179,
-    "count": 56
-   },
-   {
-    "comp": "427015",
-    "items": [
-     "DA_EdgeOfNight",
-     "DA_HandOfJustice",
-     "DA_JeweledGauntlet"
-    ],
-    "avg": 3.5357,
-    "count": 56
-   }
-  ]
- },
- "DA_Aurora19": {
-  "items": [
-   {
-    "id": "DA_SpearOfShojin",
-    "count": 589,
-    "avg": 3
-   },
-   {
-    "id": "DA_RedBuff",
-    "count": 563,
-    "avg": 2.98
-   },
-   {
-    "id": "DA_VoidStaff",
-    "count": 533,
-    "avg": 2.88
-   },
-   {
-    "id": "DA_RabadonsDeathcap",
-    "count": 56,
-    "avg": 4.14
-   },
-   {
-    "id": "DA_Morellonomicon",
-    "count": 26,
-    "avg": 3.58
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427004",
-    "items": [
-     "DA_RedBuff",
-     "DA_SpearOfShojin",
-     "DA_VoidStaff"
-    ],
-    "avg": 2.8481,
-    "count": 507
-   },
-   {
-    "comp": "427012",
-    "items": [
-     "DA_RabadonsDeathcap",
-     "DA_RedBuff",
-     "DA_SpearOfShojin"
-    ],
-    "avg": 4.1429,
-    "count": 56
-   },
-   {
-    "comp": "427038",
-    "items": [
-     "DA_Morellonomicon",
-     "DA_SpearOfShojin",
-     "DA_VoidStaff"
-    ],
-    "avg": 3.5769,
-    "count": 26
-   }
-  ]
- },
- "DA_Leona19": {
-  "items": [
-   {
-    "id": "DA_SpiritVisage",
-    "count": 4595,
-    "avg": 3.26
-   },
-   {
-    "id": "DA_GargoyleStoneplate",
-    "count": 4557,
-    "avg": 3.26
-   },
-   {
-    "id": "DA_WarmogsArmor",
-    "count": 4502,
-    "avg": 3.24
+    "id": "DA_ProtectorsVow",
+    "count": 182,
+    "avg": 3.05
    },
    {
     "id": "DA_Crownguard",
-    "count": 93,
-    "avg": 4
+    "count": 163,
+    "avg": 3.13
    },
    {
-    "id": "DA_IonicSpark",
-    "count": 38,
-    "avg": 2.63
+    "id": "DA_BrambleVest",
+    "count": 34,
+    "avg": 3.21
+   },
+   {
+    "id": "DA_Evenshroud",
+    "count": 12,
+    "avg": 2.33
    }
   ],
   "builds": [
    {
-    "comp": "427007",
+    "comp": "429018",
     "items": [
      "DA_GargoyleStoneplate",
      "DA_SpiritVisage",
      "DA_WarmogsArmor"
     ],
-    "avg": 3.2466,
-    "count": 4464
+    "avg": 3.1939,
+    "count": 7907
    },
    {
-    "comp": "427041",
+    "comp": "429012",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_SpiritVisage",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.7255,
+    "count": 4652
+   },
+   {
+    "comp": "429049",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_ProtectorsVow",
+     "DA_SpiritVisage"
+    ],
+    "avg": 3.0495,
+    "count": 182
+   },
+   {
+    "comp": "429026",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_SpiritVisage",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.9551,
+    "count": 156
+   },
+   {
+    "comp": "429010",
     "items": [
      "DA_Crownguard",
      "DA_GargoyleStoneplate",
      "DA_SpiritVisage"
     ],
-    "avg": 4,
-    "count": 93
-   },
-   {
-    "comp": "427026",
-    "items": [
-     "DA_IonicSpark",
-     "DA_SpiritVisage",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 2.6316,
-    "count": 38
-   }
-  ]
- },
- "DA_19_Ahri": {
-  "items": [
-   {
-    "id": "DA_SpearOfShojin",
-    "count": 3908,
-    "avg": 3.03
-   },
-   {
-    "id": "DA_JeweledGauntlet",
-    "count": 3895,
-    "avg": 3.03
-   },
-   {
-    "id": "DA_VoidStaff",
-    "count": 3856,
-    "avg": 3.02
-   },
-   {
-    "id": "DA_ArchangelsStaff",
-    "count": 52,
-    "avg": 3.37
-   },
-   {
-    "id": "DA_Morellonomicon",
-    "count": 13,
-    "avg": 3.38
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427007",
-    "items": [
-     "DA_JeweledGauntlet",
-     "DA_SpearOfShojin",
-     "DA_VoidStaff"
-    ],
-    "avg": 3.0213,
-    "count": 3843
-   },
-   {
-    "comp": "427023",
-    "items": [
-     "DA_ArchangelsStaff",
-     "DA_JeweledGauntlet",
-     "DA_SpearOfShojin"
-    ],
-    "avg": 3.3654,
-    "count": 52
-   },
-   {
-    "comp": "427024",
-    "items": [
-     "DA_Morellonomicon",
-     "DA_SpearOfShojin",
-     "DA_VoidStaff"
-    ],
-    "avg": 3.3846,
-    "count": 13
-   }
-  ]
- },
- "DA_Kaisa19": {
-  "items": [
-   {
-    "id": "DA_GuinsoosRageblade",
-    "count": 995,
-    "avg": 3.5
-   },
-   {
-    "id": "DA_RedBuff",
-    "count": 995,
-    "avg": 3.5
-   },
-   {
-    "id": "DA_LastWhisper",
-    "count": 504,
-    "avg": 3.71
-   },
-   {
-    "id": "DA_KrakensFury",
-    "count": 491,
-    "avg": 3.28
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427037",
-    "items": [
-     "DA_GuinsoosRageblade",
-     "DA_LastWhisper",
-     "DA_RedBuff"
-    ],
-    "avg": 3.7063,
-    "count": 504
-   },
-   {
-    "comp": "427007",
-    "items": [
-     "DA_GuinsoosRageblade",
-     "DA_KrakensFury",
-     "DA_RedBuff"
-    ],
-    "avg": 3.2831,
-    "count": 491
-   }
-  ]
- },
- "DA_Tristana19": {
-  "items": [
-   {
-    "id": "DA_Deathblade",
-    "count": 78,
-    "avg": 2.94
-   },
-   {
-    "id": "DA_InfinityEdge",
-    "count": 78,
-    "avg": 2.94
-   },
-   {
-    "id": "DA_LastWhisper",
-    "count": 78,
-    "avg": 2.94
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427001",
-    "items": [
-     "DA_Deathblade",
-     "DA_InfinityEdge",
-     "DA_LastWhisper"
-    ],
-    "avg": 2.9359,
-    "count": 78
-   }
-  ]
- },
- "DA_Vayne19": {
-  "items": [
-   {
-    "id": "DA_GuinsoosRageblade",
-    "count": 4277,
-    "avg": 4.06
-   },
-   {
-    "id": "DA_KrakensFury",
-    "count": 4277,
-    "avg": 4.06
-   },
-   {
-    "id": "DA_LastWhisper",
-    "count": 4277,
-    "avg": 4.06
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427006",
-    "items": [
-     "DA_GuinsoosRageblade",
-     "DA_KrakensFury",
-     "DA_LastWhisper"
-    ],
-    "avg": 4.0762,
-    "count": 2165
-   },
-   {
-    "comp": "427014",
-    "items": [
-     "DA_GuinsoosRageblade",
-     "DA_KrakensFury",
-     "DA_LastWhisper"
-    ],
-    "avg": 4.0535,
-    "count": 2112
-   }
-  ]
- },
- "DA_Yorick19": {
-  "items": [
-   {
-    "id": "DA_SpiritVisage",
-    "count": 1302,
-    "avg": 3.73
-   },
-   {
-    "id": "DA_SunfireCape",
-    "count": 864,
-    "avg": 3.38
-   },
-   {
-    "id": "DA_GargoyleStoneplate",
-    "count": 783,
-    "avg": 4
-   },
-   {
-    "id": "DA_IonicSpark",
-    "count": 548,
-    "avg": 3.35
-   },
-   {
-    "id": "DA_WarmogsArmor",
-    "count": 327,
-    "avg": 4.27
-   },
-   {
-    "id": "DA_Evenshroud",
-    "count": 291,
-    "avg": 3.55
-   },
-   {
-    "id": "DA_BrambleVest",
-    "count": 17,
-    "avg": 3.29
-   },
-   {
-    "id": "DA_DragonsClaw",
-    "count": 17,
-    "avg": 3.29
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427011",
-    "items": [
-     "DA_IonicSpark",
-     "DA_SpiritVisage",
-     "DA_SunfireCape"
-    ],
-    "avg": 3.3522,
-    "count": 548
-   },
-   {
-    "comp": "427003",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage",
-     "DA_SunfireCape"
-    ],
-    "avg": 3.5635,
-    "count": 252
-   },
-   {
-    "comp": "427040",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 4.6911,
-    "count": 246
-   },
-   {
-    "comp": "427006",
-    "items": [
-     "DA_Evenshroud",
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage"
-    ],
-    "avg": 3.7269,
-    "count": 227
-   },
-   {
-    "comp": "427027",
-    "items": [
-     "DA_Evenshroud",
-     "DA_SunfireCape",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 2.9063,
-    "count": 64
-   }
-  ]
- },
- "DA_Pyke19": {
-  "items": [
-   {
-    "id": "DA_EdgeOfNight",
-    "count": 2080,
-    "avg": 3.5
-   },
-   {
-    "id": "DA_HandOfJustice",
-    "count": 1584,
-    "avg": 3.5
-   },
-   {
-    "id": "DA_InfinityEdge",
-    "count": 1527,
-    "avg": 3.5
-   },
-   {
-    "id": "DA_Bloodthirster",
-    "count": 496,
-    "avg": 3.52
-   },
-   {
-    "id": "DA_SteraksGage",
-    "count": 496,
-    "avg": 3.52
-   },
-   {
-    "id": "DA_LastWhisper",
-    "count": 57,
-    "avg": 3.47
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427014",
-    "items": [
-     "DA_EdgeOfNight",
-     "DA_HandOfJustice",
-     "DA_InfinityEdge"
-    ],
-    "avg": 3.4971,
-    "count": 1527
-   },
-   {
-    "comp": "427006",
-    "items": [
-     "DA_Bloodthirster",
-     "DA_EdgeOfNight",
-     "DA_SteraksGage"
-    ],
-    "avg": 3.5222,
-    "count": 496
-   },
-   {
-    "comp": "427038",
-    "items": [
-     "DA_EdgeOfNight",
-     "DA_HandOfJustice",
-     "DA_LastWhisper"
-    ],
-    "avg": 3.4737,
-    "count": 57
-   }
-  ]
- },
- "DA_Locke19": {
-  "items": [
-   {
-    "id": "DA_HandOfJustice",
-    "count": 286,
-    "avg": 4.17
-   },
-   {
-    "id": "DA_JeweledGauntlet",
-    "count": 286,
-    "avg": 4.17
-   },
-   {
-    "id": "DA_StrikersFlail",
-    "count": 144,
-    "avg": 4.06
-   },
-   {
-    "id": "DA_IonicSpark",
-    "count": 142,
-    "avg": 4.27
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427006",
-    "items": [
-     "DA_HandOfJustice",
-     "DA_JeweledGauntlet",
-     "DA_StrikersFlail"
-    ],
-    "avg": 4.0625,
-    "count": 144
-   },
-   {
-    "comp": "427014",
-    "items": [
-     "DA_HandOfJustice",
-     "DA_IonicSpark",
-     "DA_JeweledGauntlet"
-    ],
-    "avg": 4.2746,
-    "count": 142
-   }
-  ]
- },
- "DA_Wukong19": {
-  "items": [
-   {
-    "id": "DA_GargoyleStoneplate",
-    "count": 2917,
-    "avg": 3.99
-   },
-   {
-    "id": "DA_WarmogsArmor",
-    "count": 2917,
-    "avg": 3.99
-   },
-   {
-    "id": "DA_SpiritVisage",
-    "count": 2852,
-    "avg": 3.98
-   },
-   {
-    "id": "DA_ProtectorsVow",
-    "count": 65,
-    "avg": 4.14
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427016",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 4.0364,
-    "count": 1539
-   },
-   {
-    "comp": "427002",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 3.9299,
-    "count": 942
-   },
-   {
-    "comp": "427009",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 3.8949,
-    "count": 371
-   },
-   {
-    "comp": "427025",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_ProtectorsVow",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 4.1385,
-    "count": 65
-   }
-  ]
- },
- "DA_Xayah19": {
-  "items": [
-   {
-    "id": "DA_InfinityEdge",
-    "count": 1240,
-    "avg": 3.65
-   },
-   {
-    "id": "DA_Heavenscale19_DangerousItem",
-    "count": 1164,
-    "avg": 3.6
-   },
-   {
-    "id": "DA_LastWhisper",
-    "count": 704,
-    "avg": 3.64
-   },
-   {
-    "id": "DA_GuinsoosRageblade",
-    "count": 536,
-    "avg": 3.66
-   },
-   {
-    "id": "DA_BlueBuff",
-    "count": 76,
-    "avg": 4.49
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427002",
-    "items": [
-     "DA_Heavenscale19_DangerousItem",
-     "DA_InfinityEdge",
-     "DA_LastWhisper"
-    ],
-    "avg": 3.5311,
-    "count": 499
-   },
-   {
-    "comp": "427016",
-    "items": [
-     "DA_GuinsoosRageblade",
-     "DA_Heavenscale19_DangerousItem",
-     "DA_InfinityEdge"
-    ],
-    "avg": 3.6404,
-    "count": 470
-   },
-   {
-    "comp": "427009",
-    "items": [
-     "DA_Heavenscale19_DangerousItem",
-     "DA_InfinityEdge",
-     "DA_LastWhisper"
-    ],
-    "avg": 3.5814,
-    "count": 129
-   },
-   {
-    "comp": "427035",
-    "items": [
-     "DA_BlueBuff",
-     "DA_InfinityEdge",
-     "DA_LastWhisper"
-    ],
-    "avg": 4.4868,
-    "count": 76
-   },
-   {
-    "comp": "427025",
-    "items": [
-     "DA_GuinsoosRageblade",
-     "DA_Heavenscale19_DangerousItem",
-     "DA_InfinityEdge"
-    ],
-    "avg": 3.8182,
-    "count": 66
-   }
-  ]
- },
- "DA_Janna19": {
-  "items": [
-   {
-    "id": "DA_Heavenscale19_DangerousItem",
-    "count": 338,
-    "avg": 3.19
-   },
-   {
-    "id": "DA_SpearOfShojin",
-    "count": 338,
-    "avg": 3.19
-   },
-   {
-    "id": "DA_Morellonomicon",
-    "count": 311,
-    "avg": 3.13
-   },
-   {
-    "id": "DA_JeweledGauntlet",
-    "count": 27,
-    "avg": 3.93
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427016",
-    "items": [
-     "DA_Heavenscale19_DangerousItem",
-     "DA_Morellonomicon",
-     "DA_SpearOfShojin"
-    ],
-    "avg": 3.2485,
-    "count": 165
-   },
-   {
-    "comp": "427002",
-    "items": [
-     "DA_Heavenscale19_DangerousItem",
-     "DA_Morellonomicon",
-     "DA_SpearOfShojin"
-    ],
-    "avg": 2.9932,
-    "count": 146
-   },
-   {
-    "comp": "427025",
-    "items": [
-     "DA_Heavenscale19_DangerousItem",
-     "DA_JeweledGauntlet",
-     "DA_SpearOfShojin"
-    ],
-    "avg": 3.9259,
-    "count": 27
-   }
-  ]
- },
- "DA_LeeSin19": {
-  "items": [
-   {
-    "id": "DA_Heavenscale19_DangerousItem",
-    "count": 567,
-    "avg": 2.91
-   },
-   {
-    "id": "DA_SteraksGage",
-    "count": 567,
-    "avg": 2.91
-   },
-   {
-    "id": "DA_Bloodthirster",
-    "count": 439,
-    "avg": 3.02
-   },
-   {
-    "id": "DA_EdgeOfNight",
-    "count": 128,
-    "avg": 2.55
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427016",
-    "items": [
-     "DA_Bloodthirster",
-     "DA_Heavenscale19_DangerousItem",
-     "DA_SteraksGage"
-    ],
-    "avg": 3.0182,
-    "count": 439
-   },
-   {
-    "comp": "427002",
-    "items": [
-     "DA_EdgeOfNight",
-     "DA_Heavenscale19_DangerousItem",
-     "DA_SteraksGage"
-    ],
-    "avg": 2.5469,
-    "count": 128
-   }
-  ]
- },
- "DA_Kayle19": {
-  "items": [
-   {
-    "id": "DA_GuinsoosRageblade",
-    "count": 10292,
-    "avg": 4
-   },
-   {
-    "id": "DA_JeweledGauntlet",
-    "count": 10253,
-    "avg": 4
-   },
-   {
-    "id": "DA_StrikersFlail",
-    "count": 10121,
-    "avg": 4
-   },
-   {
-    "id": "DA_RabadonsDeathcap",
-    "count": 171,
-    "avg": 4.2
-   },
-   {
-    "id": "DA_RedBuff",
-    "count": 39,
-    "avg": 4.15
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427011",
-    "items": [
-     "DA_GuinsoosRageblade",
-     "DA_JeweledGauntlet",
-     "DA_StrikersFlail"
-    ],
-    "avg": 3.9559,
-    "count": 6773
-   },
-   {
-    "comp": "427003",
-    "items": [
-     "DA_GuinsoosRageblade",
-     "DA_JeweledGauntlet",
-     "DA_StrikersFlail"
-    ],
-    "avg": 4.0842,
-    "count": 3348
-   },
-   {
-    "comp": "427013",
-    "items": [
-     "DA_GuinsoosRageblade",
-     "DA_JeweledGauntlet",
-     "DA_RabadonsDeathcap"
-    ],
-    "avg": 4.2197,
-    "count": 132
-   },
-   {
-    "comp": "427041",
-    "items": [
-     "DA_GuinsoosRageblade",
-     "DA_RabadonsDeathcap",
-     "DA_RedBuff"
-    ],
-    "avg": 4.1538,
-    "count": 39
-   }
-  ]
- },
- "DA_Mordekaiser19": {
-  "items": [
-   {
-    "id": "DA_Bloodthirster",
-    "count": 3865,
-    "avg": 3.4
-   },
-   {
-    "id": "DA_EdgeOfNight",
-    "count": 3865,
-    "avg": 3.4
-   },
-   {
-    "id": "DA_GuinsoosRageblade",
-    "count": 3865,
-    "avg": 3.4
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427011",
-    "items": [
-     "DA_Bloodthirster",
-     "DA_EdgeOfNight",
-     "DA_GuinsoosRageblade"
-    ],
-    "avg": 3.3995,
-    "count": 3865
-   }
-  ]
- },
- "DA_Viego19": {
-  "items": [
-   {
-    "id": "DA_EdgeOfNight",
-    "count": 1769,
-    "avg": 3.66
-   },
-   {
-    "id": "DA_HandOfJustice",
-    "count": 1423,
-    "avg": 3.6
-   },
-   {
-    "id": "DA_InfinityEdge",
-    "count": 1423,
-    "avg": 3.6
-   },
-   {
-    "id": "DA_Bloodthirster",
-    "count": 346,
-    "avg": 3.93
-   },
-   {
-    "id": "DA_TitansResolve",
-    "count": 346,
-    "avg": 3.93
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427027",
-    "items": [
-     "DA_EdgeOfNight",
-     "DA_HandOfJustice",
-     "DA_InfinityEdge"
-    ],
-    "avg": 3.5859,
-    "count": 1350
-   },
-   {
-    "comp": "427011",
-    "items": [
-     "DA_Bloodthirster",
-     "DA_EdgeOfNight",
-     "DA_TitansResolve"
-    ],
-    "avg": 3.9277,
-    "count": 346
-   },
-   {
-    "comp": "427024",
-    "items": [
-     "DA_EdgeOfNight",
-     "DA_HandOfJustice",
-     "DA_InfinityEdge"
-    ],
-    "avg": 3.8219,
-    "count": 73
-   }
-  ]
- },
- "DA_Smeech19": {
-  "items": [
-   {
-    "id": "DA_Bloodthirster",
-    "count": 2640,
-    "avg": 2.97
-   },
-   {
-    "id": "DA_SteraksGage",
-    "count": 2640,
-    "avg": 2.97
-   },
-   {
-    "id": "DA_TitansResolve",
-    "count": 2640,
-    "avg": 2.97
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427003",
-    "items": [
-     "DA_Bloodthirster",
-     "DA_SteraksGage",
-     "DA_TitansResolve"
-    ],
-    "avg": 2.9471,
-    "count": 1797
-   },
-   {
-    "comp": "427033",
-    "items": [
-     "DA_Bloodthirster",
-     "DA_SteraksGage",
-     "DA_TitansResolve"
-    ],
-    "avg": 3.1838,
-    "count": 506
-   },
-   {
-    "comp": "427032",
-    "items": [
-     "DA_Bloodthirster",
-     "DA_SteraksGage",
-     "DA_TitansResolve"
-    ],
-    "avg": 2.7119,
-    "count": 243
-   },
-   {
-    "comp": "427035",
-    "items": [
-     "DA_Bloodthirster",
-     "DA_SteraksGage",
-     "DA_TitansResolve"
-    ],
-    "avg": 3.0638,
-    "count": 94
+    "avg": 3.1921,
+    "count": 151
    }
   ]
  },
@@ -1756,1058 +175,187 @@
   "items": [
    {
     "id": "DA_Morellonomicon",
-    "count": 445,
-    "avg": 3.87
+    "count": 5389,
+    "avg": 3.21
    },
    {
     "id": "DA_VoidStaff",
-    "count": 444,
-    "avg": 3.88
+    "count": 5389,
+    "avg": 3.21
    },
    {
     "id": "DA_SpearOfShojin",
-    "count": 340,
-    "avg": 4.21
+    "count": 3128,
+    "avg": 3.38
    },
    {
     "id": "DA_BlueBuff",
-    "count": 137,
-    "avg": 3
-   },
-   {
-    "id": "DA_RabadonsDeathcap",
-    "count": 33,
-    "avg": 3.58
-   },
-   {
-    "id": "DA_RedBuff",
-    "count": 32,
-    "avg": 3.75
+    "count": 2261,
+    "avg": 2.97
    }
   ],
   "builds": [
    {
-    "comp": "427020",
-    "items": [
-     "DA_Morellonomicon",
-     "DA_SpearOfShojin",
-     "DA_VoidStaff"
-    ],
-    "avg": 4.3345,
-    "count": 275
-   },
-   {
-    "comp": "427003",
+    "comp": "429018",
     "items": [
      "DA_BlueBuff",
      "DA_Morellonomicon",
      "DA_VoidStaff"
     ],
-    "avg": 3,
-    "count": 137
+    "avg": 2.9651,
+    "count": 2235
    },
    {
-    "comp": "427019",
+    "comp": "429015",
     "items": [
      "DA_Morellonomicon",
-     "DA_RabadonsDeathcap",
-     "DA_SpearOfShojin"
-    ],
-    "avg": 3.5758,
-    "count": 33
-   },
-   {
-    "comp": "427031",
-    "items": [
-     "DA_RedBuff",
      "DA_SpearOfShojin",
      "DA_VoidStaff"
     ],
-    "avg": 3.75,
-    "count": 32
-   }
-  ]
- },
- "DA_Zac19": {
-  "items": [
-   {
-    "id": "DA_WarmogsArmor",
-    "count": 2250,
-    "avg": 4.22
+    "avg": 3.2129,
+    "count": 2128
    },
    {
-    "id": "DA_GargoyleStoneplate",
-    "count": 2234,
-    "avg": 4.22
-   },
-   {
-    "id": "DA_SpiritVisage",
-    "count": 2209,
-    "avg": 4.23
-   },
-   {
-    "id": "DA_SunfireCape",
-    "count": 86,
-    "avg": 3.49
-   },
-   {
-    "id": "DA_Evenshroud",
-    "count": 35,
-    "avg": 3.17
-   },
-   {
-    "id": "DA_SteadfastHeart",
-    "count": 22,
-    "avg": 3.59
-   },
-   {
-    "id": "DA_Frontman19_Emblem",
-    "count": 19,
-    "avg": 3.68
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427028",
+    "comp": "429044",
     "items": [
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 4.2475,
-    "count": 2158
-   },
-   {
-    "comp": "427012",
-    "items": [
-     "DA_SpiritVisage",
-     "DA_SunfireCape",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 3.7059,
-    "count": 51
-   },
-   {
-    "comp": "427013",
-    "items": [
-     "DA_Evenshroud",
-     "DA_GargoyleStoneplate",
-     "DA_SunfireCape"
-    ],
-    "avg": 3.1714,
-    "count": 35
-   },
-   {
-    "comp": "427024",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_SteadfastHeart",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 3.5909,
-    "count": 22
-   },
-   {
-    "comp": "427019",
-    "items": [
-     "DA_Frontman19_Emblem",
-     "DA_GargoyleStoneplate",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 3.6842,
-    "count": 19
-   }
-  ]
- },
- "DA_Zeri19": {
-  "items": [
-   {
-    "id": "DA_InfinityEdge",
-    "count": 1161,
-    "avg": 3.73
-   },
-   {
-    "id": "DA_SpearOfShojin",
-    "count": 1161,
-    "avg": 3.73
-   },
-   {
-    "id": "DA_StrikersFlail",
-    "count": 873,
-    "avg": 3.72
-   },
-   {
-    "id": "DA_GiantSlayer",
-    "count": 152,
-    "avg": 3.94
-   },
-   {
-    "id": "DA_RedBuff",
-    "count": 80,
-    "avg": 3.51
-   },
-   {
-    "id": "DA_Deathblade",
-    "count": 56,
-    "avg": 3.79
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427041",
-    "items": [
-     "DA_InfinityEdge",
+     "DA_Morellonomicon",
      "DA_SpearOfShojin",
-     "DA_StrikersFlail"
+     "DA_VoidStaff"
     ],
-    "avg": 3.7159,
-    "count": 873
+    "avg": 3.745,
+    "count": 1000
    },
    {
-    "comp": "427040",
+    "comp": "429054",
     "items": [
-     "DA_GiantSlayer",
-     "DA_InfinityEdge",
-     "DA_SpearOfShojin"
+     "DA_BlueBuff",
+     "DA_Morellonomicon",
+     "DA_VoidStaff"
     ],
-    "avg": 3.9918,
-    "count": 122
-   },
-   {
-    "comp": "427013",
-    "items": [
-     "DA_InfinityEdge",
-     "DA_RedBuff",
-     "DA_SpearOfShojin"
-    ],
-    "avg": 3.5125,
-    "count": 80
-   },
-   {
-    "comp": "427039",
-    "items": [
-     "DA_Deathblade",
-     "DA_InfinityEdge",
-     "DA_SpearOfShojin"
-    ],
-    "avg": 3.7857,
-    "count": 56
-   },
-   {
-    "comp": "427023",
-    "items": [
-     "DA_GiantSlayer",
-     "DA_InfinityEdge",
-     "DA_SpearOfShojin"
-    ],
-    "avg": 3.7333,
-    "count": 30
+    "avg": 3.3846,
+    "count": 26
    }
   ]
  },
- "DA_Garen19": {
+ "DA_Smeech19": {
   "items": [
    {
-    "id": "DA_DragonsClaw",
-    "count": 29,
-    "avg": 3.55
+    "id": "DA_SteraksGage",
+    "count": 4717,
+    "avg": 2.33
    },
-   {
-    "id": "DA_SunfireCape",
-    "count": 29,
-    "avg": 3.55
-   },
-   {
-    "id": "DA_WarmogsArmor",
-    "count": 29,
-    "avg": 3.55
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427023",
-    "items": [
-     "DA_DragonsClaw",
-     "DA_SunfireCape",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 3.5517,
-    "count": 29
-   }
-  ]
- },
- "DA_Nidalee19": {
-  "items": [
-   {
-    "id": "DA_JeweledGauntlet",
-    "count": 28,
-    "avg": 3.39
-   },
-   {
-    "id": "DA_NashorsTooth",
-    "count": 28,
-    "avg": 3.39
-   },
-   {
-    "id": "DA_RabadonsDeathcap",
-    "count": 28,
-    "avg": 3.39
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427023",
-    "items": [
-     "DA_JeweledGauntlet",
-     "DA_NashorsTooth",
-     "DA_RabadonsDeathcap"
-    ],
-    "avg": 3.3929,
-    "count": 28
-   }
-  ]
- },
- "DA_Jax19": {
-  "items": [
    {
     "id": "DA_TitansResolve",
-    "count": 1188,
-    "avg": 3.31
+    "count": 4717,
+    "avg": 2.33
    },
    {
     "id": "DA_Bloodthirster",
-    "count": 1153,
-    "avg": 3.3
-   },
-   {
-    "id": "DA_SpearOfShojin",
-    "count": 1153,
-    "avg": 3.3
+    "count": 4703,
+    "avg": 2.34
    },
    {
     "id": "DA_EdgeOfNight",
-    "count": 35,
-    "avg": 3.66
-   },
-   {
-    "id": "DA_HandOfJustice",
-    "count": 35,
-    "avg": 3.66
+    "count": 14,
+    "avg": 1.36
    }
   ],
   "builds": [
    {
-    "comp": "427026",
+    "comp": "429018",
     "items": [
      "DA_Bloodthirster",
-     "DA_SpearOfShojin",
+     "DA_SteraksGage",
      "DA_TitansResolve"
     ],
-    "avg": 3.2956,
-    "count": 1130
+    "avg": 2.3309,
+    "count": 2043
    },
    {
-    "comp": "427030",
+    "comp": "429055",
+    "items": [
+     "DA_Bloodthirster",
+     "DA_SteraksGage",
+     "DA_TitansResolve"
+    ],
+    "avg": 2.4705,
+    "count": 1409
+   },
+   {
+    "comp": "429003",
+    "items": [
+     "DA_Bloodthirster",
+     "DA_SteraksGage",
+     "DA_TitansResolve"
+    ],
+    "avg": 2.128,
+    "count": 1109
+   },
+   {
+    "comp": "429045",
+    "items": [
+     "DA_Bloodthirster",
+     "DA_SteraksGage",
+     "DA_TitansResolve"
+    ],
+    "avg": 2.7254,
+    "count": 142
+   },
+   {
+    "comp": "429052",
     "items": [
      "DA_EdgeOfNight",
-     "DA_HandOfJustice",
-     "DA_TitansResolve"
-    ],
-    "avg": 3.6571,
-    "count": 35
-   },
-   {
-    "comp": "427018",
-    "items": [
-     "DA_Bloodthirster",
-     "DA_SpearOfShojin",
-     "DA_TitansResolve"
-    ],
-    "avg": 3.3478,
-    "count": 23
-   }
-  ]
- },
- "DA_RenataGlasc19": {
-  "items": [
-   {
-    "id": "DA_ArchangelsStaff",
-    "count": 3938,
-    "avg": 3.7
-   },
-   {
-    "id": "DA_HextechGunblade",
-    "count": 3938,
-    "avg": 3.7
-   },
-   {
-    "id": "DA_SpearOfShojin",
-    "count": 3938,
-    "avg": 3.7
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427026",
-    "items": [
-     "DA_ArchangelsStaff",
-     "DA_HextechGunblade",
-     "DA_SpearOfShojin"
-    ],
-    "avg": 3.6718,
-    "count": 3757
-   },
-   {
-    "comp": "427021",
-    "items": [
-     "DA_ArchangelsStaff",
-     "DA_HextechGunblade",
-     "DA_SpearOfShojin"
-    ],
-    "avg": 4.2541,
-    "count": 181
-   }
-  ]
- },
- "DA_Nasus19": {
-  "items": [
-   {
-    "id": "DA_IonicSpark",
-    "count": 884,
-    "avg": 3.32
-   },
-   {
-    "id": "DA_SpiritVisage",
-    "count": 884,
-    "avg": 3.32
-   },
-   {
-    "id": "DA_SunfireCape",
-    "count": 884,
-    "avg": 3.32
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427026",
-    "items": [
-     "DA_IonicSpark",
-     "DA_SpiritVisage",
-     "DA_SunfireCape"
-    ],
-    "avg": 3.3213,
-    "count": 884
-   }
-  ]
- },
- "DA_Briar19": {
-  "items": [
-   {
-    "id": "DA_Bloodthirster",
-    "count": 488,
-    "avg": 3.5
-   },
-   {
-    "id": "DA_SteraksGage",
-    "count": 488,
-    "avg": 3.5
-   },
-   {
-    "id": "DA_TitansResolve",
-    "count": 488,
-    "avg": 3.5
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427027",
-    "items": [
-     "DA_Bloodthirster",
      "DA_SteraksGage",
      "DA_TitansResolve"
     ],
-    "avg": 3.498,
-    "count": 488
+    "avg": 1.3571,
+    "count": 14
    }
   ]
  },
- "DA_Yone19": {
+ "DA_Thresh19": {
   "items": [
    {
-    "id": "DA_Bloodthirster",
-    "count": 1997,
-    "avg": 4.17
+    "id": "DA_Crownguard",
+    "count": 19185,
+    "avg": 3.29
    },
-   {
-    "id": "DA_TitansResolve",
-    "count": 1997,
-    "avg": 4.17
-   },
-   {
-    "id": "DA_SteraksGage",
-    "count": 1815,
-    "avg": 4.19
-   },
-   {
-    "id": "DA_LastWhisper",
-    "count": 130,
-    "avg": 4.01
-   },
-   {
-    "id": "DA_GuinsoosRageblade",
-    "count": 52,
-    "avg": 3.79
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427022",
-    "items": [
-     "DA_Bloodthirster",
-     "DA_SteraksGage",
-     "DA_TitansResolve"
-    ],
-    "avg": 4.1901,
-    "count": 1815
-   },
-   {
-    "comp": "427029",
-    "items": [
-     "DA_Bloodthirster",
-     "DA_LastWhisper",
-     "DA_TitansResolve"
-    ],
-    "avg": 4.0077,
-    "count": 130
-   },
-   {
-    "comp": "427027",
-    "items": [
-     "DA_Bloodthirster",
-     "DA_GuinsoosRageblade",
-     "DA_TitansResolve"
-    ],
-    "avg": 3.7885,
-    "count": 52
-   }
-  ]
- },
- "DA_Aphelios19": {
-  "items": [
-   {
-    "id": "DA_GuinsoosRageblade",
-    "count": 5776,
-    "avg": 3.79
-   },
-   {
-    "id": "DA_InfinityEdge",
-    "count": 5776,
-    "avg": 3.79
-   },
-   {
-    "id": "DA_KrakensFury",
-    "count": 5722,
-    "avg": 3.8
-   },
-   {
-    "id": "DA_Mosher19_Emblem",
-    "count": 54,
-    "avg": 3.24
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427022",
-    "items": [
-     "DA_GuinsoosRageblade",
-     "DA_InfinityEdge",
-     "DA_KrakensFury"
-    ],
-    "avg": 3.7983,
-    "count": 5722
-   },
-   {
-    "comp": "427029",
-    "items": [
-     "DA_GuinsoosRageblade",
-     "DA_InfinityEdge",
-     "DA_Mosher19_Emblem"
-    ],
-    "avg": 3.2407,
-    "count": 54
-   }
-  ]
- },
- "DA_KSante19": {
-  "items": [
    {
     "id": "DA_GargoyleStoneplate",
-    "count": 1805,
-    "avg": 4.36
-   },
-   {
-    "id": "DA_WarmogsArmor",
-    "count": 1805,
-    "avg": 4.36
+    "count": 19185,
+    "avg": 3.29
    },
    {
     "id": "DA_SpiritVisage",
-    "count": 1744,
-    "avg": 4.39
-   },
-   {
-    "id": "DA_Evenshroud",
-    "count": 61,
-    "avg": 3.48
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427022",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 4.3911,
-    "count": 1744
-   },
-   {
-    "comp": "427029",
-    "items": [
-     "DA_Evenshroud",
-     "DA_GargoyleStoneplate",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 3.4754,
-    "count": 61
-   }
-  ]
- },
- "DA_Swain19": {
-  "items": [
-   {
-    "id": "DA_SunfireCape",
-    "count": 156,
-    "avg": 3.75
-   },
-   {
-    "id": "DA_Evenshroud",
-    "count": 130,
-    "avg": 3.58
+    "count": 19153,
+    "avg": 3.29
    },
    {
     "id": "DA_ProtectorsVow",
-    "count": 130,
-    "avg": 3.58
-   },
-   {
-    "id": "DA_GargoyleStoneplate",
-    "count": 91,
-    "avg": 4.59
-   },
-   {
-    "id": "DA_Crownguard",
-    "count": 65,
-    "avg": 4.58
-   },
-   {
-    "id": "DA_SpiritVisage",
-    "count": 65,
-    "avg": 4.58
-   },
-   {
-    "id": "DA_WarmogsArmor",
-    "count": 26,
-    "avg": 4.62
+    "count": 32,
+    "avg": 3.03
    }
   ],
   "builds": [
    {
-    "comp": "427014",
-    "items": [
-     "DA_Evenshroud",
-     "DA_ProtectorsVow",
-     "DA_SunfireCape"
-    ],
-    "avg": 3.5769,
-    "count": 130
-   },
-   {
-    "comp": "427020",
+    "comp": "429003",
     "items": [
      "DA_Crownguard",
      "DA_GargoyleStoneplate",
      "DA_SpiritVisage"
     ],
-    "avg": 4.5846,
-    "count": 65
+    "avg": 3.2916,
+    "count": 19153
    },
    {
-    "comp": "427042",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_SunfireCape",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 4.6154,
-    "count": 26
-   }
-  ]
- },
- "DA_Graves19": {
-  "items": [
-   {
-    "id": "DA_Bloodthirster",
-    "count": 276,
-    "avg": 4.03
-   },
-   {
-    "id": "DA_InfinityEdge",
-    "count": 276,
-    "avg": 4.03
-   },
-   {
-    "id": "DA_EdgeOfNight",
-    "count": 155,
-    "avg": 4.12
-   },
-   {
-    "id": "DA_LastWhisper",
-    "count": 147,
-    "avg": 3.86
-   },
-   {
-    "id": "DA_GiantSlayer",
-    "count": 26,
-    "avg": 3.58
-   },
-   {
-    "id": "DA_HandOfJustice",
-    "count": 26,
-    "avg": 3.58
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427028",
-    "items": [
-     "DA_Bloodthirster",
-     "DA_InfinityEdge",
-     "DA_LastWhisper"
-    ],
-    "avg": 3.8639,
-    "count": 147
-   },
-   {
-    "comp": "427012",
-    "items": [
-     "DA_Bloodthirster",
-     "DA_EdgeOfNight",
-     "DA_InfinityEdge"
-    ],
-    "avg": 4.2248,
-    "count": 129
-   },
-   {
-    "comp": "427038",
-    "items": [
-     "DA_EdgeOfNight",
-     "DA_GiantSlayer",
-     "DA_HandOfJustice"
-    ],
-    "avg": 3.5769,
-    "count": 26
-   }
-  ]
- },
- "DA_Taliyah19": {
-  "items": [
-   {
-    "id": "DA_JeweledGauntlet",
-    "count": 1187,
-    "avg": 4.15
-   },
-   {
-    "id": "DA_SpearOfShojin",
-    "count": 1159,
-    "avg": 4.17
-   },
-   {
-    "id": "DA_RabadonsDeathcap",
-    "count": 1091,
-    "avg": 4.18
-   },
-   {
-    "id": "DA_ArchangelsStaff",
-    "count": 96,
-    "avg": 3.81
-   },
-   {
-    "id": "DA_NashorsTooth",
-    "count": 28,
-    "avg": 3.61
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427028",
-    "items": [
-     "DA_JeweledGauntlet",
-     "DA_RabadonsDeathcap",
-     "DA_SpearOfShojin"
-    ],
-    "avg": 4.1976,
-    "count": 1063
-   },
-   {
-    "comp": "427012",
-    "items": [
-     "DA_ArchangelsStaff",
-     "DA_JeweledGauntlet",
-     "DA_SpearOfShojin"
-    ],
-    "avg": 3.8125,
-    "count": 96
-   },
-   {
-    "comp": "427019",
-    "items": [
-     "DA_JeweledGauntlet",
-     "DA_NashorsTooth",
-     "DA_RabadonsDeathcap"
-    ],
-    "avg": 3.6071,
-    "count": 28
-   }
-  ]
- },
- "DA_Yasuo19": {
-  "items": [
-   {
-    "id": "DA_Bloodthirster",
-    "count": 1052,
-    "avg": 4.87
-   },
-   {
-    "id": "DA_SteraksGage",
-    "count": 1014,
-    "avg": 4.88
-   },
-   {
-    "id": "DA_TitansResolve",
-    "count": 1014,
-    "avg": 4.88
-   },
-   {
-    "id": "DA_EdgeOfNight",
-    "count": 395,
-    "avg": 3.95
-   },
-   {
-    "id": "DA_InfinityEdge",
-    "count": 395,
-    "avg": 3.95
-   },
-   {
-    "id": "DA_HandOfJustice",
-    "count": 357,
-    "avg": 3.9
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427043",
-    "items": [
-     "DA_Bloodthirster",
-     "DA_SteraksGage",
-     "DA_TitansResolve"
-    ],
-    "avg": 4.8836,
-    "count": 1014
-   },
-   {
-    "comp": "427029",
-    "items": [
-     "DA_EdgeOfNight",
-     "DA_HandOfJustice",
-     "DA_InfinityEdge"
-    ],
-    "avg": 3.8992,
-    "count": 357
-   },
-   {
-    "comp": "427025",
-    "items": [
-     "DA_Bloodthirster",
-     "DA_EdgeOfNight",
-     "DA_InfinityEdge"
-    ],
-    "avg": 4.4737,
-    "count": 38
-   }
-  ]
- },
- "DA_DrMundo19": {
-  "items": [
-   {
-    "id": "DA_GargoyleStoneplate",
-    "count": 390,
-    "avg": 3.47
-   },
-   {
-    "id": "DA_SpiritVisage",
-    "count": 390,
-    "avg": 3.47
-   },
-   {
-    "id": "DA_WarmogsArmor",
-    "count": 390,
-    "avg": 3.47
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427041",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 3.4718,
-    "count": 390
-   }
-  ]
- },
- "DA_Annie19": {
-  "items": [
-   {
-    "id": "DA_JeweledGauntlet",
-    "count": 562,
-    "avg": 4.3
-   },
-   {
-    "id": "DA_SpearOfShojin",
-    "count": 562,
-    "avg": 4.3
-   },
-   {
-    "id": "DA_StrikersFlail",
-    "count": 562,
-    "avg": 4.3
-   },
-   {
-    "id": "DA_GargoyleStoneplate",
-    "count": 248,
-    "avg": 3.86
-   },
-   {
-    "id": "DA_SpiritVisage",
-    "count": 206,
-    "avg": 3.95
-   },
-   {
-    "id": "DA_WarmogsArmor",
-    "count": 189,
-    "avg": 4.03
-   },
-   {
-    "id": "DA_Crownguard",
-    "count": 21,
-    "avg": 3.43
-   },
-   {
-    "id": "DA_IonicSpark",
-    "count": 17,
-    "avg": 3.06
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427017",
-    "items": [
-     "DA_JeweledGauntlet",
-     "DA_SpearOfShojin",
-     "DA_StrikersFlail"
-    ],
-    "avg": 4.3007,
-    "count": 562
-   },
-   {
-    "comp": "427015",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 4.0317,
-    "count": 189
-   },
-   {
-    "comp": "427031",
+    "comp": "429009",
     "items": [
      "DA_Crownguard",
      "DA_GargoyleStoneplate",
-     "DA_GargoyleStoneplate"
+     "DA_ProtectorsVow"
     ],
-    "avg": 3.4286,
-    "count": 21
-   },
-   {
-    "comp": "427018",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_IonicSpark",
-     "DA_SpiritVisage"
-    ],
-    "avg": 3.0588,
-    "count": 17
-   }
-  ]
- },
- "DA_Tibbers19": {
-  "items": [
-   {
-    "id": "DA_GargoyleStoneplate",
-    "count": 604,
-    "avg": 4.06
-   },
-   {
-    "id": "DA_WarmogsArmor",
-    "count": 604,
-    "avg": 4.06
-   },
-   {
-    "id": "DA_Crownguard",
-    "count": 586,
-    "avg": 4.09
-   },
-   {
-    "id": "DA_DragonsClaw",
-    "count": 18,
-    "avg": 3.17
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427017",
-    "items": [
-     "DA_Crownguard",
-     "DA_GargoyleStoneplate",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 4.087,
-    "count": 586
-   },
-   {
-    "comp": "427018",
-    "items": [
-     "DA_DragonsClaw",
-     "DA_GargoyleStoneplate",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 3.1667,
-    "count": 18
+    "avg": 3.0313,
+    "count": 32
    }
   ]
  },
@@ -2815,501 +363,496 @@
   "items": [
    {
     "id": "DA_InfinityEdge",
-    "count": 3065,
-    "avg": 4.09
+    "count": 26589,
+    "avg": 3.33
    },
    {
     "id": "DA_LastWhisper",
-    "count": 2743,
-    "avg": 4.04
+    "count": 26589,
+    "avg": 3.33
    },
    {
     "id": "DA_Deathblade",
-    "count": 2649,
-    "avg": 4.04
+    "count": 26357,
+    "avg": 3.33
    },
    {
     "id": "DA_GuinsoosRageblade",
-    "count": 416,
-    "avg": 4.38
-   },
-   {
-    "id": "DA_StrikersFlail",
-    "count": 322,
-    "avg": 4.47
+    "count": 232,
+    "avg": 3.96
    }
   ],
   "builds": [
    {
-    "comp": "427021",
+    "comp": "429003",
     "items": [
      "DA_Deathblade",
      "DA_InfinityEdge",
      "DA_LastWhisper"
     ],
-    "avg": 4.043,
-    "count": 2649
+    "avg": 3.327,
+    "count": 26357
    },
    {
-    "comp": "427032",
-    "items": [
-     "DA_GuinsoosRageblade",
-     "DA_InfinityEdge",
-     "DA_StrikersFlail"
-    ],
-    "avg": 4.4689,
-    "count": 322
-   },
-   {
-    "comp": "427034",
+    "comp": "429009",
     "items": [
      "DA_GuinsoosRageblade",
      "DA_InfinityEdge",
      "DA_LastWhisper"
     ],
-    "avg": 4.0851,
-    "count": 94
-   }
-  ]
- },
- "DA_MissFortune19": {
-  "items": [
-   {
-    "id": "DA_LastWhisper",
-    "count": 1088,
-    "avg": 3.98
-   },
-   {
-    "id": "DA_InfinityEdge",
-    "count": 1081,
-    "avg": 4.08
-   },
-   {
-    "id": "DA_SpearOfShojin",
-    "count": 1081,
-    "avg": 4.08
-   },
-   {
-    "id": "DA_GuinsoosRageblade",
-    "count": 65,
-    "avg": 2.94
-   },
-   {
-    "id": "DA_RedBuff",
-    "count": 65,
-    "avg": 2.94
-   },
-   {
-    "id": "DA_Deathblade",
-    "count": 58,
-    "avg": 4.57
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427033",
-    "items": [
-     "DA_InfinityEdge",
-     "DA_LastWhisper",
-     "DA_SpearOfShojin"
-    ],
-    "avg": 3.9706,
-    "count": 815
-   },
-   {
-    "comp": "427040",
-    "items": [
-     "DA_InfinityEdge",
-     "DA_LastWhisper",
-     "DA_SpearOfShojin"
-    ],
-    "avg": 4.3558,
-    "count": 208
-   },
-   {
-    "comp": "427032",
-    "items": [
-     "DA_GuinsoosRageblade",
-     "DA_LastWhisper",
-     "DA_RedBuff"
-    ],
-    "avg": 2.9385,
-    "count": 65
-   },
-   {
-    "comp": "427039",
-    "items": [
-     "DA_Deathblade",
-     "DA_InfinityEdge",
-     "DA_SpearOfShojin"
-    ],
-    "avg": 4.569,
-    "count": 58
-   }
-  ]
- },
- "DA_Galio19": {
-  "items": [
-   {
-    "id": "DA_SpiritVisage",
-    "count": 264,
-    "avg": 4.37
-   },
-   {
-    "id": "DA_GargoyleStoneplate",
-    "count": 219,
-    "avg": 4.58
-   },
-   {
-    "id": "DA_WarmogsArmor",
-    "count": 219,
-    "avg": 4.58
-   },
-   {
-    "id": "DA_Evenshroud",
-    "count": 45,
-    "avg": 3.33
-   },
-   {
-    "id": "DA_SunfireCape",
-    "count": 45,
-    "avg": 3.33
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427032",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 4.5799,
-    "count": 219
-   },
-   {
-    "comp": "427035",
-    "items": [
-     "DA_Evenshroud",
-     "DA_SpiritVisage",
-     "DA_SunfireCape"
-    ],
-    "avg": 3.3333,
-    "count": 45
-   }
-  ]
- },
- "DA_Thresh19": {
-  "items": [
-   {
-    "id": "DA_GargoyleStoneplate",
-    "count": 2669,
-    "avg": 4.28
-   },
-   {
-    "id": "DA_SpiritVisage",
-    "count": 2669,
-    "avg": 4.28
-   },
-   {
-    "id": "DA_WarmogsArmor",
-    "count": 2669,
-    "avg": 4.28
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427021",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 4.2833,
-    "count": 2669
+    "avg": 3.9569,
+    "count": 232
    }
   ]
  },
  "DA_Vladimir19": {
   "items": [
    {
-    "id": "DA_ArchangelsStaff",
-    "count": 545,
-    "avg": 3.99
-   },
-   {
-    "id": "DA_Morellonomicon",
-    "count": 477,
-    "avg": 3.96
-   },
-   {
-    "id": "DA_VoidStaff",
-    "count": 477,
-    "avg": 3.96
+    "id": "DA_AdaptiveHelm",
+    "count": 2624,
+    "avg": 2.69
    },
    {
     "id": "DA_BlueBuff",
-    "count": 68,
-    "avg": 4.18
+    "count": 2624,
+    "avg": 2.69
+   },
+   {
+    "id": "DA_Morellonomicon",
+    "count": 2624,
+    "avg": 2.69
    },
    {
     "id": "DA_JeweledGauntlet",
-    "count": 68,
-    "avg": 4.18
+    "count": 33,
+    "avg": 3.3
+   },
+   {
+    "id": "DA_SpearOfShojin",
+    "count": 33,
+    "avg": 3.3
+   },
+   {
+    "id": "DA_StrikersFlail",
+    "count": 20,
+    "avg": 3.55
+   },
+   {
+    "id": "DA_RabadonsDeathcap",
+    "count": 13,
+    "avg": 2.92
    }
   ],
   "builds": [
    {
-    "comp": "427021",
+    "comp": "429003",
     "items": [
-     "DA_ArchangelsStaff",
-     "DA_Morellonomicon",
-     "DA_VoidStaff"
+     "DA_AdaptiveHelm",
+     "DA_BlueBuff",
+     "DA_Morellonomicon"
     ],
-    "avg": 3.9623,
-    "count": 477
+    "avg": 2.6902,
+    "count": 2624
    },
    {
-    "comp": "427020",
+    "comp": "429035",
     "items": [
-     "DA_ArchangelsStaff",
-     "DA_BlueBuff",
-     "DA_JeweledGauntlet"
+     "DA_JeweledGauntlet",
+     "DA_SpearOfShojin",
+     "DA_StrikersFlail"
     ],
-    "avg": 4.1765,
-    "count": 68
+    "avg": 3.55,
+    "count": 20
+   },
+   {
+    "comp": "429009",
+    "items": [
+     "DA_JeweledGauntlet",
+     "DA_RabadonsDeathcap",
+     "DA_SpearOfShojin"
+    ],
+    "avg": 2.9231,
+    "count": 13
    }
   ]
  },
- "DA_Rell19": {
+ "DA_Vayne19": {
+  "items": [
+   {
+    "id": "DA_GuinsoosRageblade",
+    "count": 9771,
+    "avg": 3.8
+   },
+   {
+    "id": "DA_LastWhisper",
+    "count": 9771,
+    "avg": 3.8
+   },
+   {
+    "id": "DA_KrakensFury",
+    "count": 7009,
+    "avg": 3.75
+   },
+   {
+    "id": "DA_InfinityEdge",
+    "count": 2762,
+    "avg": 3.92
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429006",
+    "items": [
+     "DA_GuinsoosRageblade",
+     "DA_KrakensFury",
+     "DA_LastWhisper"
+    ],
+    "avg": 3.7516,
+    "count": 7009
+   },
+   {
+    "comp": "429029",
+    "items": [
+     "DA_GuinsoosRageblade",
+     "DA_InfinityEdge",
+     "DA_LastWhisper"
+    ],
+    "avg": 3.9207,
+    "count": 2762
+   }
+  ]
+ },
+ "DA_Yorick19": {
   "items": [
    {
     "id": "DA_GargoyleStoneplate",
-    "count": 296,
-    "avg": 3.64
-   },
-   {
-    "id": "DA_WarmogsArmor",
-    "count": 132,
+    "count": 6377,
     "avg": 3.7
    },
    {
-    "id": "DA_Crownguard",
-    "count": 72,
-    "avg": 3.19
-   },
-   {
-    "id": "DA_ProtectorsVow",
-    "count": 72,
-    "avg": 3.19
-   },
-   {
-    "id": "DA_Frontman19_Emblem",
-    "count": 40,
-    "avg": 3.23
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427019",
-    "items": [
-     "DA_GargoyleStoneplate",
-     "DA_GargoyleStoneplate",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 3.9022,
-    "count": 92
-   },
-   {
-    "comp": "427033",
-    "items": [
-     "DA_Crownguard",
-     "DA_GargoyleStoneplate",
-     "DA_ProtectorsVow"
-    ],
-    "avg": 3.1944,
-    "count": 72
-   },
-   {
-    "comp": "427020",
-    "items": [
-     "DA_Frontman19_Emblem",
-     "DA_GargoyleStoneplate",
-     "DA_WarmogsArmor"
-    ],
-    "avg": 3.225,
-    "count": 40
-   }
-  ]
- },
- "DA_Syndra19": {
-  "items": [
-   {
-    "id": "DA_HextechGunblade",
-    "count": 187,
-    "avg": 4.43
-   },
-   {
-    "id": "DA_JeweledGauntlet",
-    "count": 187,
-    "avg": 4.43
-   },
-   {
-    "id": "DA_BlueBuff",
-    "count": 134,
-    "avg": 4.62
-   },
-   {
-    "id": "DA_NashorsTooth",
-    "count": 53,
-    "avg": 3.96
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427028",
-    "items": [
-     "DA_BlueBuff",
-     "DA_HextechGunblade",
-     "DA_JeweledGauntlet"
-    ],
-    "avg": 4.6194,
-    "count": 134
-   },
-   {
-    "comp": "427024",
-    "items": [
-     "DA_HextechGunblade",
-     "DA_JeweledGauntlet",
-     "DA_NashorsTooth"
-    ],
-    "avg": 3.9623,
-    "count": 53
-   }
-  ]
- },
- "DA_Yuumi19": {
-  "items": [
-   {
-    "id": "DA_HextechGunblade",
-    "count": 39,
-    "avg": 3.92
-   },
-   {
-    "id": "DA_Morellonomicon",
-    "count": 39,
-    "avg": 3.92
-   },
-   {
-    "id": "DA_VoidStaff",
-    "count": 39,
-    "avg": 3.92
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427034",
-    "items": [
-     "DA_HextechGunblade",
-     "DA_Morellonomicon",
-     "DA_VoidStaff"
-    ],
-    "avg": 3.9231,
-    "count": 39
-   }
-  ]
- },
- "DA_Illaoi19": {
-  "items": [
-   {
-    "id": "DA_GargoyleStoneplate",
-    "count": 209,
-    "avg": 4.39
-   },
-   {
     "id": "DA_SpiritVisage",
-    "count": 180,
-    "avg": 4.42
+    "count": 6319,
+    "avg": 3.71
    },
    {
     "id": "DA_WarmogsArmor",
-    "count": 151,
-    "avg": 4.47
+    "count": 4161,
+    "avg": 3.77
+   },
+   {
+    "id": "DA_SunfireCape",
+    "count": 2226,
+    "avg": 3.58
+   },
+   {
+    "id": "DA_ProtectorsVow",
+    "count": 28,
+    "avg": 3.29
+   },
+   {
+    "id": "DA_SteadfastHeart",
+    "count": 16,
+    "avg": 2.5
+   },
+   {
+    "id": "DA_Crownguard",
+    "count": 14,
+    "avg": 2.79
+   },
+   {
+    "id": "DA_BrambleVest",
+    "count": 10,
+    "avg": 3.1
+   },
+   {
+    "id": "DA_DragonsClaw",
+    "count": 10,
+    "avg": 3.1
    }
   ],
   "builds": [
    {
-    "comp": "427042",
+    "comp": "429024",
     "items": [
      "DA_GargoyleStoneplate",
      "DA_SpiritVisage",
      "DA_WarmogsArmor"
     ],
-    "avg": 4.4702,
-    "count": 151
+    "avg": 3.7812,
+    "count": 3016
    },
    {
-    "comp": "427034",
+    "comp": "429006",
     "items": [
      "DA_GargoyleStoneplate",
-     "DA_GargoyleStoneplate",
-     "DA_SpiritVisage"
+     "DA_SpiritVisage",
+     "DA_SunfireCape"
     ],
-    "avg": 4.1724,
-    "count": 29
+    "avg": 3.5847,
+    "count": 2184
+   },
+   {
+    "comp": "429004",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_SpiritVisage",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.7668,
+    "count": 1119
+   },
+   {
+    "comp": "429042",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_ProtectorsVow",
+     "DA_SunfireCape"
+    ],
+    "avg": 3.2857,
+    "count": 28
+   },
+   {
+    "comp": "429036",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_SteadfastHeart",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 2.5,
+    "count": 16
    }
   ]
  },
- "DA_Bard19": {
+ "DA_Pyke19": {
   "items": [
    {
-    "id": "DA_Bard19_UniqueItem",
-    "count": 133,
-    "avg": 4.37
+    "id": "DA_EdgeOfNight",
+    "count": 2882,
+    "avg": 3.32
    },
    {
-    "id": "DA_TacticiansCrown",
-    "count": 133,
-    "avg": 4.37
+    "id": "DA_SteraksGage",
+    "count": 2507,
+    "avg": 3.35
    },
    {
-    "id": "DA_Morellonomicon",
-    "count": 13,
-    "avg": 3.85
+    "id": "DA_Bloodthirster",
+    "count": 1657,
+    "avg": 3.28
    },
    {
-    "id": "DA_VoidStaff",
-    "count": 13,
-    "avg": 3.85
+    "id": "DA_HandOfJustice",
+    "count": 1225,
+    "avg": 3.38
+   },
+   {
+    "id": "DA_InfinityEdge",
+    "count": 293,
+    "avg": 3.19
+   },
+   {
+    "id": "DA_StrikersFlail",
+    "count": 52,
+    "avg": 2.96
+   },
+   {
+    "id": "DA_GiantSlayer",
+    "count": 30,
+    "avg": 2.63
    }
   ],
   "builds": [
    {
-    "comp": "427033",
+    "comp": "429006",
     "items": [
-     "DA_Bard19_UniqueItem",
-     "DA_TacticiansCrown"
+     "DA_Bloodthirster",
+     "DA_EdgeOfNight",
+     "DA_SteraksGage"
     ],
-    "avg": 4.09,
-    "count": 100
+    "avg": 3.2806,
+    "count": 1657
    },
    {
-    "comp": "427035",
+    "comp": "429029",
     "items": [
-     "DA_Bard19_UniqueItem",
-     "DA_TacticiansCrown"
+     "DA_EdgeOfNight",
+     "DA_HandOfJustice",
+     "DA_SteraksGage"
     ],
-    "avg": 5.2121,
-    "count": 33
+    "avg": 3.4836,
+    "count": 823
    },
    {
-    "comp": "427030",
+    "comp": "429013",
     "items": [
-     "DA_Morellonomicon",
-     "DA_VoidStaff"
+     "DA_EdgeOfNight",
+     "DA_HandOfJustice",
+     "DA_InfinityEdge"
     ],
-    "avg": 3.8462,
-    "count": 13
+    "avg": 3.1673,
+    "count": 257
+   },
+   {
+    "comp": "429058",
+    "items": [
+     "DA_EdgeOfNight",
+     "DA_HandOfJustice",
+     "DA_StrikersFlail"
+    ],
+    "avg": 2.9615,
+    "count": 52
+   },
+   {
+    "comp": "429037",
+    "items": [
+     "DA_EdgeOfNight",
+     "DA_HandOfJustice",
+     "DA_InfinityEdge"
+    ],
+    "avg": 3.3611,
+    "count": 36
+   }
+  ]
+ },
+ "DA_Locke19": {
+  "items": [
+   {
+    "id": "DA_JeweledGauntlet",
+    "count": 814,
+    "avg": 3.66
+   },
+   {
+    "id": "DA_HandOfJustice",
+    "count": 677,
+    "avg": 3.58
+   },
+   {
+    "id": "DA_IonicSpark",
+    "count": 677,
+    "avg": 3.58
+   },
+   {
+    "id": "DA_Bloodthirster",
+    "count": 137,
+    "avg": 4.06
+   },
+   {
+    "id": "DA_EdgeOfNight",
+    "count": 137,
+    "avg": 4.06
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429006",
+    "items": [
+     "DA_HandOfJustice",
+     "DA_IonicSpark",
+     "DA_JeweledGauntlet"
+    ],
+    "avg": 3.5775,
+    "count": 677
+   },
+   {
+    "comp": "429029",
+    "items": [
+     "DA_Bloodthirster",
+     "DA_EdgeOfNight",
+     "DA_JeweledGauntlet"
+    ],
+    "avg": 4.0584,
+    "count": 137
+   }
+  ]
+ },
+ "DA_Renekton19": {
+  "items": [
+   {
+    "id": "DA_HandOfJustice",
+    "count": 3322,
+    "avg": 3.47
+   },
+   {
+    "id": "DA_InfinityEdge",
+    "count": 3322,
+    "avg": 3.47
+   },
+   {
+    "id": "DA_SteraksGage",
+    "count": 2581,
+    "avg": 3.56
+   },
+   {
+    "id": "DA_Deathblade",
+    "count": 741,
+    "avg": 3.16
+   },
+   {
+    "id": "DA_GargoyleStoneplate",
+    "count": 86,
+    "avg": 4.17
+   },
+   {
+    "id": "DA_SpiritVisage",
+    "count": 86,
+    "avg": 4.17
+   },
+   {
+    "id": "DA_WarmogsArmor",
+    "count": 86,
+    "avg": 4.17
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429011",
+    "items": [
+     "DA_HandOfJustice",
+     "DA_InfinityEdge",
+     "DA_SteraksGage"
+    ],
+    "avg": 3.7188,
+    "count": 1988
+   },
+   {
+    "comp": "429005",
+    "items": [
+     "DA_Deathblade",
+     "DA_HandOfJustice",
+     "DA_InfinityEdge"
+    ],
+    "avg": 3.1513,
+    "count": 707
+   },
+   {
+    "comp": "429022",
+    "items": [
+     "DA_HandOfJustice",
+     "DA_InfinityEdge",
+     "DA_SteraksGage"
+    ],
+    "avg": 3.0472,
+    "count": 593
+   },
+   {
+    "comp": "429050",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_SpiritVisage",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 4.1744,
+    "count": 86
+   },
+   {
+    "comp": "429031",
+    "items": [
+     "DA_Deathblade",
+     "DA_HandOfJustice",
+     "DA_InfinityEdge"
+    ],
+    "avg": 3.2647,
+    "count": 34
    }
   ]
  },
@@ -3317,143 +860,2694 @@
   "items": [
    {
     "id": "DA_GuinsoosRageblade",
-    "count": 833,
-    "avg": 4.52
+    "count": 474,
+    "avg": 3.58
    },
    {
     "id": "DA_KrakensFury",
-    "count": 833,
-    "avg": 4.52
+    "count": 307,
+    "avg": 3.73
    },
    {
     "id": "DA_LastWhisper",
-    "count": 833,
-    "avg": 4.52
+    "count": 305,
+    "avg": 3.09
+   },
+   {
+    "id": "DA_RedBuff",
+    "count": 305,
+    "avg": 3.09
+   },
+   {
+    "id": "DA_InfinityEdge",
+    "count": 238,
+    "avg": 3.99
    }
   ],
   "builds": [
    {
-    "comp": "427030",
+    "comp": "429050",
     "items": [
      "DA_GuinsoosRageblade",
-     "DA_KrakensFury",
-     "DA_LastWhisper"
+     "DA_InfinityEdge",
+     "DA_KrakensFury"
     ],
-    "avg": 4.5565,
-    "count": 744
+    "avg": 3.9874,
+    "count": 238
    },
    {
-    "comp": "427042",
+    "comp": "429022",
     "items": [
      "DA_GuinsoosRageblade",
-     "DA_KrakensFury",
-     "DA_LastWhisper"
+     "DA_LastWhisper",
+     "DA_RedBuff"
     ],
-    "avg": 4.2584,
-    "count": 89
+    "avg": 3.1653,
+    "count": 236
+   },
+   {
+    "comp": "429011",
+    "items": [
+     "DA_KrakensFury",
+     "DA_LastWhisper",
+     "DA_RedBuff"
+    ],
+    "avg": 2.8261,
+    "count": 69
    }
   ]
  },
- "DA_Renekton19": {
+ "DA_Zac19": {
   "items": [
    {
-    "id": "DA_Bloodthirster",
-    "count": 2028,
-    "avg": 4.8
+    "id": "DA_GargoyleStoneplate",
+    "count": 3330,
+    "avg": 3.44
    },
    {
-    "id": "DA_SteraksGage",
-    "count": 2028,
-    "avg": 4.8
+    "id": "DA_WarmogsArmor",
+    "count": 3078,
+    "avg": 3.46
    },
    {
-    "id": "DA_TitansResolve",
-    "count": 2028,
-    "avg": 4.8
+    "id": "DA_SpiritVisage",
+    "count": 2896,
+    "avg": 3.49
+   },
+   {
+    "id": "DA_Crownguard",
+    "count": 455,
+    "avg": 3.04
+   },
+   {
+    "id": "DA_SunfireCape",
+    "count": 265,
+    "avg": 3.05
+   },
+   {
+    "id": "DA_ProtectorsVow",
+    "count": 94,
+    "avg": 3.19
+   },
+   {
+    "id": "DA_Evenshroud",
+    "count": 74,
+    "avg": 2.8
+   },
+   {
+    "id": "DA_SteadfastHeart",
+    "count": 31,
+    "avg": 3.32
+   },
+   {
+    "id": "DA_AdaptiveHelm",
+    "count": 24,
+    "avg": 3
+   },
+   {
+    "id": "DA_IonicSpark",
+    "count": 16,
+    "avg": 3.31
    }
   ],
   "builds": [
    {
-    "comp": "427042",
+    "comp": "429028",
     "items": [
-     "DA_Bloodthirster",
-     "DA_SteraksGage",
-     "DA_TitansResolve"
+     "DA_GargoyleStoneplate",
+     "DA_SpiritVisage",
+     "DA_WarmogsArmor"
     ],
-    "avg": 4.9095,
-    "count": 1745
+    "avg": 3.5058,
+    "count": 2428
    },
    {
-    "comp": "427030",
+    "comp": "429011",
     "items": [
-     "DA_Bloodthirster",
-     "DA_SteraksGage",
-     "DA_TitansResolve"
+     "DA_Crownguard",
+     "DA_GargoyleStoneplate",
+     "DA_WarmogsArmor"
     ],
-    "avg": 4.1413,
-    "count": 283
+    "avg": 3.0974,
+    "count": 380
+   },
+   {
+    "comp": "429005",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_SpiritVisage",
+     "DA_SunfireCape"
+    ],
+    "avg": 3.0281,
+    "count": 249
+   },
+   {
+    "comp": "429050",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_SpiritVisage",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 4.26,
+    "count": 150
+   },
+   {
+    "comp": "429034",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_SpiritVisage",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 2.7826,
+    "count": 69
    }
   ]
  },
- "DA_Qiyana19": {
+ "DA_Illaoi19": {
   "items": [
    {
-    "id": "DA_EdgeOfNight",
-    "count": 57,
-    "avg": 4.09
+    "id": "DA_GargoyleStoneplate",
+    "count": 125,
+    "avg": 3.54
    },
    {
-    "id": "DA_HandOfJustice",
-    "count": 57,
-    "avg": 4.09
+    "id": "DA_WarmogsArmor",
+    "count": 82,
+    "avg": 3.6
+   },
+   {
+    "id": "DA_SpiritVisage",
+    "count": 78,
+    "avg": 3.56
+   },
+   {
+    "id": "DA_Crownguard",
+    "count": 47,
+    "avg": 3.51
+   },
+   {
+    "id": "DA_ProtectorsVow",
+    "count": 43,
+    "avg": 3.44
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429011",
+    "items": [
+     "DA_Crownguard",
+     "DA_GargoyleStoneplate",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.5106,
+    "count": 47
+   },
+   {
+    "comp": "429059",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_ProtectorsVow",
+     "DA_SpiritVisage"
+    ],
+    "avg": 3.4419,
+    "count": 43
+   },
+   {
+    "comp": "429031",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_SpiritVisage",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.7143,
+    "count": 35
+   }
+  ]
+ },
+ "DA_19_Ahri": {
+  "items": [
+   {
+    "id": "DA_JeweledGauntlet",
+    "count": 7636,
+    "avg": 3.87
+   },
+   {
+    "id": "DA_SpearOfShojin",
+    "count": 7636,
+    "avg": 3.87
+   },
+   {
+    "id": "DA_RabadonsDeathcap",
+    "count": 6283,
+    "avg": 3.87
    },
    {
     "id": "DA_StrikersFlail",
-    "count": 57,
-    "avg": 4.09
+    "count": 1353,
+    "avg": 3.86
    }
   ],
   "builds": [
    {
-    "comp": "427038",
+    "comp": "429015",
+    "items": [
+     "DA_JeweledGauntlet",
+     "DA_RabadonsDeathcap",
+     "DA_SpearOfShojin"
+    ],
+    "avg": 3.8695,
+    "count": 6283
+   },
+   {
+    "comp": "429025",
+    "items": [
+     "DA_JeweledGauntlet",
+     "DA_SpearOfShojin",
+     "DA_StrikersFlail"
+    ],
+    "avg": 3.8551,
+    "count": 1353
+   }
+  ]
+ },
+ "DA_Garen19": {
+  "items": [
+   {
+    "id": "DA_GargoyleStoneplate",
+    "count": 885,
+    "avg": 3.63
+   },
+   {
+    "id": "DA_SteraksGage",
+    "count": 885,
+    "avg": 3.63
+   },
+   {
+    "id": "DA_WarmogsArmor",
+    "count": 885,
+    "avg": 3.63
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429015",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_SteraksGage",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.6305,
+    "count": 885
+   }
+  ]
+ },
+ "DA_Leona19": {
+  "items": [
+   {
+    "id": "DA_GargoyleStoneplate",
+    "count": 1718,
+    "avg": 3.65
+   },
+   {
+    "id": "DA_WarmogsArmor",
+    "count": 1603,
+    "avg": 3.68
+   },
+   {
+    "id": "DA_SpiritVisage",
+    "count": 1232,
+    "avg": 3.7
+   },
+   {
+    "id": "DA_IonicSpark",
+    "count": 384,
+    "avg": 3.56
+   },
+   {
+    "id": "DA_SunfireCape",
+    "count": 111,
+    "avg": 3.44
+   },
+   {
+    "id": "DA_ProtectorsVow",
+    "count": 75,
+    "avg": 3.29
+   },
+   {
+    "id": "DA_Evenshroud",
+    "count": 21,
+    "avg": 2.52
+   },
+   {
+    "id": "DA_SteadfastHeart",
+    "count": 10,
+    "avg": 2.1
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429015",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_SpiritVisage",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.7204,
+    "count": 1148
+   },
+   {
+    "comp": "429025",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_IonicSpark",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.5625,
+    "count": 384
+   },
+   {
+    "comp": "429027",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_SpiritVisage",
+     "DA_SunfireCape"
+    ],
+    "avg": 3.3788,
+    "count": 66
+   },
+   {
+    "comp": "429051",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_ProtectorsVow",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.4043,
+    "count": 47
+   },
+   {
+    "comp": "429056",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_SunfireCape",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 4.4167,
+    "count": 24
+   }
+  ]
+ },
+ "DA_Taliyah19": {
+  "items": [
+   {
+    "id": "DA_JeweledGauntlet",
+    "count": 4987,
+    "avg": 3.46
+   },
+   {
+    "id": "DA_SpearOfShojin",
+    "count": 4916,
+    "avg": 3.47
+   },
+   {
+    "id": "DA_RabadonsDeathcap",
+    "count": 4529,
+    "avg": 3.44
+   },
+   {
+    "id": "DA_StrikersFlail",
+    "count": 387,
+    "avg": 3.75
+   },
+   {
+    "id": "DA_Morellonomicon",
+    "count": 46,
+    "avg": 2.83
+   },
+   {
+    "id": "DA_BlueBuff",
+    "count": 40,
+    "avg": 3.05
+   },
+   {
+    "id": "DA_VoidStaff",
+    "count": 31,
+    "avg": 2.97
+   },
+   {
+    "id": "DA_NashorsTooth",
+    "count": 25,
+    "avg": 3.36
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429028",
+    "items": [
+     "DA_JeweledGauntlet",
+     "DA_RabadonsDeathcap",
+     "DA_SpearOfShojin"
+    ],
+    "avg": 3.4418,
+    "count": 4529
+   },
+   {
+    "comp": "429035",
+    "items": [
+     "DA_JeweledGauntlet",
+     "DA_SpearOfShojin",
+     "DA_StrikersFlail"
+    ],
+    "avg": 3.7545,
+    "count": 387
+   },
+   {
+    "comp": "429017",
+    "items": [
+     "DA_JeweledGauntlet",
+     "DA_Morellonomicon",
+     "DA_VoidStaff"
+    ],
+    "avg": 2.9677,
+    "count": 31
+   },
+   {
+    "comp": "429050",
+    "items": [
+     "DA_BlueBuff",
+     "DA_JeweledGauntlet",
+     "DA_NashorsTooth"
+    ],
+    "avg": 3.36,
+    "count": 25
+   },
+   {
+    "comp": "429005",
+    "items": [
+     "DA_BlueBuff",
+     "DA_JeweledGauntlet",
+     "DA_Morellonomicon"
+    ],
+    "avg": 2.5333,
+    "count": 15
+   }
+  ]
+ },
+ "DA_Graves19": {
+  "items": [
+   {
+    "id": "DA_HandOfJustice",
+    "count": 1258,
+    "avg": 3.43
+   },
+   {
+    "id": "DA_LastWhisper",
+    "count": 1005,
+    "avg": 3.35
+   },
+   {
+    "id": "DA_EdgeOfNight",
+    "count": 762,
+    "avg": 3.44
+   },
+   {
+    "id": "DA_StrikersFlail",
+    "count": 419,
+    "avg": 3.63
+   },
+   {
+    "id": "DA_TitansResolve",
+    "count": 307,
+    "avg": 3.65
+   },
+   {
+    "id": "DA_InfinityEdge",
+    "count": 103,
+    "avg": 2.54
+   },
+   {
+    "id": "DA_Bloodthirster",
+    "count": 40,
+    "avg": 3.28
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429028",
     "items": [
      "DA_EdgeOfNight",
      "DA_HandOfJustice",
+     "DA_LastWhisper"
+    ],
+    "avg": 3.4416,
+    "count": 736
+   },
+   {
+    "comp": "429013",
+    "items": [
+     "DA_HandOfJustice",
+     "DA_StrikersFlail",
+     "DA_TitansResolve"
+    ],
+    "avg": 3.6758,
+    "count": 293
+   },
+   {
+    "comp": "429016",
+    "items": [
+     "DA_HandOfJustice",
+     "DA_LastWhisper",
      "DA_StrikersFlail"
     ],
-    "avg": 4.0877,
-    "count": 57
+    "avg": 3.5437,
+    "count": 103
+   },
+   {
+    "comp": "429005",
+    "items": [
+     "DA_HandOfJustice",
+     "DA_InfinityEdge",
+     "DA_LastWhisper"
+    ],
+    "avg": 2.5437,
+    "count": 103
+   },
+   {
+    "comp": "429017",
+    "items": [
+     "DA_Bloodthirster",
+     "DA_EdgeOfNight",
+     "DA_LastWhisper"
+    ],
+    "avg": 3.3077,
+    "count": 26
+   }
+  ]
+ },
+ "DA_Yuumi19": {
+  "items": [
+   {
+    "id": "DA_Morellonomicon",
+    "count": 1590,
+    "avg": 3.1
+   },
+   {
+    "id": "DA_VoidStaff",
+    "count": 1590,
+    "avg": 3.1
+   },
+   {
+    "id": "DA_Oceansong19_Emblem",
+    "count": 1424,
+    "avg": 3.04
+   },
+   {
+    "id": "DA_SpearOfShojin",
+    "count": 166,
+    "avg": 3.55
+   },
+   {
+    "id": "DA_BlueBuff",
+    "count": 16,
+    "avg": 3.44
+   },
+   {
+    "id": "DA_JeweledGauntlet",
+    "count": 16,
+    "avg": 3.44
+   },
+   {
+    "id": "DA_RedBuff",
+    "count": 16,
+    "avg": 3.44
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429028",
+    "items": [
+     "DA_Morellonomicon",
+     "DA_Oceansong19_Emblem",
+     "DA_VoidStaff"
+    ],
+    "avg": 3.0421,
+    "count": 1424
+   },
+   {
+    "comp": "429045",
+    "items": [
+     "DA_Morellonomicon",
+     "DA_SpearOfShojin",
+     "DA_VoidStaff"
+    ],
+    "avg": 3.7379,
+    "count": 103
+   },
+   {
+    "comp": "429035",
+    "items": [
+     "DA_Morellonomicon",
+     "DA_SpearOfShojin",
+     "DA_VoidStaff"
+    ],
+    "avg": 3.254,
+    "count": 63
+   },
+   {
+    "comp": "429009",
+    "items": [
+     "DA_BlueBuff",
+     "DA_JeweledGauntlet",
+     "DA_RedBuff"
+    ],
+    "avg": 3.4375,
+    "count": 16
+   }
+  ]
+ },
+ "DA_Aurora19": {
+  "items": [
+   {
+    "id": "DA_SpearOfShojin",
+    "count": 1979,
+    "avg": 3.33
+   },
+   {
+    "id": "DA_Morellonomicon",
+    "count": 1961,
+    "avg": 3.34
+   },
+   {
+    "id": "DA_VoidStaff",
+    "count": 1953,
+    "avg": 3.33
+   },
+   {
+    "id": "DA_NashorsTooth",
+    "count": 16,
+    "avg": 3.5
+   },
+   {
+    "id": "DA_StrikersFlail",
+    "count": 16,
+    "avg": 3.5
+   },
+   {
+    "id": "DA_RedBuff",
+    "count": 14,
+    "avg": 2.14
+   },
+   {
+    "id": "DA_BlueBuff",
+    "count": 12,
+    "avg": 3.33
+   },
+   {
+    "id": "DA_JeweledGauntlet",
+    "count": 12,
+    "avg": 3.33
+   },
+   {
+    "id": "DA_Oceansong19_Emblem",
+    "count": 10,
+    "avg": 2.8
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429004",
+    "items": [
+     "DA_Morellonomicon",
+     "DA_SpearOfShojin",
+     "DA_VoidStaff"
+    ],
+    "avg": 3.4732,
+    "count": 1101
+   },
+   {
+    "comp": "429012",
+    "items": [
+     "DA_Morellonomicon",
+     "DA_SpearOfShojin",
+     "DA_VoidStaff"
+    ],
+    "avg": 3.3227,
+    "count": 375
+   },
+   {
+    "comp": "429044",
+    "items": [
+     "DA_Morellonomicon",
+     "DA_SpearOfShojin",
+     "DA_VoidStaff"
+    ],
+    "avg": 3.0376,
+    "count": 346
+   },
+   {
+    "comp": "429013",
+    "items": [
+     "DA_Morellonomicon",
+     "DA_SpearOfShojin",
+     "DA_VoidStaff"
+    ],
+    "avg": 3.0513,
+    "count": 117
+   },
+   {
+    "comp": "429030",
+    "items": [
+     "DA_NashorsTooth",
+     "DA_SpearOfShojin",
+     "DA_StrikersFlail"
+    ],
+    "avg": 3.5,
+    "count": 16
+   }
+  ]
+ },
+ "DA_Alistar19": {
+  "items": [
+   {
+    "id": "DA_ProtectorsVow",
+    "count": 2166,
+    "avg": 3.26
+   },
+   {
+    "id": "DA_Crownguard",
+    "count": 15,
+    "avg": 2.47
+   },
+   {
+    "id": "DA_GargoyleStoneplate",
+    "count": 15,
+    "avg": 2.47
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429004",
+    "items": [
+     "DA_ProtectorsVow",
+     "DA_ProtectorsVow",
+     "DA_ProtectorsVow"
+    ],
+    "avg": 3.2462,
+    "count": 459
+   },
+   {
+    "comp": "429044",
+    "items": [
+     "DA_ProtectorsVow",
+     "DA_ProtectorsVow",
+     "DA_ProtectorsVow"
+    ],
+    "avg": 3.2946,
+    "count": 258
+   },
+   {
+    "comp": "429058",
+    "items": [
+     "DA_Crownguard",
+     "DA_GargoyleStoneplate",
+     "DA_ProtectorsVow"
+    ],
+    "avg": 2.4667,
+    "count": 15
+   }
+  ]
+ },
+ "DA_Kayle19": {
+  "items": [
+   {
+    "id": "DA_GuinsoosRageblade",
+    "count": 4104,
+    "avg": 3.87
+   },
+   {
+    "id": "DA_JeweledGauntlet",
+    "count": 2918,
+    "avg": 3.95
+   },
+   {
+    "id": "DA_StrikersFlail",
+    "count": 2918,
+    "avg": 3.95
+   },
+   {
+    "id": "DA_RedBuff",
+    "count": 1157,
+    "avg": 3.66
+   },
+   {
+    "id": "DA_VoidStaff",
+    "count": 1117,
+    "avg": 3.67
+   },
+   {
+    "id": "DA_RabadonsDeathcap",
+    "count": 69,
+    "avg": 3.55
+   },
+   {
+    "id": "DA_GiantSlayer",
+    "count": 29,
+    "avg": 3.9
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429004",
+    "items": [
+     "DA_GuinsoosRageblade",
+     "DA_JeweledGauntlet",
+     "DA_StrikersFlail"
+    ],
+    "avg": 3.9537,
+    "count": 2918
+   },
+   {
+    "comp": "429024",
+    "items": [
+     "DA_GuinsoosRageblade",
+     "DA_RedBuff",
+     "DA_VoidStaff"
+    ],
+    "avg": 3.6648,
+    "count": 1059
+   },
+   {
+    "comp": "429016",
+    "items": [
+     "DA_GuinsoosRageblade",
+     "DA_RabadonsDeathcap",
+     "DA_RedBuff"
+    ],
+    "avg": 3.5507,
+    "count": 69
+   },
+   {
+    "comp": "429039",
+    "items": [
+     "DA_GuinsoosRageblade",
+     "DA_RedBuff",
+     "DA_VoidStaff"
+    ],
+    "avg": 3.7931,
+    "count": 29
+   },
+   {
+    "comp": "429056",
+    "items": [
+     "DA_GiantSlayer",
+     "DA_GuinsoosRageblade",
+     "DA_VoidStaff"
+    ],
+    "avg": 3.8966,
+    "count": 29
+   }
+  ]
+ },
+ "DA_Annie19": {
+  "items": [
+   {
+    "id": "DA_JeweledGauntlet",
+    "count": 1390,
+    "avg": 3.69
+   },
+   {
+    "id": "DA_SpearOfShojin",
+    "count": 1390,
+    "avg": 3.69
+   },
+   {
+    "id": "DA_StrikersFlail",
+    "count": 1390,
+    "avg": 3.69
+   },
+   {
+    "id": "DA_GargoyleStoneplate",
+    "count": 342,
+    "avg": 3.87
+   },
+   {
+    "id": "DA_WarmogsArmor",
+    "count": 342,
+    "avg": 3.87
+   },
+   {
+    "id": "DA_ProtectorsVow",
+    "count": 238,
+    "avg": 3.62
+   },
+   {
+    "id": "DA_SpiritVisage",
+    "count": 104,
+    "avg": 4.42
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429049",
+    "items": [
+     "DA_JeweledGauntlet",
+     "DA_SpearOfShojin",
+     "DA_StrikersFlail"
+    ],
+    "avg": 3.6942,
+    "count": 1390
+   },
+   {
+    "comp": "429054",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_ProtectorsVow",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.6218,
+    "count": 238
+   },
+   {
+    "comp": "429057",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_SpiritVisage",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 4.4231,
+    "count": 104
+   }
+  ]
+ },
+ "DA_Tibbers19": {
+  "items": [
+   {
+    "id": "DA_Frontman19_Emblem",
+    "count": 74,
+    "avg": 3.04
+   },
+   {
+    "id": "DA_GargoyleStoneplate",
+    "count": 74,
+    "avg": 3.04
+   },
+   {
+    "id": "DA_WarmogsArmor",
+    "count": 74,
+    "avg": 3.04
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429049",
+    "items": [
+     "DA_Frontman19_Emblem",
+     "DA_GargoyleStoneplate",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.0405,
+    "count": 74
+   }
+  ]
+ },
+ "DA_Gwen19": {
+  "items": [
+   {
+    "id": "DA_JeweledGauntlet",
+    "count": 518,
+    "avg": 2.99
+   },
+   {
+    "id": "DA_HandOfJustice",
+    "count": 371,
+    "avg": 3
+   },
+   {
+    "id": "DA_NashorsTooth",
+    "count": 307,
+    "avg": 2.87
+   },
+   {
+    "id": "DA_Morellonomicon",
+    "count": 147,
+    "avg": 2.99
+   },
+   {
+    "id": "DA_VoidStaff",
+    "count": 147,
+    "avg": 2.99
+   },
+   {
+    "id": "DA_EdgeOfNight",
+    "count": 64,
+    "avg": 3.63
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429012",
+    "items": [
+     "DA_HandOfJustice",
+     "DA_JeweledGauntlet",
+     "DA_NashorsTooth"
+    ],
+    "avg": 2.8664,
+    "count": 307
+   },
+   {
+    "comp": "429049",
+    "items": [
+     "DA_JeweledGauntlet",
+     "DA_Morellonomicon",
+     "DA_VoidStaff"
+    ],
+    "avg": 2.9292,
+    "count": 113
+   },
+   {
+    "comp": "429030",
+    "items": [
+     "DA_EdgeOfNight",
+     "DA_HandOfJustice",
+     "DA_JeweledGauntlet"
+    ],
+    "avg": 3.625,
+    "count": 64
+   },
+   {
+    "comp": "429010",
+    "items": [
+     "DA_JeweledGauntlet",
+     "DA_Morellonomicon",
+     "DA_VoidStaff"
+    ],
+    "avg": 3.1765,
+    "count": 34
+   }
+  ]
+ },
+ "DA_Malzahar19": {
+  "items": [
+   {
+    "id": "DA_HextechGunblade",
+    "count": 4891,
+    "avg": 3.74
+   },
+   {
+    "id": "DA_JeweledGauntlet",
+    "count": 4891,
+    "avg": 3.74
+   },
+   {
+    "id": "DA_StrikersFlail",
+    "count": 4891,
+    "avg": 3.74
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429001",
+    "items": [
+     "DA_HextechGunblade",
+     "DA_JeweledGauntlet",
+     "DA_StrikersFlail"
+    ],
+    "avg": 3.6249,
+    "count": 3199
+   },
+   {
+    "comp": "429019",
+    "items": [
+     "DA_HextechGunblade",
+     "DA_JeweledGauntlet",
+     "DA_StrikersFlail"
+    ],
+    "avg": 3.9628,
+    "count": 1692
+   }
+  ]
+ },
+ "DA_Alune19": {
+  "items": [
+   {
+    "id": "DA_Morellonomicon",
+    "count": 1453,
+    "avg": 3.59
+   },
+   {
+    "id": "DA_SpearOfShojin",
+    "count": 1453,
+    "avg": 3.59
+   },
+   {
+    "id": "DA_VoidStaff",
+    "count": 1251,
+    "avg": 3.57
+   },
+   {
+    "id": "DA_RabadonsDeathcap",
+    "count": 202,
+    "avg": 3.73
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429001",
+    "items": [
+     "DA_Morellonomicon",
+     "DA_SpearOfShojin",
+     "DA_VoidStaff"
+    ],
+    "avg": 3.4015,
+    "count": 807
+   },
+   {
+    "comp": "429019",
+    "items": [
+     "DA_Morellonomicon",
+     "DA_SpearOfShojin",
+     "DA_VoidStaff"
+    ],
+    "avg": 3.8739,
+    "count": 444
+   },
+   {
+    "comp": "429043",
+    "items": [
+     "DA_Morellonomicon",
+     "DA_RabadonsDeathcap",
+     "DA_SpearOfShojin"
+    ],
+    "avg": 3.7327,
+    "count": 202
+   }
+  ]
+ },
+ "DA_Ekko19": {
+  "items": [
+   {
+    "id": "DA_Crownguard",
+    "count": 2065,
+    "avg": 3.74
+   },
+   {
+    "id": "DA_GargoyleStoneplate",
+    "count": 2065,
+    "avg": 3.74
+   },
+   {
+    "id": "DA_SpiritVisage",
+    "count": 1769,
+    "avg": 3.62
+   },
+   {
+    "id": "DA_WarmogsArmor",
+    "count": 296,
+    "avg": 4.45
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429001",
+    "items": [
+     "DA_Crownguard",
+     "DA_GargoyleStoneplate",
+     "DA_SpiritVisage"
+    ],
+    "avg": 3.5174,
+    "count": 1061
+   },
+   {
+    "comp": "429019",
+    "items": [
+     "DA_Crownguard",
+     "DA_GargoyleStoneplate",
+     "DA_SpiritVisage"
+    ],
+    "avg": 3.7669,
+    "count": 708
+   },
+   {
+    "comp": "429053",
+    "items": [
+     "DA_Crownguard",
+     "DA_GargoyleStoneplate",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 4.4493,
+    "count": 296
+   }
+  ]
+ },
+ "DA_Amumu19": {
+  "items": [
+   {
+    "id": "DA_GargoyleStoneplate",
+    "count": 1485,
+    "avg": 2.98
+   },
+   {
+    "id": "DA_Evenshroud",
+    "count": 953,
+    "avg": 3.03
+   },
+   {
+    "id": "DA_SunfireCape",
+    "count": 953,
+    "avg": 3.03
+   },
+   {
+    "id": "DA_SpiritVisage",
+    "count": 532,
+    "avg": 2.88
+   },
+   {
+    "id": "TFT_Emblem_CHANGEME",
+    "count": 532,
+    "avg": 2.88
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429002",
+    "items": [
+     "DA_Evenshroud",
+     "DA_GargoyleStoneplate",
+     "DA_SunfireCape"
+    ],
+    "avg": 3.0283,
+    "count": 953
+   },
+   {
+    "comp": "429001",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_SpiritVisage",
+     "TFT_Emblem_CHANGEME"
+    ],
+    "avg": 2.8816,
+    "count": 532
+   }
+  ]
+ },
+ "DA_Viego19": {
+  "items": [
+   {
+    "id": "DA_InfinityEdge",
+    "count": 2801,
+    "avg": 3.5
+   },
+   {
+    "id": "DA_HandOfJustice",
+    "count": 2039,
+    "avg": 3.37
+   },
+   {
+    "id": "DA_EdgeOfNight",
+    "count": 1500,
+    "avg": 3.79
+   },
+   {
+    "id": "DA_StrikersFlail",
+    "count": 1301,
+    "avg": 3.16
+   },
+   {
+    "id": "DA_SteraksGage",
+    "count": 762,
+    "avg": 3.83
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429002",
+    "items": [
+     "DA_HandOfJustice",
+     "DA_InfinityEdge",
+     "DA_StrikersFlail"
+    ],
+    "avg": 3.1645,
+    "count": 1301
+   },
+   {
+    "comp": "429032",
+    "items": [
+     "DA_EdgeOfNight",
+     "DA_InfinityEdge",
+     "DA_SteraksGage"
+    ],
+    "avg": 3.8294,
+    "count": 762
+   },
+   {
+    "comp": "429040",
+    "items": [
+     "DA_EdgeOfNight",
+     "DA_HandOfJustice",
+     "DA_InfinityEdge"
+    ],
+    "avg": 3.6697,
+    "count": 542
+   },
+   {
+    "comp": "429024",
+    "items": [
+     "DA_EdgeOfNight",
+     "DA_HandOfJustice",
+     "DA_InfinityEdge"
+    ],
+    "avg": 3.9388,
+    "count": 196
+   }
+  ]
+ },
+ "DA_Briar19": {
+  "items": [
+   {
+    "id": "DA_Bloodthirster",
+    "count": 3359,
+    "avg": 3.62
+   },
+   {
+    "id": "DA_SteraksGage",
+    "count": 3359,
+    "avg": 3.62
+   },
+   {
+    "id": "DA_TitansResolve",
+    "count": 3359,
+    "avg": 3.62
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429002",
+    "items": [
+     "DA_Bloodthirster",
+     "DA_SteraksGage",
+     "DA_TitansResolve"
+    ],
+    "avg": 3.6213,
+    "count": 3359
+   }
+  ]
+ },
+ "DA_Yone19": {
+  "items": [
+   {
+    "id": "DA_SteraksGage",
+    "count": 1089,
+    "avg": 3.8
+   },
+   {
+    "id": "DA_TitansResolve",
+    "count": 1013,
+    "avg": 3.83
+   },
+   {
+    "id": "DA_Bloodthirster",
+    "count": 888,
+    "avg": 3.97
+   },
+   {
+    "id": "DA_LastWhisper",
+    "count": 210,
+    "avg": 3.1
+   },
+   {
+    "id": "DA_GiantSlayer",
+    "count": 76,
+    "avg": 3.47
+   },
+   {
+    "id": "DA_Deathblade",
+    "count": 9,
+    "avg": 4.22
+   },
+   {
+    "id": "DA_EdgeOfNight",
+    "count": 9,
+    "avg": 4.22
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429043",
+    "items": [
+     "DA_Bloodthirster",
+     "DA_SteraksGage",
+     "DA_TitansResolve"
+    ],
+    "avg": 4.0187,
+    "count": 803
+   },
+   {
+    "comp": "429002",
+    "items": [
+     "DA_LastWhisper",
+     "DA_SteraksGage",
+     "DA_TitansResolve"
+    ],
+    "avg": 3.0952,
+    "count": 210
+   },
+   {
+    "comp": "429020",
+    "items": [
+     "DA_Bloodthirster",
+     "DA_GiantSlayer",
+     "DA_SteraksGage"
+    ],
+    "avg": 3.4737,
+    "count": 76
+   },
+   {
+    "comp": "429052",
+    "items": [
+     "DA_Bloodthirster",
+     "DA_Deathblade",
+     "DA_EdgeOfNight"
+    ],
+    "avg": 4.2222,
+    "count": 9
    }
   ]
  },
  "DA_Draven19": {
   "items": [
    {
-    "id": "DA_Deathblade",
-    "count": 2102,
-    "avg": 4.49
+    "id": "DA_InfinityEdge",
+    "count": 3532,
+    "avg": 3.63
    },
    {
-    "id": "DA_InfinityEdge",
-    "count": 2102,
-    "avg": 4.49
+    "id": "DA_LastWhisper",
+    "count": 2686,
+    "avg": 3.62
    },
    {
     "id": "DA_SpearOfShojin",
-    "count": 2102,
-    "avg": 4.49
+    "count": 2005,
+    "avg": 3.8
+   },
+   {
+    "id": "DA_BlueBuff",
+    "count": 1527,
+    "avg": 3.41
+   },
+   {
+    "id": "DA_StrikersFlail",
+    "count": 846,
+    "avg": 3.69
    }
   ],
   "builds": [
    {
-    "comp": "427037",
+    "comp": "429027",
+    "items": [
+     "DA_InfinityEdge",
+     "DA_LastWhisper",
+     "DA_SpearOfShojin"
+    ],
+    "avg": 3.8025,
+    "count": 2005
+   },
+   {
+    "comp": "429032",
+    "items": [
+     "DA_BlueBuff",
+     "DA_InfinityEdge",
+     "DA_StrikersFlail"
+    ],
+    "avg": 3.6891,
+    "count": 846
+   },
+   {
+    "comp": "429040",
+    "items": [
+     "DA_BlueBuff",
+     "DA_InfinityEdge",
+     "DA_LastWhisper"
+    ],
+    "avg": 3.072,
+    "count": 681
+   }
+  ]
+ },
+ "DA_Braum19": {
+  "items": [
+   {
+    "id": "DA_Crownguard",
+    "count": 4278,
+    "avg": 3.64
+   },
+   {
+    "id": "DA_GargoyleStoneplate",
+    "count": 4278,
+    "avg": 3.64
+   },
+   {
+    "id": "DA_WarmogsArmor",
+    "count": 4132,
+    "avg": 3.61
+   },
+   {
+    "id": "DA_SpiritVisage",
+    "count": 146,
+    "avg": 4.42
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429027",
+    "items": [
+     "DA_Crownguard",
+     "DA_GargoyleStoneplate",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.5254,
+    "count": 1987
+   },
+   {
+    "comp": "429032",
+    "items": [
+     "DA_Crownguard",
+     "DA_GargoyleStoneplate",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.8554,
+    "count": 1756
+   },
+   {
+    "comp": "429040",
+    "items": [
+     "DA_Crownguard",
+     "DA_GargoyleStoneplate",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 2.9666,
+    "count": 389
+   },
+   {
+    "comp": "429045",
+    "items": [
+     "DA_Crownguard",
+     "DA_GargoyleStoneplate",
+     "DA_SpiritVisage"
+    ],
+    "avg": 4.4178,
+    "count": 146
+   }
+  ]
+ },
+ "DA_Kaisa19": {
+  "items": [
+   {
+    "id": "DA_GuinsoosRageblade",
+    "count": 807,
+    "avg": 3.57
+   },
+   {
+    "id": "DA_LastWhisper",
+    "count": 523,
+    "avg": 3.46
+   },
+   {
+    "id": "DA_RedBuff",
+    "count": 523,
+    "avg": 3.46
+   },
+   {
+    "id": "DA_Deathblade",
+    "count": 284,
+    "avg": 3.76
+   },
+   {
+    "id": "DA_KrakensFury",
+    "count": 284,
+    "avg": 3.76
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429027",
+    "items": [
+     "DA_GuinsoosRageblade",
+     "DA_LastWhisper",
+     "DA_RedBuff"
+    ],
+    "avg": 3.4259,
+    "count": 486
+   },
+   {
+    "comp": "429025",
     "items": [
      "DA_Deathblade",
+     "DA_GuinsoosRageblade",
+     "DA_KrakensFury"
+    ],
+    "avg": 3.757,
+    "count": 284
+   },
+   {
+    "comp": "429051",
+    "items": [
+     "DA_GuinsoosRageblade",
+     "DA_LastWhisper",
+     "DA_RedBuff"
+    ],
+    "avg": 3.973,
+    "count": 37
+   }
+  ]
+ },
+ "DA_Kobuko19": {
+  "items": [
+   {
+    "id": "DA_GargoyleStoneplate",
+    "count": 13244,
+    "avg": 3.45
+   },
+   {
+    "id": "DA_WarmogsArmor",
+    "count": 6622,
+    "avg": 3.45
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429008",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_GargoyleStoneplate",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.45,
+    "count": 6622
+   }
+  ]
+ },
+ "DA_Ziggs19": {
+  "items": [
+   {
+    "id": "DA_GuinsoosRageblade",
+    "count": 13775,
+    "avg": 3.69
+   },
+   {
+    "id": "DA_JeweledGauntlet",
+    "count": 13775,
+    "avg": 3.69
+   },
+   {
+    "id": "DA_StrikersFlail",
+    "count": 13775,
+    "avg": 3.69
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429008",
+    "items": [
+     "DA_GuinsoosRageblade",
+     "DA_JeweledGauntlet",
+     "DA_StrikersFlail"
+    ],
+    "avg": 3.6887,
+    "count": 13775
+   }
+  ]
+ },
+ "DA_Seraphine19_Indie": {
+  "items": [
+   {
+    "id": "DA_Morellonomicon",
+    "count": 6415,
+    "avg": 2.88
+   },
+   {
+    "id": "DA_SpearOfShojin",
+    "count": 6415,
+    "avg": 2.88
+   },
+   {
+    "id": "DA_VoidStaff",
+    "count": 6415,
+    "avg": 2.88
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429008",
+    "items": [
+     "DA_Morellonomicon",
+     "DA_SpearOfShojin",
+     "DA_VoidStaff"
+    ],
+    "avg": 2.8866,
+    "count": 5053
+   },
+   {
+    "comp": "429014",
+    "items": [
+     "DA_Morellonomicon",
+     "DA_SpearOfShojin",
+     "DA_VoidStaff"
+    ],
+    "avg": 2.7703,
+    "count": 1110
+   },
+   {
+    "comp": "429054",
+    "items": [
+     "DA_Morellonomicon",
+     "DA_SpearOfShojin",
+     "DA_VoidStaff"
+    ],
+    "avg": 3.1786,
+    "count": 252
+   }
+  ]
+ },
+ "DA_Teemo19": {
+  "items": [
+   {
+    "id": "DA_JeweledGauntlet",
+    "count": 566,
+    "avg": 2.37
+   },
+   {
+    "id": "DA_NashorsTooth",
+    "count": 566,
+    "avg": 2.37
+   },
+   {
+    "id": "DA_StrikersFlail",
+    "count": 566,
+    "avg": 2.37
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429008",
+    "items": [
+     "DA_JeweledGauntlet",
+     "DA_NashorsTooth",
+     "DA_StrikersFlail"
+    ],
+    "avg": 2.3746,
+    "count": 566
+   }
+  ]
+ },
+ "DA_Yasuo19": {
+  "items": [
+   {
+    "id": "DA_Bloodthirster",
+    "count": 1084,
+    "avg": 4.4
+   },
+   {
+    "id": "DA_TitansResolve",
+    "count": 1048,
+    "avg": 4.42
+   },
+   {
+    "id": "DA_SteraksGage",
+    "count": 980,
+    "avg": 4.49
+   },
+   {
+    "id": "DA_GiantSlayer",
+    "count": 68,
+    "avg": 3.38
+   },
+   {
+    "id": "DA_EdgeOfNight",
+    "count": 36,
+    "avg": 3.64
+   },
+   {
+    "id": "DA_InfinityEdge",
+    "count": 36,
+    "avg": 3.64
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429053",
+    "items": [
+     "DA_Bloodthirster",
+     "DA_SteraksGage",
+     "DA_TitansResolve"
+    ],
+    "avg": 4.4939,
+    "count": 980
+   },
+   {
+    "comp": "429020",
+    "items": [
+     "DA_Bloodthirster",
+     "DA_GiantSlayer",
+     "DA_TitansResolve"
+    ],
+    "avg": 3.3824,
+    "count": 68
+   },
+   {
+    "comp": "429041",
+    "items": [
+     "DA_Bloodthirster",
+     "DA_EdgeOfNight",
+     "DA_InfinityEdge"
+    ],
+    "avg": 3.6389,
+    "count": 36
+   }
+  ]
+ },
+ "DA_KSante19": {
+  "items": [
+   {
+    "id": "DA_WarmogsArmor",
+    "count": 553,
+    "avg": 4
+   },
+   {
+    "id": "DA_GargoyleStoneplate",
+    "count": 530,
+    "avg": 3.99
+   },
+   {
+    "id": "DA_Evenshroud",
+    "count": 321,
+    "avg": 4.2
+   },
+   {
+    "id": "DA_Crownguard",
+    "count": 163,
+    "avg": 3.77
+   },
+   {
+    "id": "DA_SpiritVisage",
+    "count": 57,
+    "avg": 3.33
+   },
+   {
+    "id": "DA_IonicSpark",
+    "count": 49,
+    "avg": 3.55
+   },
+   {
+    "id": "DA_SunfireCape",
+    "count": 49,
+    "avg": 3.55
+   },
+   {
+    "id": "DA_Frontman19_Emblem",
+    "count": 15,
+    "avg": 2.93
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429043",
+    "items": [
+     "DA_Evenshroud",
+     "DA_GargoyleStoneplate",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 4.1963,
+    "count": 321
+   },
+   {
+    "comp": "429000",
+    "items": [
+     "DA_Crownguard",
+     "DA_GargoyleStoneplate",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.9161,
+    "count": 143
+   },
+   {
+    "comp": "429007",
+    "items": [
+     "DA_IonicSpark",
+     "DA_SunfireCape",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.551,
+    "count": 49
+   },
+   {
+    "comp": "429038",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_SpiritVisage",
+     "DA_SpiritVisage"
+    ],
+    "avg": 3,
+    "count": 17
+   },
+   {
+    "comp": "429047",
+    "items": [
+     "DA_Frontman19_Emblem",
+     "DA_GargoyleStoneplate",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 2.9333,
+    "count": 15
+   }
+  ]
+ },
+ "DA_Aphelios19": {
+  "items": [
+   {
+    "id": "DA_LastWhisper",
+    "count": 2679,
+    "avg": 3.89
+   },
+   {
+    "id": "DA_GuinsoosRageblade",
+    "count": 2667,
+    "avg": 3.89
+   },
+   {
+    "id": "DA_InfinityEdge",
+    "count": 2667,
+    "avg": 3.89
+   },
+   {
+    "id": "DA_Mosher19_Emblem",
+    "count": 12,
+    "avg": 2.75
+   },
+   {
+    "id": "DA_RedBuff",
+    "count": 12,
+    "avg": 2.75
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429043",
+    "items": [
+     "DA_GuinsoosRageblade",
+     "DA_InfinityEdge",
+     "DA_LastWhisper"
+    ],
+    "avg": 3.9459,
+    "count": 2569
+   },
+   {
+    "comp": "429038",
+    "items": [
+     "DA_GuinsoosRageblade",
+     "DA_InfinityEdge",
+     "DA_LastWhisper"
+    ],
+    "avg": 2.4898,
+    "count": 98
+   },
+   {
+    "comp": "429020",
+    "items": [
+     "DA_LastWhisper",
+     "DA_Mosher19_Emblem",
+     "DA_RedBuff"
+    ],
+    "avg": 2.75,
+    "count": 12
+   }
+  ]
+ },
+ "DA_Xayah19": {
+  "items": [
+   {
+    "id": "DA_InfinityEdge",
+    "count": 1172,
+    "avg": 3.47
+   },
+   {
+    "id": "DA_Heavenscale19_DangerousItem",
+    "count": 1161,
+    "avg": 3.46
+   },
+   {
+    "id": "DA_LastWhisper",
+    "count": 1133,
+    "avg": 3.47
+   },
+   {
+    "id": "DA_SpearOfShojin",
+    "count": 67,
+    "avg": 3.24
+   },
+   {
+    "id": "DA_Heavenscale19_HeavenlyPrayer",
+    "count": 39,
+    "avg": 3.46
+   },
+   {
+    "id": "DA_GiantSlayer",
+    "count": 28,
+    "avg": 2.93
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429021",
+    "items": [
+     "DA_Heavenscale19_DangerousItem",
+     "DA_InfinityEdge",
+     "DA_LastWhisper"
+    ],
+    "avg": 3.4695,
+    "count": 1133
+   },
+   {
+    "comp": "429026",
+    "items": [
+     "DA_Heavenscale19_HeavenlyPrayer",
      "DA_InfinityEdge",
      "DA_SpearOfShojin"
     ],
-    "avg": 4.4891,
-    "count": 2102
+    "avg": 3.4615,
+    "count": 39
+   },
+   {
+    "comp": "429041",
+    "items": [
+     "DA_GiantSlayer",
+     "DA_Heavenscale19_DangerousItem",
+     "DA_SpearOfShojin"
+    ],
+    "avg": 2.9286,
+    "count": 28
+   }
+  ]
+ },
+ "DA_Wukong19": {
+  "items": [
+   {
+    "id": "DA_GargoyleStoneplate",
+    "count": 2901,
+    "avg": 3.9
+   },
+   {
+    "id": "DA_WarmogsArmor",
+    "count": 2851,
+    "avg": 3.9
+   },
+   {
+    "id": "DA_SpiritVisage",
+    "count": 2821,
+    "avg": 3.9
+   },
+   {
+    "id": "DA_Evenshroud",
+    "count": 50,
+    "avg": 3.7
+   },
+   {
+    "id": "DA_SunfireCape",
+    "count": 50,
+    "avg": 3.7
+   },
+   {
+    "id": "DA_SteadfastHeart",
+    "count": 30,
+    "avg": 3.73
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429021",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_SpiritVisage",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.9032,
+    "count": 2821
+   },
+   {
+    "comp": "429041",
+    "items": [
+     "DA_Evenshroud",
+     "DA_GargoyleStoneplate",
+     "DA_SunfireCape"
+    ],
+    "avg": 3.7,
+    "count": 50
+   },
+   {
+    "comp": "429026",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_SteadfastHeart",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.7333,
+    "count": 30
+   }
+  ]
+ },
+ "DA_Janna19": {
+  "items": [
+   {
+    "id": "DA_AdaptiveHelm",
+    "count": 137,
+    "avg": 2.93
+   },
+   {
+    "id": "DA_Morellonomicon",
+    "count": 137,
+    "avg": 2.93
+   },
+   {
+    "id": "DA_SpearOfShojin",
+    "count": 137,
+    "avg": 2.93
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429021",
+    "items": [
+     "DA_AdaptiveHelm",
+     "DA_Morellonomicon",
+     "DA_SpearOfShojin"
+    ],
+    "avg": 2.927,
+    "count": 137
+   }
+  ]
+ },
+ "DA_LeeSin19": {
+  "items": [
+   {
+    "id": "DA_Bloodthirster",
+    "count": 925,
+    "avg": 2.89
+   },
+   {
+    "id": "DA_Heavenscale19_DangerousItem",
+    "count": 925,
+    "avg": 2.89
+   },
+   {
+    "id": "DA_SteraksGage",
+    "count": 925,
+    "avg": 2.89
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429021",
+    "items": [
+     "DA_Bloodthirster",
+     "DA_Heavenscale19_DangerousItem",
+     "DA_SteraksGage"
+    ],
+    "avg": 2.8886,
+    "count": 925
+   }
+  ]
+ },
+ "DA_AkaliKDA19": {
+  "items": [
+   {
+    "id": "DA_EdgeOfNight",
+    "count": 941,
+    "avg": 3.41
+   },
+   {
+    "id": "DA_HandOfJustice",
+    "count": 941,
+    "avg": 3.41
+   },
+   {
+    "id": "DA_InfinityEdge",
+    "count": 911,
+    "avg": 3.43
+   },
+   {
+    "id": "DA_RedBuff",
+    "count": 30,
+    "avg": 2.93
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429025",
+    "items": [
+     "DA_EdgeOfNight",
+     "DA_HandOfJustice",
+     "DA_InfinityEdge"
+    ],
+    "avg": 3.4459,
+    "count": 518
+   },
+   {
+    "comp": "429014",
+    "items": [
+     "DA_EdgeOfNight",
+     "DA_HandOfJustice",
+     "DA_InfinityEdge"
+    ],
+    "avg": 3.4046,
+    "count": 393
+   },
+   {
+    "comp": "429023",
+    "items": [
+     "DA_EdgeOfNight",
+     "DA_HandOfJustice",
+     "DA_RedBuff"
+    ],
+    "avg": 2.9333,
+    "count": 30
+   }
+  ]
+ },
+ "DA_Mordekaiser19": {
+  "items": [
+   {
+    "id": "DA_EdgeOfNight",
+    "count": 3825,
+    "avg": 3.57
+   },
+   {
+    "id": "DA_Bloodthirster",
+    "count": 3811,
+    "avg": 3.57
+   },
+   {
+    "id": "DA_GuinsoosRageblade",
+    "count": 3811,
+    "avg": 3.57
+   },
+   {
+    "id": "DA_HandOfJustice",
+    "count": 14,
+    "avg": 3.29
+   },
+   {
+    "id": "DA_JeweledGauntlet",
+    "count": 14,
+    "avg": 3.29
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429024",
+    "items": [
+     "DA_Bloodthirster",
+     "DA_EdgeOfNight",
+     "DA_GuinsoosRageblade"
+    ],
+    "avg": 3.5712,
+    "count": 3811
+   },
+   {
+    "comp": "429036",
+    "items": [
+     "DA_EdgeOfNight",
+     "DA_HandOfJustice",
+     "DA_JeweledGauntlet"
+    ],
+    "avg": 3.2857,
+    "count": 14
+   }
+  ]
+ },
+ "DA_Neeko19": {
+  "items": [
+   {
+    "id": "DA_JeweledGauntlet",
+    "count": 6564,
+    "avg": 3.65
+   },
+   {
+    "id": "DA_SpearOfShojin",
+    "count": 6564,
+    "avg": 3.65
+   },
+   {
+    "id": "DA_StrikersFlail",
+    "count": 6517,
+    "avg": 3.65
+   },
+   {
+    "id": "DA_RabadonsDeathcap",
+    "count": 47,
+    "avg": 3.43
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429014",
+    "items": [
+     "DA_JeweledGauntlet",
+     "DA_SpearOfShojin",
+     "DA_StrikersFlail"
+    ],
+    "avg": 3.6501,
+    "count": 6517
+   },
+   {
+    "comp": "429023",
+    "items": [
+     "DA_JeweledGauntlet",
+     "DA_RabadonsDeathcap",
+     "DA_SpearOfShojin"
+    ],
+    "avg": 3.4255,
+    "count": 47
+   }
+  ]
+ },
+ "DA_Gragas19": {
+  "items": [
+   {
+    "id": "DA_GargoyleStoneplate",
+    "count": 1572,
+    "avg": 3.33
+   },
+   {
+    "id": "DA_WarmogsArmor",
+    "count": 1527,
+    "avg": 3.31
+   },
+   {
+    "id": "DA_Crownguard",
+    "count": 1450,
+    "avg": 3.31
+   },
+   {
+    "id": "DA_IonicSpark",
+    "count": 16,
+    "avg": 2.69
+   },
+   {
+    "id": "DA_SunfireCape",
+    "count": 16,
+    "avg": 2.69
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429014",
+    "items": [
+     "DA_Crownguard",
+     "DA_GargoyleStoneplate",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.3069,
+    "count": 1450
+   },
+   {
+    "comp": "429051",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_GargoyleStoneplate",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.6393,
+    "count": 61
+   },
+   {
+    "comp": "429023",
+    "items": [
+     "DA_IonicSpark",
+     "DA_SunfireCape",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 2.6875,
+    "count": 16
+   }
+  ]
+ },
+ "DA_Rell19": {
+  "items": [
+   {
+    "id": "DA_Crownguard",
+    "count": 394,
+    "avg": 3.43
+   },
+   {
+    "id": "DA_GargoyleStoneplate",
+    "count": 394,
+    "avg": 3.43
+   },
+   {
+    "id": "DA_WarmogsArmor",
+    "count": 363,
+    "avg": 3.47
+   },
+   {
+    "id": "DA_SpiritVisage",
+    "count": 31,
+    "avg": 2.97
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429044",
+    "items": [
+     "DA_Crownguard",
+     "DA_GargoyleStoneplate",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.4711,
+    "count": 363
+   },
+   {
+    "comp": "429052",
+    "items": [
+     "DA_Crownguard",
+     "DA_GargoyleStoneplate",
+     "DA_SpiritVisage"
+    ],
+    "avg": 2.9677,
+    "count": 31
+   }
+  ]
+ },
+ "DA_RenataGlasc19": {
+  "items": [
+   {
+    "id": "DA_ArchangelsStaff",
+    "count": 3960,
+    "avg": 3.65
+   },
+   {
+    "id": "DA_BlueBuff",
+    "count": 3960,
+    "avg": 3.65
+   },
+   {
+    "id": "DA_HextechGunblade",
+    "count": 3960,
+    "avg": 3.65
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429007",
+    "items": [
+     "DA_ArchangelsStaff",
+     "DA_BlueBuff",
+     "DA_HextechGunblade"
+    ],
+    "avg": 3.654,
+    "count": 3960
+   }
+  ]
+ },
+ "DA_Nasus19": {
+  "items": [
+   {
+    "id": "DA_WarmogsArmor",
+    "count": 2060,
+    "avg": 3.65
+   },
+   {
+    "id": "DA_Crownguard",
+    "count": 1242,
+    "avg": 3.95
+   },
+   {
+    "id": "DA_GargoyleStoneplate",
+    "count": 1242,
+    "avg": 3.95
+   },
+   {
+    "id": "DA_IonicSpark",
+    "count": 930,
+    "avg": 3.25
+   },
+   {
+    "id": "DA_SunfireCape",
+    "count": 930,
+    "avg": 3.25
+   },
+   {
+    "id": "DA_ProtectorsVow",
+    "count": 112,
+    "avg": 3.59
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429000",
+    "items": [
+     "DA_Crownguard",
+     "DA_GargoyleStoneplate",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.9912,
+    "count": 1130
+   },
+   {
+    "comp": "429007",
+    "items": [
+     "DA_IonicSpark",
+     "DA_SunfireCape",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.2462,
+    "count": 930
+   },
+   {
+    "comp": "429059",
+    "items": [
+     "DA_Crownguard",
+     "DA_GargoyleStoneplate",
+     "DA_ProtectorsVow"
+    ],
+    "avg": 3.5893,
+    "count": 112
+   }
+  ]
+ },
+ "DA_Jax19": {
+  "items": [
+   {
+    "id": "DA_Bloodthirster",
+    "count": 3498,
+    "avg": 3.4
+   },
+   {
+    "id": "DA_SpearOfShojin",
+    "count": 3498,
+    "avg": 3.4
+   },
+   {
+    "id": "DA_TitansResolve",
+    "count": 3498,
+    "avg": 3.4
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429007",
+    "items": [
+     "DA_Bloodthirster",
+     "DA_SpearOfShojin",
+     "DA_TitansResolve"
+    ],
+    "avg": 3.3939,
+    "count": 2775
+   },
+   {
+    "comp": "429022",
+    "items": [
+     "DA_Bloodthirster",
+     "DA_SpearOfShojin",
+     "DA_TitansResolve"
+    ],
+    "avg": 3.2958,
+    "count": 426
+   },
+   {
+    "comp": "429046",
+    "items": [
+     "DA_Bloodthirster",
+     "DA_SpearOfShojin",
+     "DA_TitansResolve"
+    ],
+    "avg": 3.6128,
+    "count": 297
+   }
+  ]
+ },
+ "DA_Swain19": {
+  "items": [
+   {
+    "id": "DA_GargoyleStoneplate",
+    "count": 128,
+    "avg": 3.62
+   },
+   {
+    "id": "DA_Evenshroud",
+    "count": 109,
+    "avg": 3.6
+   },
+   {
+    "id": "DA_SunfireCape",
+    "count": 109,
+    "avg": 3.6
+   },
+   {
+    "id": "DA_WarmogsArmor",
+    "count": 19,
+    "avg": 3.74
+   },
+   {
+    "id": "DA_SpiritVisage",
+    "count": 12,
+    "avg": 4.08
+   },
+   {
+    "id": "DA_DragonsClaw",
+    "count": 7,
+    "avg": 3.14
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429029",
+    "items": [
+     "DA_Evenshroud",
+     "DA_GargoyleStoneplate",
+     "DA_SunfireCape"
+    ],
+    "avg": 3.5963,
+    "count": 109
+   },
+   {
+    "comp": "429031",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_SpiritVisage",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 4.0833,
+    "count": 12
+   },
+   {
+    "comp": "429036",
+    "items": [
+     "DA_DragonsClaw",
+     "DA_GargoyleStoneplate",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 3.1429,
+    "count": 7
    }
   ]
  },
@@ -3461,169 +3555,61 @@
   "items": [
    {
     "id": "DA_GuinsoosRageblade",
-    "count": 227,
-    "avg": 3.79
+    "count": 59,
+    "avg": 2.8
    },
    {
-    "id": "DA_JeweledGauntlet",
-    "count": 227,
-    "avg": 3.79
+    "id": "DA_HextechGunblade",
+    "count": 59,
+    "avg": 2.8
    },
    {
     "id": "DA_VoidStaff",
-    "count": 119,
-    "avg": 3.73
-   },
-   {
-    "id": "DA_HextechGunblade",
-    "count": 108,
-    "avg": 3.85
+    "count": 59,
+    "avg": 2.8
    }
   ],
   "builds": [
    {
-    "comp": "427040",
+    "comp": "429032",
     "items": [
      "DA_GuinsoosRageblade",
-     "DA_JeweledGauntlet",
+     "DA_HextechGunblade",
      "DA_VoidStaff"
     ],
-    "avg": 3.7311,
-    "count": 119
-   },
-   {
-    "comp": "427037",
-    "items": [
-     "DA_GuinsoosRageblade",
-     "DA_HextechGunblade",
-     "DA_JeweledGauntlet"
-    ],
-    "avg": 3.8519,
-    "count": 108
+    "avg": 2.7966,
+    "count": 59
    }
   ]
  },
- "DA_Karthus19": {
+ "DA_BaronNashor19": {
   "items": [
    {
-    "id": "DA_BlueBuff",
-    "count": 105,
-    "avg": 4.36
-   },
-   {
-    "id": "DA_HextechGunblade",
-    "count": 105,
-    "avg": 4.36
-   },
-   {
-    "id": "DA_JeweledGauntlet",
-    "count": 105,
-    "avg": 4.36
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427031",
-    "items": [
-     "DA_BlueBuff",
-     "DA_HextechGunblade",
-     "DA_JeweledGauntlet"
-    ],
-    "avg": 4.3619,
-    "count": 105
-   }
-  ]
- },
- "DA_Lux19": {
-  "items": [
-   {
-    "id": "DA_BlueBuff",
-    "count": 51,
-    "avg": 3.27
-   },
-   {
-    "id": "DA_JeweledGauntlet",
-    "count": 51,
-    "avg": 3.27
-   },
-   {
-    "id": "DA_StrikersFlail",
-    "count": 51,
-    "avg": 3.27
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427015",
-    "items": [
-     "DA_BlueBuff",
-     "DA_JeweledGauntlet",
-     "DA_StrikersFlail"
-    ],
-    "avg": 3.2745,
-    "count": 51
-   }
-  ]
- },
- "DA_Elise19": {
-  "items": [
-   {
-    "id": "DA_EdgeOfNight",
-    "count": 101,
-    "avg": 4.9
-   },
-   {
-    "id": "DA_HandOfJustice",
-    "count": 101,
-    "avg": 4.9
-   },
-   {
-    "id": "DA_JeweledGauntlet",
-    "count": 101,
-    "avg": 4.9
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427015",
-    "items": [
-     "DA_EdgeOfNight",
-     "DA_HandOfJustice",
-     "DA_JeweledGauntlet"
-    ],
-    "avg": 4.901,
-    "count": 101
-   }
-  ]
- },
- "DA_Senna19": {
-  "items": [
-   {
-    "id": "DA_Deathblade",
-    "count": 421,
-    "avg": 5.15
+    "id": "DA_Bloodthirster",
+    "count": 83,
+    "avg": 2.69
    },
    {
     "id": "DA_InfinityEdge",
-    "count": 421,
-    "avg": 5.15
+    "count": 83,
+    "avg": 2.69
    },
    {
-    "id": "DA_SpearOfShojin",
-    "count": 421,
-    "avg": 5.15
+    "id": "DA_SteraksGage",
+    "count": 83,
+    "avg": 2.69
    }
   ],
   "builds": [
    {
-    "comp": "427043",
+    "comp": "429019",
     "items": [
-     "DA_Deathblade",
+     "DA_Bloodthirster",
      "DA_InfinityEdge",
-     "DA_SpearOfShojin"
+     "DA_SteraksGage"
     ],
-    "avg": 5.1544,
-    "count": 421
+    "avg": 2.6867,
+    "count": 83
    }
   ]
  },
@@ -3631,61 +3617,567 @@
   "items": [
    {
     "id": "DA_EdgeOfNight",
-    "count": 550,
-    "avg": 4.18
+    "count": 1192,
+    "avg": 4.11
    },
    {
     "id": "DA_HandOfJustice",
-    "count": 550,
-    "avg": 4.18
+    "count": 1121,
+    "avg": 4.21
    },
    {
     "id": "DA_JeweledGauntlet",
-    "count": 550,
-    "avg": 4.18
+    "count": 1109,
+    "avg": 4.22
+   },
+   {
+    "id": "DA_IonicSpark",
+    "count": 59,
+    "avg": 2.31
+   },
+   {
+    "id": "DA_Morellonomicon",
+    "count": 59,
+    "avg": 2.31
+   },
+   {
+    "id": "DA_RabadonsDeathcap",
+    "count": 36,
+    "avg": 3.08
    }
   ],
   "builds": [
    {
-    "comp": "427043",
+    "comp": "429053",
     "items": [
      "DA_EdgeOfNight",
      "DA_HandOfJustice",
      "DA_JeweledGauntlet"
     ],
-    "avg": 4.1836,
-    "count": 550
+    "avg": 4.2361,
+    "count": 1097
+   },
+   {
+    "comp": "429033",
+    "items": [
+     "DA_EdgeOfNight",
+     "DA_IonicSpark",
+     "DA_Morellonomicon"
+    ],
+    "avg": 2.3051,
+    "count": 59
+   },
+   {
+    "comp": "429041",
+    "items": [
+     "DA_EdgeOfNight",
+     "DA_HandOfJustice",
+     "DA_RabadonsDeathcap"
+    ],
+    "avg": 3.2083,
+    "count": 24
+   },
+   {
+    "comp": "429047",
+    "items": [
+     "DA_EdgeOfNight",
+     "DA_JeweledGauntlet",
+     "DA_RabadonsDeathcap"
+    ],
+    "avg": 2.8333,
+    "count": 12
    }
   ]
  },
- "DA_Sett19": {
+ "DA_Zeri19": {
   "items": [
    {
-    "id": "DA_Evenshroud",
-    "count": 43,
-    "avg": 4.28
+    "id": "DA_InfinityEdge",
+    "count": 20863,
+    "avg": 3.7
    },
    {
-    "id": "DA_GargoyleStoneplate",
-    "count": 43,
-    "avg": 4.28
+    "id": "DA_SpearOfShojin",
+    "count": 20828,
+    "avg": 3.7
    },
    {
-    "id": "DA_SunfireCape",
-    "count": 43,
-    "avg": 4.28
+    "id": "DA_LastWhisper",
+    "count": 20721,
+    "avg": 3.71
+   },
+   {
+    "id": "DA_Deathblade",
+    "count": 138,
+    "avg": 3.51
+   },
+   {
+    "id": "DA_GuinsoosRageblade",
+    "count": 31,
+    "avg": 3.48
+   },
+   {
+    "id": "DA_BlueBuff",
+    "count": 19,
+    "avg": 3
+   },
+   {
+    "id": "DA_StrikersFlail",
+    "count": 19,
+    "avg": 3
+   },
+   {
+    "id": "DA_RedBuff",
+    "count": 15,
+    "avg": 2.47
    }
   ],
   "builds": [
    {
-    "comp": "427036",
+    "comp": "429055",
     "items": [
-     "DA_Evenshroud",
-     "DA_GargoyleStoneplate",
-     "DA_SunfireCape"
+     "DA_InfinityEdge",
+     "DA_LastWhisper",
+     "DA_SpearOfShojin"
     ],
-    "avg": 4.2791,
-    "count": 43
+    "avg": 3.7058,
+    "count": 20690
+   },
+   {
+    "comp": "429042",
+    "items": [
+     "DA_Deathblade",
+     "DA_InfinityEdge",
+     "DA_SpearOfShojin"
+    ],
+    "avg": 3.6423,
+    "count": 123
+   },
+   {
+    "comp": "429046",
+    "items": [
+     "DA_GuinsoosRageblade",
+     "DA_InfinityEdge",
+     "DA_LastWhisper"
+    ],
+    "avg": 3.4839,
+    "count": 31
+   },
+   {
+    "comp": "429039",
+    "items": [
+     "DA_BlueBuff",
+     "DA_InfinityEdge",
+     "DA_StrikersFlail"
+    ],
+    "avg": 3,
+    "count": 19
+   },
+   {
+    "comp": "429056",
+    "items": [
+     "DA_Deathblade",
+     "DA_RedBuff",
+     "DA_SpearOfShojin"
+    ],
+    "avg": 2.4667,
+    "count": 15
+   }
+  ]
+ },
+ "DA_DrMundo19": {
+  "items": [
+   {
+    "id": "DA_GargoyleStoneplate",
+    "count": 4466,
+    "avg": 2.97
+   },
+   {
+    "id": "DA_SpiritVisage",
+    "count": 4466,
+    "avg": 2.97
+   },
+   {
+    "id": "DA_WarmogsArmor",
+    "count": 4466,
+    "avg": 2.97
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429055",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_SpiritVisage",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 2.9655,
+    "count": 4466
+   }
+  ]
+ },
+ "DA_Bard19": {
+  "items": [
+   {
+    "id": "DA_TacticiansCrown",
+    "count": 677,
+    "avg": 3.18
+   },
+   {
+    "id": "DA_JeweledGauntlet",
+    "count": 25,
+    "avg": 4.12
+   },
+   {
+    "id": "DA_NashorsTooth",
+    "count": 25,
+    "avg": 4.12
+   },
+   {
+    "id": "DA_StrikersFlail",
+    "count": 15,
+    "avg": 4.27
+   },
+   {
+    "id": "DA_RabadonsDeathcap",
+    "count": 10,
+    "avg": 3.9
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429055",
+    "items": [
+     "DA_TacticiansCrown"
+    ],
+    "avg": 3.1888,
+    "count": 662
+   },
+   {
+    "comp": "429042",
+    "items": [
+     "DA_TacticiansCrown"
+    ],
+    "avg": 2.9333,
+    "count": 15
+   },
+   {
+    "comp": "429056",
+    "items": [
+     "DA_JeweledGauntlet",
+     "DA_NashorsTooth",
+     "DA_StrikersFlail"
+    ],
+    "avg": 4.2667,
+    "count": 15
+   },
+   {
+    "comp": "429022",
+    "items": [
+     "DA_JeweledGauntlet",
+     "DA_NashorsTooth",
+     "DA_RabadonsDeathcap"
+    ],
+    "avg": 3.9,
+    "count": 10
+   }
+  ]
+ },
+ "DA_Ezreal19": {
+  "items": [
+   {
+    "id": "DA_BlueBuff",
+    "count": 2385,
+    "avg": 4.17
+   },
+   {
+    "id": "DA_InfinityEdge",
+    "count": 2385,
+    "avg": 4.17
+   },
+   {
+    "id": "DA_StrikersFlail",
+    "count": 2385,
+    "avg": 4.17
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429000",
+    "items": [
+     "DA_BlueBuff",
+     "DA_InfinityEdge",
+     "DA_StrikersFlail"
+    ],
+    "avg": 4.1669,
+    "count": 2385
+   }
+  ]
+ },
+ "DA_Lucian19": {
+  "items": [
+   {
+    "id": "DA_LastWhisper",
+    "count": 881,
+    "avg": 3.82
+   },
+   {
+    "id": "DA_SpearOfShojin",
+    "count": 881,
+    "avg": 3.82
+   },
+   {
+    "id": "DA_RedBuff",
+    "count": 774,
+    "avg": 3.78
+   },
+   {
+    "id": "DA_InfinityEdge",
+    "count": 107,
+    "avg": 4.12
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429000",
+    "items": [
+     "DA_LastWhisper",
+     "DA_RedBuff",
+     "DA_SpearOfShojin"
+    ],
+    "avg": 3.7752,
+    "count": 774
+   },
+   {
+    "comp": "429047",
+    "items": [
+     "DA_InfinityEdge",
+     "DA_LastWhisper",
+     "DA_SpearOfShojin"
+    ],
+    "avg": 4.1215,
+    "count": 107
+   }
+  ]
+ },
+ "DA_Senna19": {
+  "items": [
+   {
+    "id": "DA_Deathblade",
+    "count": 840,
+    "avg": 4.46
+   },
+   {
+    "id": "DA_InfinityEdge",
+    "count": 840,
+    "avg": 4.46
+   },
+   {
+    "id": "DA_SpearOfShojin",
+    "count": 840,
+    "avg": 4.46
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429047",
+    "items": [
+     "DA_Deathblade",
+     "DA_InfinityEdge",
+     "DA_SpearOfShojin"
+    ],
+    "avg": 4.5368,
+    "count": 516
+   },
+   {
+    "comp": "429053",
+    "items": [
+     "DA_Deathblade",
+     "DA_InfinityEdge",
+     "DA_SpearOfShojin"
+    ],
+    "avg": 4.3488,
+    "count": 324
+   }
+  ]
+ },
+ "DA_Evelynn19": {
+  "items": [
+   {
+    "id": "DA_HandOfJustice",
+    "count": 17,
+    "avg": 2.71
+   },
+   {
+    "id": "DA_NashorsTooth",
+    "count": 17,
+    "avg": 2.71
+   },
+   {
+    "id": "DA_StrikersFlail",
+    "count": 17,
+    "avg": 2.71
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429051",
+    "items": [
+     "DA_HandOfJustice",
+     "DA_NashorsTooth",
+     "DA_StrikersFlail"
+    ],
+    "avg": 2.7059,
+    "count": 17
+   }
+  ]
+ },
+ "DA_Karthus19": {
+  "items": [
+   {
+    "id": "DA_JeweledGauntlet",
+    "count": 774,
+    "avg": 3.87
+   },
+   {
+    "id": "DA_SpearOfShojin",
+    "count": 774,
+    "avg": 3.87
+   },
+   {
+    "id": "DA_StrikersFlail",
+    "count": 704,
+    "avg": 3.96
+   },
+   {
+    "id": "DA_RabadonsDeathcap",
+    "count": 70,
+    "avg": 2.96
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429054",
+    "items": [
+     "DA_JeweledGauntlet",
+     "DA_SpearOfShojin",
+     "DA_StrikersFlail"
+    ],
+    "avg": 3.9602,
+    "count": 704
+   },
+   {
+    "comp": "429034",
+    "items": [
+     "DA_JeweledGauntlet",
+     "DA_RabadonsDeathcap",
+     "DA_SpearOfShojin"
+    ],
+    "avg": 2.9571,
+    "count": 70
+   }
+  ]
+ },
+ "DA_Qiyana19": {
+  "items": [
+   {
+    "id": "DA_HandOfJustice",
+    "count": 1008,
+    "avg": 3.76
+   },
+   {
+    "id": "DA_EdgeOfNight",
+    "count": 504,
+    "avg": 3.76
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429059",
+    "items": [
+     "DA_EdgeOfNight",
+     "DA_HandOfJustice",
+     "DA_HandOfJustice"
+    ],
+    "avg": 3.7599,
+    "count": 504
+   }
+  ]
+ },
+ "DA_Samira19": {
+  "items": [
+   {
+    "id": "DA_InfinityEdge",
+    "count": 160,
+    "avg": 3.86
+   },
+   {
+    "id": "DA_LastWhisper",
+    "count": 160,
+    "avg": 3.86
+   },
+   {
+    "id": "DA_SpearOfShojin",
+    "count": 160,
+    "avg": 3.86
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429059",
+    "items": [
+     "DA_InfinityEdge",
+     "DA_LastWhisper",
+     "DA_SpearOfShojin"
+    ],
+    "avg": 3.8563,
+    "count": 160
+   }
+  ]
+ },
+ "DA_Vi19": {
+  "items": [
+   {
+    "id": "DA_Bloodthirster",
+    "count": 81,
+    "avg": 3.3
+   },
+   {
+    "id": "DA_SteraksGage",
+    "count": 81,
+    "avg": 3.3
+   },
+   {
+    "id": "DA_TitansResolve",
+    "count": 63,
+    "avg": 3.33
+   },
+   {
+    "id": "DA_EdgeOfNight",
+    "count": 18,
+    "avg": 3.17
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429046",
+    "items": [
+     "DA_Bloodthirster",
+     "DA_SteraksGage",
+     "DA_TitansResolve"
+    ],
+    "avg": 3.3333,
+    "count": 63
+   },
+   {
+    "comp": "429042",
+    "items": [
+     "DA_Bloodthirster",
+     "DA_EdgeOfNight",
+     "DA_SteraksGage"
+    ],
+    "avg": 3.1667,
+    "count": 18
    }
   ]
  },
@@ -3693,61 +4185,30 @@
   "items": [
    {
     "id": "DA_HandOfJustice",
-    "count": 125,
-    "avg": 4.18
+    "count": 646,
+    "avg": 4.43
    },
    {
     "id": "DA_InfinityEdge",
-    "count": 125,
-    "avg": 4.18
+    "count": 646,
+    "avg": 4.43
    },
    {
     "id": "DA_SteraksGage",
-    "count": 125,
-    "avg": 4.18
+    "count": 646,
+    "avg": 4.43
    }
   ],
   "builds": [
    {
-    "comp": "427036",
+    "comp": "429048",
     "items": [
      "DA_HandOfJustice",
      "DA_InfinityEdge",
      "DA_SteraksGage"
     ],
-    "avg": 4.176,
-    "count": 125
-   }
-  ]
- },
- "DA_Ezreal19": {
-  "items": [
-   {
-    "id": "DA_InfinityEdge",
-    "count": 34,
-    "avg": 5.12
-   },
-   {
-    "id": "DA_RedBuff",
-    "count": 34,
-    "avg": 5.12
-   },
-   {
-    "id": "DA_SpearOfShojin",
-    "count": 34,
-    "avg": 5.12
-   }
-  ],
-  "builds": [
-   {
-    "comp": "427036",
-    "items": [
-     "DA_InfinityEdge",
-     "DA_RedBuff",
-     "DA_SpearOfShojin"
-    ],
-    "avg": 5.1176,
-    "count": 34
+    "avg": 4.4303,
+    "count": 646
    }
   ]
  },
@@ -3755,30 +4216,117 @@
   "items": [
    {
     "id": "DA_EdgeOfNight",
-    "count": 243,
-    "avg": 4.18
+    "count": 613,
+    "avg": 4.32
    },
    {
     "id": "DA_HandOfJustice",
-    "count": 243,
-    "avg": 4.18
+    "count": 613,
+    "avg": 4.32
    },
    {
     "id": "DA_JeweledGauntlet",
-    "count": 243,
-    "avg": 4.18
+    "count": 613,
+    "avg": 4.32
    }
   ],
   "builds": [
    {
-    "comp": "427036",
+    "comp": "429048",
     "items": [
      "DA_EdgeOfNight",
      "DA_HandOfJustice",
      "DA_JeweledGauntlet"
     ],
-    "avg": 4.177,
-    "count": 243
+    "avg": 4.3214,
+    "count": 613
+   }
+  ]
+ },
+ "DA_Sett19": {
+  "items": [
+   {
+    "id": "DA_HandOfJustice",
+    "count": 856,
+    "avg": 3.62
+   },
+   {
+    "id": "DA_InfinityEdge",
+    "count": 856,
+    "avg": 3.62
+   },
+   {
+    "id": "DA_StrikersFlail",
+    "count": 856,
+    "avg": 3.62
+   },
+   {
+    "id": "DA_Evenshroud",
+    "count": 240,
+    "avg": 4.22
+   },
+   {
+    "id": "DA_GargoyleStoneplate",
+    "count": 240,
+    "avg": 4.22
+   },
+   {
+    "id": "DA_SunfireCape",
+    "count": 240,
+    "avg": 4.22
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429038",
+    "items": [
+     "DA_HandOfJustice",
+     "DA_InfinityEdge",
+     "DA_StrikersFlail"
+    ],
+    "avg": 3.6203,
+    "count": 856
+   },
+   {
+    "comp": "429048",
+    "items": [
+     "DA_Evenshroud",
+     "DA_GargoyleStoneplate",
+     "DA_SunfireCape"
+    ],
+    "avg": 4.2208,
+    "count": 240
+   }
+  ]
+ },
+ "DA_Lux19": {
+  "items": [
+   {
+    "id": "DA_ArchangelsStaff",
+    "count": 26,
+    "avg": 3.85
+   },
+   {
+    "id": "DA_JeweledGauntlet",
+    "count": 26,
+    "avg": 3.85
+   },
+   {
+    "id": "DA_NashorsTooth",
+    "count": 26,
+    "avg": 3.85
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429057",
+    "items": [
+     "DA_ArchangelsStaff",
+     "DA_JeweledGauntlet",
+     "DA_NashorsTooth"
+    ],
+    "avg": 3.8462,
+    "count": 26
    }
   ]
  },
@@ -3786,30 +4334,256 @@
   "items": [
    {
     "id": "DA_GuinsoosRageblade",
-    "count": 33,
-    "avg": 3.82
-   },
-   {
-    "id": "DA_HextechGunblade",
-    "count": 33,
-    "avg": 3.82
+    "count": 22,
+    "avg": 3.77
    },
    {
     "id": "DA_KrakensFury",
-    "count": 33,
-    "avg": 3.82
+    "count": 22,
+    "avg": 3.77
+   },
+   {
+    "id": "DA_LastWhisper",
+    "count": 22,
+    "avg": 3.77
    }
   ],
   "builds": [
    {
-    "comp": "427018",
+    "comp": "429057",
     "items": [
      "DA_GuinsoosRageblade",
-     "DA_HextechGunblade",
+     "DA_KrakensFury",
+     "DA_LastWhisper"
+    ],
+    "avg": 3.7727,
+    "count": 22
+   }
+  ]
+ },
+ "DA_Elise19": {
+  "items": [
+   {
+    "id": "DA_HandOfJustice",
+    "count": 1035,
+    "avg": 3.87
+   },
+   {
+    "id": "DA_JeweledGauntlet",
+    "count": 1035,
+    "avg": 3.87
+   },
+   {
+    "id": "DA_StrikersFlail",
+    "count": 1035,
+    "avg": 3.87
+   },
+   {
+    "id": "DA_GargoyleStoneplate",
+    "count": 14,
+    "avg": 4.71
+   },
+   {
+    "id": "DA_SunfireCape",
+    "count": 14,
+    "avg": 4.71
+   },
+   {
+    "id": "DA_WarmogsArmor",
+    "count": 14,
+    "avg": 4.71
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429010",
+    "items": [
+     "DA_HandOfJustice",
+     "DA_JeweledGauntlet",
+     "DA_StrikersFlail"
+    ],
+    "avg": 3.8657,
+    "count": 1035
+   },
+   {
+    "comp": "429057",
+    "items": [
+     "DA_GargoyleStoneplate",
+     "DA_SunfireCape",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 4.7143,
+    "count": 14
+   }
+  ]
+ },
+ "DA_Olaf19": {
+  "items": [
+   {
+    "id": "DA_GuinsoosRageblade",
+    "count": 2251,
+    "avg": 3.76
+   },
+   {
+    "id": "DA_KrakensFury",
+    "count": 2251,
+    "avg": 3.76
+   },
+   {
+    "id": "DA_InfinityEdge",
+    "count": 2195,
+    "avg": 3.76
+   },
+   {
+    "id": "DA_GiantSlayer",
+    "count": 56,
+    "avg": 3.46
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429034",
+    "items": [
+     "DA_GuinsoosRageblade",
+     "DA_InfinityEdge",
      "DA_KrakensFury"
     ],
-    "avg": 3.8182,
-    "count": 33
+    "avg": 3.764,
+    "count": 2195
+   },
+   {
+    "comp": "429036",
+    "items": [
+     "DA_GiantSlayer",
+     "DA_GuinsoosRageblade",
+     "DA_KrakensFury"
+    ],
+    "avg": 3.4643,
+    "count": 56
+   }
+  ]
+ },
+ "DA_Taric19": {
+  "items": [
+   {
+    "id": "DA_Crownguard",
+    "count": 37,
+    "avg": 2.86
+   },
+   {
+    "id": "DA_ProtectorsVow",
+    "count": 37,
+    "avg": 2.86
+   },
+   {
+    "id": "DA_WarmogsArmor",
+    "count": 37,
+    "avg": 2.86
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429034",
+    "items": [
+     "DA_Crownguard",
+     "DA_ProtectorsVow",
+     "DA_WarmogsArmor"
+    ],
+    "avg": 2.8649,
+    "count": 37
+   }
+  ]
+ },
+ "DA_Lillia19": {
+  "items": [
+   {
+    "id": "DA_ArchangelsStaff",
+    "count": 1348,
+    "avg": 3.92
+   },
+   {
+    "id": "DA_Bloodthirster",
+    "count": 1348,
+    "avg": 3.92
+   },
+   {
+    "id": "DA_TitansResolve",
+    "count": 1348,
+    "avg": 3.92
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429023",
+    "items": [
+     "DA_ArchangelsStaff",
+     "DA_Bloodthirster",
+     "DA_TitansResolve"
+    ],
+    "avg": 3.9243,
+    "count": 1348
+   }
+  ]
+ },
+ "DA_Kennen19": {
+  "items": [
+   {
+    "id": "DA_Bloodthirster",
+    "count": 22,
+    "avg": 3.05
+   },
+   {
+    "id": "DA_JeweledGauntlet",
+    "count": 22,
+    "avg": 3.05
+   },
+   {
+    "id": "DA_RabadonsDeathcap",
+    "count": 22,
+    "avg": 3.05
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429033",
+    "items": [
+     "DA_Bloodthirster",
+     "DA_JeweledGauntlet",
+     "DA_RabadonsDeathcap"
+    ],
+    "avg": 3.0455,
+    "count": 22
+   }
+  ]
+ },
+ "DA_Sona19": {
+  "items": [
+   {
+    "id": "DA_BlueBuff",
+    "count": 10,
+    "avg": 2.2
+   },
+   {
+    "id": "DA_GuinsoosRageblade",
+    "count": 10,
+    "avg": 2.2
+   },
+   {
+    "id": "DA_RedBuff",
+    "count": 10,
+    "avg": 2.2
+   }
+  ],
+  "builds": [
+   {
+    "comp": "429052",
+    "items": [
+     "DA_BlueBuff",
+     "DA_GuinsoosRageblade",
+     "DA_RedBuff"
+    ],
+    "avg": 2.2,
+    "count": 10
    }
   ]
  }

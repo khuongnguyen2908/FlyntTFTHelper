@@ -1,4 +1,4 @@
-# Ghi chú làm tiếp (cập nhật 20/11/2026, lần 9)
+# Ghi chú làm tiếp (cập nhật 02/12/2026, lần 11)
 
 ## Mở dự án ở máy mới
 - Cài Node.js 18+ (máy hiện tại: Node 24.14). Python chỉ dùng để chạy server xem thử (không bắt buộc).
@@ -11,6 +11,7 @@
   - Web tra cứu 7 tab: Tình huống của tôi, Đội hình mạnh, Tướng, Tộc hệ, Trang bị, Lõi, Mẹo nhanh.
   - Skill tư vấn `tft-tu-van` (đọc ảnh chụp game).
   - Lần 2: nút Copy mã đội hình; khung "Đội đang nhắm" (mức khớp, việc nên làm, đồ cần, lõi hợp).
+  - Lần 11 (02/12/2026, chưa commit): script tự chọn queue đội hình (`loadComps` trong `scripts/update-data.mjs`): thử 1100 (rank) trước, đúng Set thì dùng, chưa thì PBE. Web ghi "Số liệu rank / PBE" theo `meta.compsQueue`.
   - Lần 10: đã push. 📒 Đội tự ghi: `web/guides.js` (sửa tay, `window.TFT_GUIDES`) → `GUIDE_COMPS` trong `web/app.js` đổi sang dạng đội MetaTFT (id `g:<id>`, tier `G`, `levellingVi` "📒 Tự ghi", không có avg / path / counters; đồ chủ lực lấy theo `unitItems`), thêm vào cuối `D.comps`. Hiện đầu tab Đội hình mạnh, Nhắm được (khung 📝 Cách chơi + bàn xếp vị trí), Nhắc việc mở khoá dùng chung. Bài đầu: Ngoại Đạo + Graves (Nâng Tầm TFT).
   - Lần 9: đã push.
     - Đọc màn hình bằng OCR của Windows (không cần Claude): bấm đúp `Doc-man-hinh.bat` → `scripts/ocr-live.ps1` cứ 2 giây chụp cửa sổ game (process `League of Legends` đang ở trên cùng), đọc vòng / cấp + XP / vàng / máu / 5 tướng cửa hàng / tộc hệ / tên + máu các nhà, ghi `web/live-ocr.js` khi có thay đổi (~0,8 giây mỗi lần đọc). Web: `applyOcr` (cập nhật ô số, đặt tên Nhà 1–7 + máu `o.hp`), khung 🛒 Cửa hàng (`shopCardHtml`: ✓ đã có, ★ trong đội nhắm / gợi ý số 1, ⚔ nhà khác giữ), so tên gần đúng `fuzzyPick` / `lev`.
@@ -28,11 +29,11 @@
   - Lần 3: làm lại giao diện: tối kiểu TFT, tab Tình huống 2 cột vừa một màn hình (nhập trái / kết quả phải), chọn tướng chuột trái/phải + phím (/ , Enter, Shift+Enter), nút −/+ cho vòng/cấp/vàng/máu, ô thông tin khi rê chuột, chi tiết mở ở ngăn trượt bên phải, lọc bằng chip. Đã thử ở 1920×1000 và 1366×768.
 - Mã đội hình: "02" + 10 ô × mã 3 ký tự (`units.json` → `code`, "000" = trống) + `meta.setKey`, theo đúng cách MetaTFT tạo.
   Chưa thử dán vào game thật. Mã trùng giữa nhiều tướng (PBE: Graves / Mordekaiser / Nasus cùng `449`) bị script bỏ (`code: null`).
-- Dữ liệu: Set 19 bản PBE. Đội hình lấy từ queue PBE.
+- Dữ liệu: Set 19 bản PBE. Ngày 02/12/2026 Set 19 đã ra chính thức nhưng queue 1100 của MetaTFT vẫn trả Set 18, nên đội hình còn lấy từ PBE; khi 1100 thành Set 19 script tự chuyển, không cần sửa gì.
 - Chưa có:
-  - Số liệu tỉ lệ thắng của lõi Set 19 (MetaTFT chưa có cho PBE).
+  - Số liệu tỉ lệ thắng của lõi Set 19. `tft-stat-api/augments_tiers` chỉ là bảng xếp lõi do một người chơi tự làm (đã có lõi Set 19), không phải tỉ lệ thắng.
   - Số liệu tướng / đồ riêng (các API thống kê của MetaTFT vẫn trả Set 18).
-- Khi Set 19 lên bản chính thức (~1/12/2026): chạy script với `--queue 1100`, kiểm tra lại đội hình. Xem API thống kê lõi đã có Set 19 chưa (`api-hc.metatft.com/tft-stat-api/augments_tiers`).
+- Khi đội hình đã lấy từ rank: kiểm tra lại đội hình, chữ "PBE" còn sót trên web (`web/index.html` ghi chú tab Lõi, đầu trang lấy `meta.patch` của bảng tra).
 - Chưa quyết: có thêm số liệu lõi vào web khi có nguồn không.
 
 ## Công cụ
@@ -48,8 +49,8 @@
   - `.claude/skills/tft-tu-van/SKILL.md`.
 - **Nguồn dữ liệu (MetaTFT, không chính thức):**
   - `data.metatft.com/lookups/TFTSet19_latest_{en_us|vi_vn}.json`: tướng, tộc hệ, đồ, lõi.
-  - `api-hc.metatft.com/tft-comps-api/comps_data?queue=PBE`: đội hình.
-  - `api-hc.metatft.com/tft-comps-api/comp_details?comp=<id>&cluster_id=<cluster>&queue=PBE`: chi tiết từng đội; dùng `early_options` (bàn cấp 4–7), `options` (cấp 7–10), `levels` (vòng lên cấp). Mã tướng cũ (`DA_18_X`, Seraphine các dạng) quy đổi trong `makeUnitResolver`; vật trên bàn (nhạc cụ Beach Pop, hình nộm...) bỏ qua; bàn có tướng Set cũ bị bỏ. Kết quả ở `comps[].path[cấp] = { stage, boards: [chính, thay thế 1, 2] }`.
+  - `api-hc.metatft.com/tft-comps-api/comps_data?queue=<1100|PBE>`: đội hình (`tft_set` cho biết của Set nào). Không ghi `--queue` thì script tự chọn 1100 → PBE; `--queue X` ép một queue.
+  - `api-hc.metatft.com/tft-comps-api/comp_details?comp=<id>&cluster_id=<cluster>&queue=<queue đã chọn>`: chi tiết từng đội; dùng `early_options` (bàn cấp 4–7), `options` (cấp 7–10), `levels` (vòng lên cấp). Mã tướng cũ (`DA_18_X`, Seraphine các dạng) quy đổi trong `makeUnitResolver`; vật trên bàn (nhạc cụ Beach Pop, hình nộm...) bỏ qua; bàn có tướng Set cũ bị bỏ. Kết quả ở `comps[].path[cấp] = { stage, boards: [chính, thay thế 1, 2] }`.
   - Ảnh: `cdn.metatft.com/file/metatft/{champions|items|traits|augments}/<apiName viết thường>.png`.
 - **Lệnh kiểm tra:**
   - `node --check web/app.js`
@@ -70,7 +71,7 @@
 - Bản online: https://khuongnguyen2908.github.io/FlyntTFTHelper/ (GitHub Pages, nguồn = GitHub Actions).
 - Workflow `.github/workflows/pages.yml`: chạy khi push `main`, hằng ngày 03:00 UTC, hoặc bấm tay. Chạy `node scripts/update-data.mjs --strict` (lỗi thì giữ dữ liệu trong repo) rồi đưa `web/` lên.
 - `--strict`: thiếu đội hình hoặc đội hình không đúng Set thì dừng, không ghi file.
-- Khi Set 19 lên bản chính thức: sửa lệnh trong workflow thành `--strict --queue 1100` (nếu không, khi PBE chuyển sang Set sau, chế độ strict sẽ dừng và web giữ dữ liệu cũ).
+- Workflow không ghi `--queue` nên tự chọn rank khi có Set 19, không cần sửa khi đổi mùa. Lên Set 20: đổi `--set` mặc định trong script (`SET`).
 - Chỉ push khi người dùng bảo.
 
 ## Quy tắc riêng khi sửa

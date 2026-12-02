@@ -1052,7 +1052,8 @@ function renderComps() {
   const list = D.comps.filter(c => (!ui.compLevel || c.levellingVi === ui.compLevel) && (!q || norm(c.name).includes(q) ||
     c.units.some(u => norm(U.get(u)?.name).includes(q) || norm(U.get(u)?.nameEn).includes(q)) ||
     c.traits.some(t => norm(T.get(t.id)?.name).includes(q) || norm(T.get(t.id)?.nameEn).includes(q))));
-  $('#comps-note').innerHTML = `ⓘ Số liệu ${esc(D.meta.compsQueue)} (${esc(D.meta.compsSet)}), ${(D.meta.compsGames || 0).toLocaleString('vi-VN')} lượt chơi. Bậc S–D theo hạng trung bình (thấp = tốt). Ở PBE số liệu còn dao động.${GUIDE_COMPS.length ? ` 📒 = đội tự ghi từ bài hướng dẫn (${GUIDE_COMPS.length}), không có số liệu.` : ''}`;
+  const isPbe = String(D.meta.compsQueue).toUpperCase() === 'PBE';
+  $('#comps-note').innerHTML = `ⓘ Số liệu ${isPbe ? 'PBE' : 'rank'} (${esc(D.meta.compsSet)}), ${(D.meta.compsGames || 0).toLocaleString('vi-VN')} lượt chơi. Bậc S–D theo hạng trung bình (thấp = tốt).${isPbe ? ' Ở PBE số liệu còn dao động.' : ''}${GUIDE_COMPS.length ? ` 📒 = đội tự ghi từ bài hướng dẫn (${GUIDE_COMPS.length}), không có số liệu.` : ''}`;
   const sorted = [...list.filter(c => c.guide), ...list.filter(c => !c.guide)];
   $('#comp-list').innerHTML = sorted.map(compCard).join('') || '<p class="muted">Không có đội nào khớp.</p>';
 }

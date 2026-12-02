@@ -1,6 +1,6 @@
 // Tải dữ liệu TFT (tướng, tộc hệ, trang bị, lõi, đội hình) từ MetaTFT, rút gọn, lưu vào data/ và web/data.js.
-// Chạy: node scripts/update-data.mjs            (mặc định Set 19, đội hình PBE)
-//       node scripts/update-data.mjs --set 19 --queue PBE
+// Chạy: node scripts/update-data.mjs            (mặc định Set 19, đội hình tự chọn: rank nếu đã là Set 19, chưa thì PBE)
+//       node scripts/update-data.mjs --set 19 --queue PBE   (ép một queue: PBE hoặc 1100)
 // Không cần cài thư viện (Node 18+ có sẵn fetch).
 
 import { writeFile, mkdir } from 'node:fs/promises';
@@ -12,10 +12,27 @@ const args = Object.fromEntries(
   process.argv.slice(2).join(' ').split('--').filter(Boolean).map(s => s.trim().split(/\s+/))
 );
 const SET = args.set || '19';
-const QUEUE = args.queue || 'PBE'; // PBE hoặc 1100 (rank bản chính thức)
+// Queue đội hình: 1100 = rank bản chính thức, PBE = máy chủ thử. Không ghi --queue thì tự chọn (xem loadComps).
+const AUTO_QUEUES = ['1100', 'PBE'];
+let QUEUE = args.queue || 'auto';
 
 const URL_LOOKUP = lang => `https://data.metatft.com/lookups/TFTSet${SET}_latest_${lang}.json`;
-const URL_COMPS = `https://api-hc.metatft.com/tft-comps-api/comps_data?queue=${QUEUE}`;
+const URL_COMPS = q => `https://api-hc.metatft.com/tft-comps-api/comps_data?queue=${q}`;
+
+// Tự chọn: lấy queue đầu tiên trong AUTO_QUEUES có đội hình đúng Set; không queue nào đúng thì trả về PBE
+// (để --strict dừng như cũ). Có --queue thì chỉ tải queue đó.
+async function loadComps() {
+  const queues = QUEUE === 'auto' ? AUTO_QUEUES : [QUEUE];
+  let fallback = null;
+  for (const q of queues) {
+    const raw = await getJson(URL_COMPS(q)).catch(e => { console.warn(`Không tải được đội hình queue=${q}:`, e.message); return null; });
+    const set = raw?.results?.data?.tft_set;
+    if (raw?.results?.data?.cluster_details && set === `TFTSet${SET}`) return { queue: q, raw };
+    if (queues.length > 1) console.log(`Queue ${q}: ${set ? `đang là ${set}` : 'không có dữ liệu'}, bỏ qua.`);
+    if (q === queues[queues.length - 1]) fallback = { queue: q, raw };
+  }
+  return fallback;
+}
 const CDN = 'https://cdn.metatft.com/file/metatft';
 
 async function getJson(url) {
@@ -348,12 +365,15 @@ function buildUnitItems(comps) {
 }
 
 async function main() {
-  console.log(`Đang tải dữ liệu Set ${SET}, đội hình queue=${QUEUE} ...`);
-  const [en, vi, compsRaw] = await Promise.all([
+  console.log(`Đang tải dữ liệu Set ${SET}, đội hình queue=${QUEUE === 'auto' ? `tự chọn (${AUTO_QUEUES.join(' → ')})` : QUEUE} ...`);
+  const [en, vi, picked] = await Promise.all([
     getJson(URL_LOOKUP('en_us')),
     getJson(URL_LOOKUP('vi_vn')).catch(e => { console.warn('Không có bản tiếng Việt, dùng tiếng Anh:', e.message); return null; }),
-    getJson(URL_COMPS).catch(e => { console.warn('Không tải được đội hình:', e.message); return null; }),
+    loadComps(),
   ]);
+  QUEUE = picked.queue;
+  const compsRaw = picked.raw;
+  console.log(`Đội hình lấy từ queue=${QUEUE}.`);
   const viData = vi || en;
   const roles = {};
   for (const [k, r] of Object.entries(viData.roleData || {})) roles[k] = r.name;

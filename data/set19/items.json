@@ -20,7 +20,7 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "Grant 33 Armor and Magic Resist to the holder and allies within 1 hex.",
+  "desc": "Trao 33 Giáp và Kháng Phép cho chủ sở hữu và các đồng minh trong phạm vi 1 ô.",
   "stats": "150 Máu",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_randuinsomen.png"
@@ -46,7 +46,7 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "Summon a large Voidspawn. Its strength increases with each Stage.",
+  "desc": "Triệu hồi 1 Bọ Hư Không. Sức mạnh của nó tăng theo Giai Đoạn.",
   "stats": "150 Máu",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_zzrotportal.png"
@@ -99,7 +99,7 @@
    "magic"
   ],
   "unique": false,
-  "desc": "Bắt đầu giao tranh: Nhận 20% Sức Mạnh Phép Thuật mỗi 5 giây trong giao tranh.",
+  "desc": "Nhận 20% Sức Mạnh Phép Thuật mỗi 5 giây trong giao tranh.",
   "stats": "30% SMPT 1 Hồi năng lượng",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_archangelsstaff.png"
@@ -114,7 +114,7 @@
    "magic"
   ],
   "unique": false,
-  "desc": "Bắt đầu giao tranh: Nhận 40% Sức Mạnh Phép Thuật mỗi 5 giây trong giao tranh.",
+  "desc": "Nhận 40% Sức Mạnh Phép Thuật mỗi 5 giây trong giao tranh.",
   "stats": "60% SMPT 2 Hồi năng lượng",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_archangelsstaffradiant.png"
@@ -153,8 +153,8 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "Dealing magic damage reduces the target’s Magic Resist by 3. If their Magic Resist is 0, grant the holder 2 Mana instead. \r\n\r\nDamage over time effects can only trigger on each enemy once every 0.5 seconds.",
-  "stats": "30% SMPT 2 Hồi năng lượng",
+  "desc": "Gây sát thương phép sẽ giảm Kháng Phép của mục tiêu đi 3. Nếu Kháng Phép của mục tiêu là 0, thay vào đó, tăng 2 Năng Lượng cho chủ sở hữu.\r\n\r\nHiệu ứng sát thương theo thời gian chỉ có thể kích hoạt trên mỗi kẻ địch 1 lần mỗi 0.5 giây.",
+  "stats": "20% SMPT 2 Hồi năng lượng",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_blightingjewel.png"
  },
@@ -166,7 +166,7 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "Chủ sở hữu đội thêm 1 Mũ mỗi lần tham gia hạ gục. Chủ sở hữu nhận 1% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật với mỗi Mũ. Khi hy sinh, mất 20% tổng số Mũ.",
+  "desc": "Chủ sở hữu đội thêm 1 Mũ mỗi lần tham gia hạ gục. Chủ sở hữu nhận 1% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật với mỗi Mũ. Nếu hy sinh sẽ mất 20% tổng số Mũ.\r\n\r\nSố Mũ hiện tại: ?",
   "stats": "25% SMCK 25% SMPT 25% Tốc đánh",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_cappajuice.png"
@@ -179,7 +179,7 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "Giảm Năng Lượng tối đa của chủ sở hữu đi 10. Những lần thi triển kỹ năng tiếp theo sẽ giảm Năng Lượng tối đa đi 5%, xuống mức tối thiểu là 15.",
+  "desc": "Kỹ Năng của chủ sở hữu tiêu hao ít hơn 10 Năng Lượng để thi triển. Các lần thi triển tiếp theo khiến Kỹ Năng tiêu hao ít hơn 5%, xuống tối thiểu 15.",
   "stats": "20% SMCK 20% SMPT 1 Hồi năng lượng",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_dawncore.png"
@@ -205,7 +205,7 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "Bắt đầu giao tranh: Kết giao ước với tướng đồng minh nhiều Máu nhất, nếu họ hy sinh, nhận 10 hồi Năng Lượng và 40% Sức Mạnh Phép Thuật.\r\n\r\nKhi đồng minh dùng kỹ năng, nhận 10 Năng Lượng. Mỗi 6 giây, tạo lá chắn cho đồng minh bằng 200% Sức Mạnh Phép Thuật của chủ sở hữu.",
+  "desc": "Mỗi lần giao tranh, liên kết với tướng đồng minh có Máu Tối Đa cao nhất. Nếu tướng đó bị hạ gục, nhận 10 Hồi Năng Lượng và 40% Sức Mạnh Phép Thuật.\r\n\r\nKhi đồng minh dùng kỹ năng, nhận 10 Năng Lượng. Mỗi 6 giây, tạo lá chắn cho đồng minh bằng 200% Sức Mạnh Phép Thuật của chủ sở hữu.",
   "stats": "35% SMPT 1 Hồi năng lượng",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_eternalpact.png"
@@ -219,7 +219,7 @@
   "cat": [],
   "unique": false,
   "desc": "Đòn đánh của chủ sở hữu sẽ nhắm tới những kẻ địch ngẫu nhiên. Tăng +2 Tầm Đánh.",
-  "stats": "25% SMCK 25% Tốc đánh",
+  "stats": "35% SMCK 25% Tốc đánh",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_fishbones.png"
  },
@@ -296,7 +296,7 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "Bắt đầu giao tranh: Nếu không có đồng minh liền kề, được tăng 400 Máu, 10% Sức Mạnh Công Kích và 10% Sức Mạnh Phép Thuật.",
+  "desc": "Bắt đầu giao tranh: Nếu không có đồng minh liền kề, được tăng 500 Máu, 15% Sức Mạnh Công Kích và 15% Sức Mạnh Phép Thuật.",
   "stats": "60 Giáp 60 Kháng phép",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_hullcrusher.png"
@@ -387,7 +387,7 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "Tăng 1 Giáp, 1 Kháng Phép và 5 Máu khi nhận sát thương, cộng dồn tối đa 35 lần.\r\n\r\nKhi đạt cộng dồn tối đa, nhận 1 vàng và tiếp tục nhận 1 vàng mỗi 11 giây.\r\n\r\nSố vàng đã tạo ra trong trận này: ?\r\n\r\n[Duy nhất - chỉ 1 mỗi tướng]",
+  "desc": "Tăng 1 Giáp, 1 Kháng Phép và 3 Máu khi nhận sát thương, cộng dồn tối đa 35 lần.\r\n\r\nKhi đạt cộng dồn tối đa, nhận 1 vàng và tiếp tục nhận 1 vàng mỗi 11 giây.\r\n\r\nSố vàng đã tạo ra trong trận này: ?\r\n\r\n[Duy nhất - chỉ 1 mỗi tướng]",
   "stats": "300 Máu",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_mogulsmail.png"
@@ -517,7 +517,7 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "Bắt Đầu Giao Tranh: Tích trữ 30% Máu tối đa và thêm 2.5% mỗi giây. Khi hy sinh, giải phóng sát thương phép tương đương lượng Máu đã tích trữ cho các kẻ địch trong phạm vi 4 ô.\r\n\r\nDuy nhất - chỉ 1 mỗi tướng",
+  "desc": "Tích trữ 30% Máu tối đa và thêm 2.5% mỗi giây. Khi hy sinh, giải phóng sát thương phép tương đương lượng Máu đã tích trữ cho các kẻ địch trong phạm vi 4 ô.\r\n\r\nDuy nhất - chỉ 1 mỗi tướng",
   "stats": "300 Máu 10% Bền bỉ",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_voidgauntlet.png"
@@ -543,7 +543,7 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "Một lần mỗi giao tranh, khi còn dưới 40% Máu, trở nên bất tử và không thể chỉ định trong 3 giây.\r\n\r\nDuy nhất - chỉ 1 mỗi tướng",
+  "desc": "Một lần mỗi giao tranh, khi còn 40% Máu, trở nên bất tử, không thể cản phá và không thể chỉ định trong 3 giây.\r\n\r\nDuy nhất - chỉ 1 mỗi tướng",
   "stats": "25% SMPT 25 Giáp 25 Kháng phép",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_zhonyasparadox.png"
@@ -561,7 +561,7 @@
    "attack"
   ],
   "unique": false,
-  "desc": "Once per combat at 60% Health, gain a 25% max Health Shield. After this effect triggers gain 15% Omnivamp for the rest of combat.",
+  "desc": "Một lần mỗi giao tranh khi còn 50% Máu, nhận Lá Chắn bằng 25% Máu tối đa. Sau khi hiệu ứng này được kích hoạt, nhận 15% Hút Máu Toàn Phần cho đến hết giao tranh.",
   "stats": "15% SMCK 15% SMPT 20 Kháng phép 20% Hút máu toàn phần",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_bloodthirster.png"
@@ -576,7 +576,7 @@
    "attack"
   ],
   "unique": false,
-  "desc": "Once per combat at 60% Health, gain a 50% max Health Shield. After this effect triggers gain 30% Omnivamp for the rest of combat.",
+  "desc": "Một lần mỗi giao tranh khi còn 50% Máu, nhận Lá Chắn bằng 50% Máu tối đa. Sau khi hiệu ứng này được kích hoạt, nhận 30% Hút Máu Toàn Phần cho đến hết giao tranh.",
   "stats": "30% SMCK 30% SMPT 40 Kháng phép 40% Hút máu toàn phần",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_bloodthirsterradiant.png"
@@ -594,7 +594,7 @@
    "magic"
   ],
   "unique": false,
-  "desc": "Combat Start: Gain 10 Mana.",
+  "desc": "Bắt đầu giao tranh: Nhận 10 Năng Lượng.",
   "stats": "15% SMCK 15% SMPT 6 Hồi năng lượng",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_bluebuff.png"
@@ -609,7 +609,7 @@
    "magic"
   ],
   "unique": false,
-  "desc": "Combat Start: Gain 20 Mana.",
+  "desc": "Bắt đầu giao tranh: Nhận 20 Năng Lượng.",
   "stats": "40% SMCK 40% SMPT 12 Hồi năng lượng",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_bluebuffradiant.png"
@@ -642,7 +642,7 @@
    "tank"
   ],
   "unique": false,
-  "desc": "Nhận 12% Máu tối đa.\r\n\r\nGiảm 10% sát thương từ đòn đánh. Khi bị trúng đòn đánh bất kỳ, gây 200 sát thương phép lên tất cả kẻ địch liền kề.\r\n\r\nHồi chiêu: 2 giây",
+  "desc": "Nhận 12% Máu tối đa.\r\n\r\nGiảm 10% sát thương nhận vào từ đòn đánh. Khi bị trúng đòn đánh bất kỳ, gây 200 sát thương phép lên tất cả kẻ địch liền kề.\r\n\r\nHồi chiêu: 2 giây",
   "stats": "100 Giáp",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_bramblevestradiant.png"
@@ -790,14 +790,14 @@
    "tank"
   ],
   "unique": false,
-  "desc": "Combat start: Gain a 20% max Health Shield for 8 seconds.\r\n\r\nAll healing and shielding applied to the holder is increased by 25%.",
+  "desc": "Bắt đầu giao tranh: Nhận Lá Chắn bằng 20% Máu tối đa trong 8 giây.\r\n\r\nMọi hiệu ứng hồi máu và lá chắn lên chủ sở hữu được tăng thêm 25%.",
   "stats": "100 Máu 10% SMPT 20 Giáp",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_crownguard.png"
  },
  {
   "id": "DA_CrownguardRadiant",
-  "name": "Prismatic Crownguard",
+  "name": "Vương Miện Hoàng Gia Kim Cương",
   "nameEn": "Prismatic Crownguard",
   "kind": "radiant",
   "from": [],
@@ -805,8 +805,8 @@
    "tank"
   ],
   "unique": false,
-  "desc": "Combat start: Gain a 20% max Health Shield for 8 seconds.\r\n\r\nAll healing and shielding applied to the holder is increased by 25%.",
-  "stats": "100 Máu 10% SMPT 20 Giáp",
+  "desc": "Bắt đầu giao tranh: Nhận Lá Chắn bằng 30% Máu tối đa trong 8 giây.\r\n\r\nMọi hiệu ứng hồi máu và lá chắn lên chủ sở hữu được tăng thêm 50%.",
+  "stats": "200 Máu 10% SMPT 20 Giáp",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_crownguardradiant.png"
  },
@@ -823,7 +823,7 @@
    "attack"
   ],
   "unique": false,
-  "desc": "Gain 15% additional Attack Damage from all sources.{ItemTags.Deathblade.DeadlierBladeStacks}",
+  "desc": "Nhận thêm 15% Sức Mạnh Công Kích từ mọi nguồn.{ItemTags.Deathblade.DeadlierBladeStacks}",
   "stats": "60% SMCK",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_deathblade.png"
@@ -838,7 +838,7 @@
    "attack"
   ],
   "unique": false,
-  "desc": "Gain 30% additional Attack Damage from all sources.{ItemTags.Deathblade.DeadlierBladeStacks}",
+  "desc": "Nhận thêm 30% Sức Mạnh Công Kích từ mọi nguồn.{ItemTags.Deathblade.DeadlierBladeStacks}",
   "stats": "100% SMCK",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_deathbladeradiant.png"
@@ -1427,7 +1427,7 @@
    "attack"
   ],
   "unique": false,
-  "desc": "Bắt đầu giao tranh: Không Thể Cản Phá trong 18 giây.\r\n\r\nNhận 3% Tốc Độ Đánh cộng dồn mỗi giây.",
+  "desc": "Trở nên Không Thể Cản Phá trong 18 giây đầu giao tranh.\r\n\r\nNhận 3% Tốc Độ Đánh cộng dồn mỗi giây.",
   "stats": "20 Kháng phép 15% Tốc đánh 20% Chí mạng",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_quicksilver.png"
@@ -1442,7 +1442,7 @@
    "attack"
   ],
   "unique": false,
-  "desc": "Bắt đầu giao tranh: Không Thể Cản Phá trong 45 giây. \r\n\r\nNhận 6% Tốc Độ Đánh cộng dồn mỗi giây.",
+  "desc": "Nhận hiệu ứng Không Thể Cản Phá trong 45 giây đầu giao tranh.\r\n\r\nNhận 6% Tốc Độ Đánh cộng dồn mỗi giây.",
   "stats": "40 Kháng phép 40% Tốc đánh 40% Chí mạng",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_quicksilverradiant.png"
@@ -1460,7 +1460,7 @@
    "magic"
   ],
   "unique": false,
-  "desc": "Gain 15% additional Ability Power from all sources.{ItemTags.RabadonsDeathcap.DeadlierCapsStacks}",
+  "desc": "Nhận thêm 15% Sức Mạnh Phép Thuật từ mọi nguồn.{ItemTags.RabadonsDeathcap.DeadlierCapsStacks}",
   "stats": "60% SMPT",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_rabadonsdeathcap.png"
@@ -1475,7 +1475,7 @@
    "magic"
   ],
   "unique": false,
-  "desc": "Gain 30% additional Ability Power from all sources.{ItemTags.RabadonsDeathcap.DeadlierCapsStacks}",
+  "desc": "Nhận thêm 30% Sức Mạnh Phép Thuật từ mọi nguồn.{ItemTags.RabadonsDeathcap.DeadlierCapsStacks}",
   "stats": "115% SMPT",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_rabadonsdeathcap_radiant.png"
@@ -1508,7 +1508,7 @@
    "attack"
   ],
   "unique": false,
-  "desc": "Đòn Đánh và Kỹ Năng gây 2Thiêu Đốt % và Vết Thương Sâu 33% lên kẻ địch trong 5 giây.\r\n\r\nThiêu Đốt: Gây sát thương chuẩn mỗi giây theo Máu tối đa của mục tiêu\r\nVết Thương Sâu: Giảm hồi máu nhận được",
+  "desc": "Đòn Đánh và Kỹ Năng gây Thiêu Đốt 2% và Vết Thương Sâu 33% lên kẻ địch trong 5 giây.\r\n\r\nThiêu Đốt: Gây sát thương chuẩn mỗi giây theo Máu tối đa của mục tiêu\r\nVết Thương Sâu: Giảm hồi máu nhận được",
   "stats": "80% Tốc đánh 6% Khuếch đại ST",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_redbuffradiant.png"
@@ -1521,7 +1521,7 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "Sử dụng lên một tướng để gỡ tất cả trang bị và tách chúng thành các trang bị thành phần.\r\n\r\n[Tiêu Thụ - Trang bị này sẽ biến mất sau khi sử dụng.]",
+  "desc": "Sử dụng lên một tướng để gỡ tất cả trang bị và tách chúng thành các trang bị thành phần.\r\n\r\nKhông thể tháo rời các trang bị Linh Thú và Ấn.\r\nKhông thể sử dụng lên tướng khi đang giao tranh.\r\nTiêu Thụ: Trang bị này sẽ biến mất sau khi sử dụng.",
   "stats": "",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_scissorsalvager.png"
@@ -1541,7 +1541,7 @@
   ],
   "unique": false,
   "desc": "Các đòn đánh giúp hồi lại 5 Năng Lượng.",
-  "stats": "15% SMCK 15% SMPT 1 Hồi năng lượng",
+  "stats": "18% SMCK 18% SMPT 1 Hồi năng lượng",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_spearofshojin.png"
  },
@@ -1557,7 +1557,7 @@
   ],
   "unique": false,
   "desc": "Các đòn đánh giúp hồi lại 10 Năng Lượng.",
-  "stats": "30% SMCK 30% SMPT 2 Hồi năng lượng",
+  "stats": "35% SMCK 35% SMPT 2 Hồi năng lượng",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_spearofshojinradiant.png"
  },
@@ -1640,7 +1640,7 @@
    "attack"
   ],
   "unique": false,
-  "desc": "Khi còn 40% Máu, nhận Lá Chắn bằng 40% Máu tối đa của chủ sở hữu, giảm dần trong vòng 4 giây.",
+  "desc": "Khi còn 60% Máu, nhận Lá Chắn bằng 40% Máu tối đa của chủ sở hữu, giảm dần trong vòng 4 giây.",
   "stats": "300 Máu 45% SMCK",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_steraksgage.png"
@@ -1655,8 +1655,8 @@
    "attack"
   ],
   "unique": false,
-  "desc": "Khi còn 40% Máu, nhận Lá Chắn bằng 40% Máu tối đa của chủ sở hữu, giảm dần trong vòng 4 giây.",
-  "stats": "300 Máu 45% SMCK",
+  "desc": "Khi còn 60% Máu, nhận Lá Chắn bằng 80% Máu tối đa của chủ sở hữu, giảm dần trong vòng 6 giây.",
+  "stats": "600 Máu 90% SMCK",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_steraksgageradiant.png"
  },
@@ -1705,8 +1705,8 @@
    "tank"
   ],
   "unique": false,
-  "desc": "Nhận 8% Máu tối đa.\r\n\r\nMỗi 2 giây, gây Thiêu Đốt 1% và Vết Thương Sâu 33% lên 1 kẻ địch trong vòng 2 ô trong 10 giây.\r\n\r\nThiêu Đốt: Gây sát thương chuẩn mỗi giây theo Máu tối đa của mục tiêu.\r\nVết Thương Sâu: Giảm hồi máu.",
-  "stats": "150 Máu 20 Giáp",
+  "desc": "Nhận 16% Máu tối đa.\r\n\r\nMỗi 2 giây, gây Thiêu Đốt 2% và Vết Thương Sâu 33% lên 1 kẻ địch trong vòng 2 ô trong 10 giây.\r\n\r\nThiêu Đốt: Gây sát thương chuẩn mỗi giây theo Máu tối đa của mục tiêu.\r\nVết Thương Sâu: Giảm hồi máu.",
+  "stats": "300 Máu 40 Giáp",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_sunfirecape_radiant.png"
  },
@@ -1746,7 +1746,7 @@
  },
  {
   "id": "DA_TacticiansCrown",
-  "name": "Tacticians Crown",
+  "name": "Vương Miện Chiến Thuật",
   "nameEn": "Tacticians Crown",
   "kind": "craftable",
   "from": [
@@ -1818,7 +1818,7 @@
    "attack"
   ],
   "unique": false,
-  "desc": "Gain 2% Attack Damage and Ability Power when attacking or taking damage, stacking up to 25 times.\r\n\r\nAt full stacks, gain 15% max Health and become Unstoppable.",
+  "desc": "Nhận 2% SMCK và SMPT khi tấn công hoặc nhận sát thương, cộng dồn tối đa 25 lần.\r\n\r\nỞ cộng dồn tối đa, nhận 15% Máu tối đa và trở nên Không Thể Cản Phá.",
   "stats": "20 Giáp 10% Tốc đánh",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_titansresolve.png"
@@ -1833,7 +1833,7 @@
    "attack"
   ],
   "unique": false,
-  "desc": "Gain 4% Attack Damage and Ability Power when attacking or taking damage, stacking up to 25 times.\r\n\r\nAt full stacks, gain 30% max Health and become Unstoppable.",
+  "desc": "Nhận 4% SMCK và SMPT khi tấn công hoặc nhận sát thương, cộng dồn tối đa 25 lần.\r\n\r\nỞ cộng dồn tối đa, nhận 30% Máu tối đa và trở nên Không Thể Cản Phá.",
   "stats": "40 Giáp 20% Tốc đánh",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_titansresolve_radiant.png"
@@ -1885,7 +1885,7 @@
   ],
   "unique": false,
   "desc": "Nhận 18% Máu tối đa.",
-  "stats": "500 Máu",
+  "stats": "550 Máu",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_warmogsarmor.png"
  },
@@ -1900,7 +1900,7 @@
   ],
   "unique": false,
   "desc": "Nhận 36% Máu tối đa.",
-  "stats": "1200 Máu",
+  "stats": "1300 Máu",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_warmogsarmorradiant.png"
  },
@@ -1912,7 +1912,7 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "Khi trang bị, Kỹ Năng của Bard được thay thế bằng kỹ năng triệu hồi các tinh linh có thể bán để nhận XP. Năng lượng tối đa của Bard tăng thêm 140.\r\n\r\nChỉ Bard mới có thể trang bị vật phẩm này. Tạm thời ngừng hoạt động sau khi thi triển trong giai đoạn bù giờ và trong các vòng giao tranh với quái.",
+  "desc": "Đổi Kỹ Năng của Bard thành kỹ năng triệu hồi tinh linh chuông mà bạn có thể bán để nhận XP. Kỹ Năng này tốn thêm 130 Năng Lượng để thi triển.\r\n\r\nChỉ Bard mới có thể giữ trang bị này. Đưa Bard về hàng chờ để gỡ bỏ trang bị! Tạm thời ngừng hoạt động trong các vòng đấu với quái và sau khi thi triển trong giai đoạn bù giờ.",
   "stats": "",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_bard19_uniqueitem.png"
@@ -1925,7 +1925,7 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "Sử dụng lên một tướng để ký hợp đồng cho họ làm Nghệ Sĩ Thu Âm. Mạng kết liễu của họ ban cho Dr. Mundo Máu vĩnh viễn và họ nhận 5% Khuếch Đại Sát Thương.\r\n\r\nKhông thể sử dụng lên tướng đang trong giao tranh.\r\nTiêu Thụ - Trang bị này sẽ biến mất sau khi sử dụng.\r\nĐược trả lại khi bán hoặc đưa tướng đang trang bị lên hàng chờ.",
+  "desc": "Sử dụng lên một tướng để ký hợp đồng cho họ làm Nghệ Sĩ Thu Âm. Họ nhận 5% Khuếch Đại Sát Thương và điểm hạ gục của họ trao cho Dr. Mundo Máu vĩnh viễn.\r\n\r\nKhông thể sử dụng lên tướng đang trong giao tranh.\r\nĐưa tướng về hàng chờ hoặc bán tướng để hủy hợp đồng!",
   "stats": "",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/tft19_mundounique_contract.png"
@@ -1959,7 +1959,7 @@
   ],
   "cat": [],
   "unique": false,
-  "desc": "Chủ sở hữu nhận thêm tộc hệ Vệ Sĩ.\r\n\r\nNhận Sức Mạnh Công Kích bằng 20% tổng Giáp và Sức Mạnh Phép Thuật bằng 20% tổng Kháng Phép.",
+  "desc": "Chủ sở hữu nhận thêm tộc/hệ Vệ Sĩ.\r\n\r\nNhận Sức Mạnh Công Kích bằng 20% tổng Giáp và Sức Mạnh Phép Thuật bằng 20% tổng Kháng Phép.",
   "stats": "30 Giáp 30 Kháng phép",
   "traits": [
    "DA_Bodyguard19"
@@ -1968,13 +1968,13 @@
  },
  {
   "id": "DA_Choreographer19_Emblem",
-  "name": "Choreographer Emblem",
+  "name": "Ấn Biên Đạo",
   "nameEn": "Choreographer Emblem",
   "kind": "emblem",
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "Chủ sở hữu nhận thêm tộc/hệ Biên Đạo và thêm hiệu ứng dựa trên việc họ được xếp ở 2 hàng trước hay 2 hàng sau.\r\n\r\nTrước: Tăng 25% lượng hồi máu và lá chắn.\r\n\r\nSau: Nhận 20% Tốc Độ Đánh và thêm tốc độ di chuyển.",
+  "desc": "Chủ sở hữu nhận thêm tộc/hệ Biên Đạo và thêm hiệu ứng dựa trên việc họ được xếp ở 2 hàng trước hay 2 hàng sau.\r\n\r\nTrước: Tăng 25% lượng hồi máu và lá chắn.\r\n\r\nSau: Nhận 20% Tốc Độ Đánh và thêm tốc độ di chuyển.\r\n\r\nĐộc Nhất - không thể chế tạo.",
   "stats": "200 Máu 1 Hồi năng lượng",
   "traits": [
    "DA_Choreographer19"
@@ -1983,7 +1983,7 @@
  },
  {
   "id": "DA_DemonVision19_Emblem",
-  "name": "Rock Emblem",
+  "name": "Ấn Rock",
   "nameEn": "Rock Emblem",
   "kind": "emblem",
   "from": [
@@ -2010,7 +2010,7 @@
   ],
   "cat": [],
   "unique": false,
-  "desc": "The holder gains the Frontman trait. \r\n\r\nEvery 5 seconds, the next attack deals 12% of the holder's max Health as magic damage.",
+  "desc": "Chủ sở hữu nhận thêm tộc/hệ Hát Chính.\r\n\r\nMỗi 5 giây, đòn đánh tiếp theo gây sát thương phép bằng 12% Máu tối đa của chủ sở hữu.",
   "stats": "200 Máu",
   "traits": [
    "DA_Frontman19"
@@ -2025,7 +2025,7 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "The holder gains the Hyperpop trait.\r\n\r\nElusive - Cannot be crafted.",
+  "desc": "Chủ sở hữu nhận thêm tộc/hệ Hyperpop.\r\n\r\nĐộc Nhất - không thể chế tạo.",
   "stats": "250 Máu 20% Tốc đánh",
   "traits": [
    "DA_GlitterBomb19"
@@ -2044,7 +2044,7 @@
   "cat": [],
   "unique": false,
   "desc": "Chủ sở hữu nhận thêm tộc/hệ Heartsteel.\r\n\r\nHiệu Ứng Bias: Nhận thêm 125% mọi hiệu ứng thưởng của Heartsteel.",
-  "stats": "20 Giáp 20 Kháng phép 10% SMCK 10% SMPT",
+  "stats": "20 Giáp 20 Kháng phép 15% SMCK 15% SMPT",
   "traits": [
    "DA_Heartsteel19"
   ],
@@ -2052,7 +2052,7 @@
  },
  {
   "id": "DA_Heartsteel19_PrismaticQuestItem",
-  "name": "Heartsteel Prismatic Quest",
+  "name": "Nhiệm Vụ Kim Cương Heartsteel",
   "nameEn": "Heartsteel Prismatic Quest",
   "kind": "other",
   "from": [],
@@ -2084,7 +2084,7 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "Use on another Heartsteel member to improve their Ability.\r\n\r\n{Set19.Trait.Heartsteel.Selected.Selected2Tooltip}",
+  "desc": "Dùng lên một thành viên Heartsteel khác để cường hóa Kỹ Năng của tướng đó.\r\n\r\n{Set19.Trait.Heartsteel.Selected.Selected2Tooltip}",
   "stats": "",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/tft19_heartsteel19_selector2.png"
@@ -2097,7 +2097,7 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "Immediately gain XP equal to 20% of your Player Health ({Set19.Trait.Heavenscale.Tooltip.PostDangerousTakenXPGained}? XP). The Beast Who Devours All Song looms over you for the rest of the game. If you lose 2 player combats in a row, The Beast consumes YOU!\r\n\r\nWhen you win player combat, gain 6 XP, increased to 250 at Level 10. Reach Level 11 by gaining 999 XP to enlighten The Beast and obtain Heavenly power.\r\n\r\nOnly Gu Feng champions can hold this item.",
+  "desc": "Ngay lập tức nhận lượng XP bằng 20% Máu Người Chơi của bạn ({Set19.Trait.Heavenscale.Tooltip.PostDangerousTakenXPGained}? XP). Quái Thú Nuốt Chửng Mọi Bài Hát sẽ rình rập bạn trong phần còn lại của trận đấu. Nếu bạn thua 2 giao tranh người chơi liên tiếp, Quái Thú sẽ nuốt chửng BẠN!\r\n\r\nKhi bạn thắng giao tranh người chơi, nhận 4 XP, tăng lên 200 ở Cấp 10. Đạt Cấp 11 bằng cách nhận 999 XP để khai sáng Quái Thú và nhận lấy sức mạnh Thiên Cung.\r\n\r\nChỉ tướng Cổ Phong mới có thể trang bị vật phẩm này.",
   "stats": "20% SMCK 20% SMPT 15% Hút máu toàn phần 3 Hồi năng lượng",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_heavenscale19_dangerousitem.png"
@@ -2110,7 +2110,7 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "Khi bắt đầu giao tranh, trang bị này trở thành một trang bị khuyên dùng ngẫu nhiên.\r\n\r\nChỉ có thể trang bị cho tướng Cổ Phong.",
+  "desc": "Mỗi vòng: mang 1 trang bị đề xuất ngẫu nhiên.\r\n\r\nChỉ tướng Cổ Phong mới có thể trang bị vật phẩm này.",
   "stats": "",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_heavenscale19_heavenlyprayer.png"
@@ -2127,7 +2127,7 @@
   "cat": [],
   "unique": false,
   "desc": "Chủ sở hữu nhận thêm tộc/hệ Hitmaker.\r\n\r\nTrở thành 1 Tai To Mặt Lớn nữa.",
-  "stats": "10% SMCK",
+  "stats": "25% SMCK",
   "traits": [
    "DA_Hitmaker19"
   ],
@@ -2135,7 +2135,7 @@
  },
  {
   "id": "DA_IllBeats19_Emblem",
-  "name": "IllBeats Emblem",
+  "name": "Ấn IllBeats",
   "nameEn": "IllBeats Emblem",
   "kind": "emblem",
   "from": [
@@ -2144,8 +2144,8 @@
   ],
   "cat": [],
   "unique": false,
-  "desc": "The holder gains the IllBeats trait.",
-  "stats": "250 Máu 15% Tốc đánh",
+  "desc": "Chủ sở hữu nhận thêm tộc/hệ Illbeats.",
+  "stats": "300 Máu 20% Tốc đánh",
   "traits": [
    "DA_Illbeats19"
   ],
@@ -2177,7 +2177,7 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "Hãy trở thành fan số 1 của Mordekaiser!",
+  "desc": "Hãy trở thành fan số 1 của Ionic Spark!",
   "stats": "",
   "traits": [],
   "icon": "https://cdn.metatft.com/file/metatft/items/da_ionicspark19_prismaticquestitem.png"
@@ -2190,7 +2190,7 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "Chủ sở hữu nhận thêm tộc Jazz.",
+  "desc": "Chủ sở hữu nhận thêm tộc/hệ Jazz.\r\n\r\nĐộc Nhất - không thể chế tạo.",
   "stats": "100 Máu 10% Tốc đánh",
   "traits": [
    "DA_Jazz19"
@@ -2205,7 +2205,7 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "The holder gains the Juggernaut trait and becomes unstoppable. \r\n\r\nThey also gain 5% Damage Amp per 1,000 max Health.\r\n\r\nElusive - Cannot be crafted.",
+  "desc": "Chủ sở hữu nhận thêm tộc/hệ Dũng Sĩ và trở nên không thể cản phá. \r\n\r\nHọ cũng nhận 5% Khuếch Đại Sát Thương với mỗi 1.000 Máu tối đa.\r\n\r\nĐộc Nhất - không thể chế tạo.",
   "stats": "250 Máu",
   "traits": [
    "DA_Juggernaut19"
@@ -2223,8 +2223,8 @@
   ],
   "cat": [],
   "unique": false,
-  "desc": "The holder gains the K/DA trait.",
-  "stats": "150 Máu 15% SMCK 15% SMPT",
+  "desc": "Chủ sở hữu nhận thêm tộc/hệ K/DA.",
+  "stats": "100 Máu 10% SMCK 10% SMPT",
   "traits": [
    "DA_KDA19"
   ],
@@ -2251,7 +2251,7 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "Chủ sở hữu nhận thêm tộc/hệ Quản Lý.\r\n\r\nKhi thi triển, trao cho đồng minh ở Ô Hào Quang 20% lượng Năng Lượng tiêu hao.",
+  "desc": "Chủ sở hữu nhận thêm tộc/hệ Quản Lý.\r\n\r\nKhi thi triển, trao cho đồng minh ở Ô Hào Quang 20% lượng Năng Lượng tiêu hao.\r\n\r\nĐộc Nhất - không thể chế tạo.",
   "stats": "250 Máu 2 Năng lượng",
   "traits": [
    "DA_Manager19"
@@ -2296,7 +2296,7 @@
  },
  {
   "id": "DA_Pentakill19_Emblem",
-  "name": "Pentakill Emblem",
+  "name": "Ấn Pentakill",
   "nameEn": "Pentakill Emblem",
   "kind": "emblem",
   "from": [
@@ -2314,7 +2314,7 @@
  },
  {
   "id": "DA_Pentakill19_PrismaticQuestItem",
-  "name": "Pentakill Prismatic Quest",
+  "name": "Nhiệm Vụ Kim Cương Pentakill",
   "nameEn": "Pentakill Prismatic Quest",
   "kind": "other",
   "from": [],
@@ -2363,7 +2363,7 @@
  },
  {
   "id": "DA_Swiftstriker19_Emblem",
-  "name": "Swiftstriker Emblem",
+  "name": "Ấn Tốc Kích",
   "nameEn": "Swiftstriker Emblem",
   "kind": "emblem",
   "from": [
@@ -2372,7 +2372,7 @@
   ],
   "cat": [],
   "unique": false,
-  "desc": "The holder gains the Swiftstriker trait.\r\n\r\nAttacks deal ? bonus true damage.\r\n\r\nDamage increases based on Stage.",
+  "desc": "Chủ sở hữu nhận thêm tộc/hệ Tốc Kích.\r\n\r\nĐòn đánh gây ? sát thương chuẩn cộng thêm.\r\n\r\nSát thương tăng theo Giai Đoạn.",
   "stats": "20% Tốc đánh",
   "traits": [
    "DA_Swiftstriker19"
@@ -2387,7 +2387,7 @@
   "from": [],
   "cat": [],
   "unique": false,
-  "desc": "The holder gains the True Damage trait.\r\n\r\nElusive - Cannot be crafted.",
+  "desc": "Chủ sở hữu nhận thêm tộc/hệ True Damage.\r\n\r\nĐộc Nhất - không thể chế tạo.",
   "stats": "150 Máu 10% SMCK 10% SMPT",
   "traits": [
    "DA_TrueDamage19"

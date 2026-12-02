@@ -24,7 +24,7 @@
   },
   "ability": {
    "name": "Thiêu Rụi Tất Cả",
-   "desc": "Passive: Start combat with 6 fox-fires and gain 2 after casting, up to 14. Then enter a flow state, moving faster and empowering subsequent casts.\r\n\r\nActive: Launch all fox-fires at the target, each dealing 28/42/400 (SMPT) magic damage. If in the flow, instead launch a heart at the target that deals 235/350/2000 (SMPT) magic damage and split the fox-fires among all enemies within 2 hexes of them."
+   "desc": "Nội Tại: Bắt đầu giao tranh với 6 ngọn lửa hồ ly và nhận 2 ngọn lửa sau khi tung chiêu, tối đa 14. Sau đó tiến vào trạng thái phiêu, di chuyển nhanh hơn và cường hóa các lần tung chiêu tiếp theo.\r\n\r\nKích Hoạt: Phóng tất cả lửa hồ ly vào mục tiêu, mỗi ngọn lửa gây 28/42/400 (SMPT) sát thương phép. Nếu đang trong trạng thái phiêu, thay vào đó phóng một trái tim vào mục tiêu gây 235/350/2000 (SMPT) sát thương phép và chia đều lửa hồ ly cho tất cả kẻ địch trong phạm vi 2 ô xung quanh mục tiêu."
   },
   "unlockLevel": null,
   "unlock": null
@@ -82,11 +82,11 @@
    "startMana": 0
   },
   "ability": {
-   "name": "Killin' like Domino",
-   "desc": "Nội Tại Mặt B: Sau mỗi 4 lần tham gia hạ gục, nhận 1 Máu Người Chơi. (?/4)\r\n\r\nKích Hoạt: Chém liên tục xuyên qua mục tiêu hiện tại, gây 550/825/9999 (SMPT) sát thương phép, tăng thêm 50% lên tướng Đỡ Đòn. Trong lúc thi triển, nhận 25% Chống Chịu và không thể bị đòn đánh nhắm tới. \r\n\r\nSau đó, dịch chuyển tức thời qua mục tiêu và ném một quả bom gây 620/930/9999 (SMPT) sát thương phép chia đều cho tất cả kẻ địch trong phạm vi 2 ô."
+   "name": "Killin' Like Domino",
+   "desc": "Nội Tại Mặt B: Sau mỗi 4 lần tham gia hạ gục, nhận 1 Máu Người Chơi. (?/4)\r\n\r\nKích Hoạt: Chém liên tục xuyên qua mục tiêu hiện tại, gây 520/780/9999 (SMPT) sát thương phép, tăng thêm 50% lên tướng Đỡ Đòn. Trong lúc thi triển, nhận 25% Chống Chịu và không thể bị đòn đánh nhắm tới. \r\n\r\nSau đó, dịch chuyển tức thời qua mục tiêu và ném một quả bom gây 560/875/9999 (SMPT) sát thương phép chia đều cho tất cả kẻ địch trong phạm vi 2 ô."
   },
   "unlockLevel": null,
-  "unlock": "Earn 350 True Damage Bling without K/DA Akali unlocked."
+  "unlock": "Earn 320 True Damage Bling without K/DA Akali unlocked."
  },
  {
   "id": "DA_Alistar19",
@@ -112,7 +112,7 @@
   },
   "ability": {
    "name": "Bò Xanh Khóc Trong Mưa",
-   "desc": "Hồi 265/300/2000 (SMPT) Máu, tăng lên tới 100% dựa trên Máu đã mất. Sau đó đập mạnh mục tiêu, hất tung những kẻ địch trong phạm vi 3 ô xung quanh mục tiêu trong 1.5 giây và gây 100/150/2500 (SMPT) sát thương phép lên tất cả kẻ địch trúng đòn."
+   "desc": "Hồi 285/320/2000 (SMPT) Máu, tăng lên tới 100% dựa trên Máu đã mất. Sau đó đập mạnh mục tiêu, hất tung những kẻ địch trong phạm vi 3 ô xung quanh mục tiêu trong 1.5 giây và gây 100/150/2500 (SMPT) sát thương phép lên tất cả kẻ địch trúng đòn."
   },
   "unlockLevel": 7,
   "unlock": "A Chain Vest equipped to a Caster or Marksman."
@@ -143,10 +143,10 @@
   },
   "ability": {
    "name": "Tiêu Điểm",
-   "desc": "Gọi một ánh đèn rọi xuống mục tiêu, gây 315/475/2250 (SMPT) sát thương phép. Tất cả kẻ địch trong phạm vi 2 ô xung quanh chúng chịu 340/510/2500 (SMPT) sát thương phép chia đều. Nếu mục tiêu bị hạ gục, chia đều sát thương vượt trội lên 2 kẻ địch gần nhất.\r\n\r\nNâng Cấp Heartsteel: Bắn ra 5 tia năng lượng vào mục tiêu, gây 30/45/72 (SMPT)30/45/72 (SMPT) sát thương phép."
+   "desc": "Gọi một ánh đèn rọi xuống mục tiêu, gây 315/475/2250 (SMPT) sát thương phép. Tất cả kẻ địch trong phạm vi 2 ô xung quanh chúng chịu 340/510/2750 (SMPT) sát thương phép chia đều. Nếu mục tiêu bị hạ gục, chia đều sát thương vượt trội lên 2 kẻ địch gần nhất.\r\n\r\nNâng Cấp Heartsteel: Bắn ra 5 tia năng lượng vào mục tiêu, gây 35/52/72 (SMPT)35/52/72 (SMPT) sát thương phép."
   },
   "unlockLevel": 7,
-  "unlock": "4 unique Heartsteel or Prodigy Champions."
+  "unlock": "4 unique Heartsteel or Prodigy champions."
  },
  {
   "id": "DA_Amumu19",
@@ -202,8 +202,8 @@
    "startMana": 20
   },
   "ability": {
-   "name": "We DID Start the Fire",
-   "desc": "Nhận 350/425/600 (SMPT) Lá Chắn trong 4 giây. Phóng ra một vùng lửa hình nón, gây 80/120/180 (SMPT) sát thương phép lên kẻ địch. Thiêu Đốt 1% và gây Vết Thương Sâu lên chúng trong 4 giây."
+   "name": "Chúng Tôi LÀ NGƯỜI Châm Ngòi",
+   "desc": "Nhận 325/375/525 (SMPT) Lá Chắn trong 4 giây. Phóng ra một vùng lửa hình nón, gây 80/120/180 (SMPT) sát thương phép lên kẻ địch. Thiêu Đốt 1% và gây Vết Thương Sâu lên chúng trong 4 giây."
   },
   "unlockLevel": null,
   "unlock": null
@@ -232,7 +232,7 @@
   },
   "ability": {
    "name": "BANG BANG BANGERS",
-   "desc": "Nội Tại: Nhận một Thăng Hoa Luân sau mỗi 4 đòn đánh, tối đa 15. Đòn đánh gây 7/10/200 (SMCK) sát thương vật lý cộng thêm với mỗi Thăng Hoa Luân được trang bị. Sau khi thu thập đủ 15, nhận 30% Sức Mạnh Công Kích và tầm đánh vô hạn.\r\n\r\nKích Hoạt: Bắn tia sét vào 3 kẻ địch gần nhất gây 340/510/3300 (SMCK+SMPT) sát thương vật lý, sau đó tách ra thành 16 tia sét gây 51/77/3300 (SMCK+SMPT) sát thương vật lý lên những kẻ địch mà chúng bay qua. Nhận 75% Tốc Độ Đánh trong 4 giây.\r\n\r\nNâng Cấp Heartsteel: Bắt đầu giao tranh với 5 Thăng Hoa Luân được trang bị."
+   "desc": "Nội Tại: Nhận một Thăng Hoa Luân sau mỗi 4 đòn đánh, tối đa 15. Đòn đánh gây 8/12/200 (SMCK) sát thương vật lý cộng thêm với mỗi Thăng Hoa Luân được trang bị. Sau khi thu thập đủ 15, nhận 30% Sức Mạnh Công Kích và tầm đánh vô hạn.\r\n\r\nKích Hoạt: Bắn tia sét vào 3 kẻ địch gần nhất gây 375/565/3300 (SMCK+SMPT) sát thương vật lý, sau đó tách ra thành 16 tia sét gây 56/85/3300 (SMCK+SMPT) sát thương vật lý lên những kẻ địch mà chúng bay qua. Nhận 75% Tốc Độ Đánh trong 4 giây.\r\n\r\nNâng Cấp Heartsteel: Bắt đầu giao tranh với 5 Thăng Hoa Luân được trang bị."
   },
   "unlockLevel": null,
   "unlock": "2-star Alune or Yone."
@@ -265,7 +265,7 @@
    "desc": "6 đòn đánh tiếp theo nhận 50% (SMPT) Tốc Độ Đánh và được thay thế bằng những loạt 3 mũi tên. Mỗi mũi tên gây 35/53/80 (SMCK) sát thương vật lý."
   },
   "unlockLevel": null,
-  "unlock": "A Beach Pop Champion with 2 items."
+  "unlock": "A Beach Pop champion with 2 items."
  },
  {
   "id": "DA_Aurora19",
@@ -292,7 +292,7 @@
   },
   "ability": {
    "name": "Hai Thế Giới Cách Biệt",
-   "desc": "Chớp nhoáng thoát ra và movistar r7 - msi 2023 một luồng năng lượng xuyên qua tuyến đường tốt nhất. Vụ nổ gây 275/415/2000 (SMPT) sát thương phép lên 2 kẻ địch có 1907 Fenerbahçe Esports MSI 2021 cao nhất, và gây 90/135/1500 (SMPT) sát thương phép lên những kẻ còn lại. Sau đó, dịch chuyển ngược lại."
+   "desc": "Dịch chuyển ra xa và gây một vụ nổ trên đường tốt nhất. Vụ nổ gây 320/480/2000 (SMPT) sát thương phép lên 2 kẻ địch có Máu cao nhất, và gây 95/145/1500 (SMPT) sát thương phép lên những kẻ còn lại. Sau đó, dịch chuyển về lại."
   },
   "unlockLevel": null,
   "unlock": null
@@ -322,7 +322,7 @@
   },
   "ability": {
    "name": "Rung Chuông Cùng Tôi Nào",
-   "desc": "Nội tại: Nhận Sừng Du Hành. Khi được trang bị, sử dụng kỹ năng sẽ tạo ra XP và các đòn đánh thường sẽ cho thêm Đi Trước 2 Bước.Kích hoạt: Triệu hồi một làn sóng meep gây 210/315/505 (SMPT) sát thương phép lên kẻ địch trúng phải, giảm đi 30% cho mỗi kẻ địch mà làn sóng đi qua."
+   "desc": "Nội Tại: Nhận Tù Và Lữ Khách. Khi được trang bị, thi triển kỹ năng sẽ tạo ra XP và các đòn đánh thường sẽ cho thêm Năng Lượng.\r\n\r\nKích Hoạt: Triệu hồi một làn sóng tinh linh chuông gây 265/400/690 (SMPT) sát thương phép lên kẻ địch trúng phải, giảm đi 30% với mỗi kẻ địch chúng đi qua (tối thiểu 25%)."
   },
   "unlockLevel": null,
   "unlock": null
@@ -351,7 +351,7 @@
   },
   "ability": {
    "name": "Tập Hợp Dàn Giao Hưởng",
-   "desc": "Summon an 8-man orchestra and a Riff Herald, knocking up all enemies for 1 seconds. Deal 550/825/2475 (SMCK) physical damage and 650/1000/3000 (SMPT) magic damage split among all enemies.\r\n\r\nEach minion attacks 4 times, with each attack dealing 33/50/250 (SMCK) physical damage."
+   "desc": "Triệu hồi một dàn nhạc 8 người và một Sứ Giả Khe Nứt, hất tung tất cả kẻ địch trong 1 giây. Gây 550/825/2475 (SMCK) sát thương vật lý và 650/1000/3000 (SMPT) sát thương phép chia ra cho tất cả kẻ địch.\r\n\r\nMỗi lính tấn công 4 lần, mỗi đòn đánh gây 35/55/250 (SMCK) sát thương vật lý."
   },
   "unlockLevel": null,
   "unlock": "Collect all 5 members of Baron's ensemble. / Deal 60000 damage with your strongest Malzahar."
@@ -381,7 +381,7 @@
   },
   "ability": {
    "name": "Cú Nện Dồn Nhịp",
-   "desc": "Gain 385/435/485 (SMPT+Máu) Shield for 4 seconds. Then slam the ground, dealing 120/180/300 (SMPT) magic damage to adjacent enemies and Stunning them for 1.5 seconds."
+   "desc": "Nhận 385/435/485 (SMPT+Máu) Lá Chắn trong 4 giây. Sau đó, nện mạnh xuống đất, gây 120/180/300 (SMPT) sát thương phép lên các kẻ địch liền kề và Làm Choáng chúng trong 1.5 giây."
   },
   "unlockLevel": null,
   "unlock": null
@@ -401,8 +401,8 @@
   "pool": 18,
   "stats": {
    "hp": 850,
-   "armor": 50,
-   "mr": 50,
+   "armor": 45,
+   "mr": 45,
    "ad": 50,
    "as": 0.8,
    "range": 1,
@@ -410,8 +410,8 @@
    "startMana": 0
   },
   "ability": {
-   "name": "Snack Attack",
-   "desc": "Leona Sư Tử Chiến Binh 100/150/200 (SMPT) và đá một món ăn nhẹ về phía kẻ địch xa nhất trong phạm vi 3 ô. Lao tới mục tiêu, gây 100/150/240 (SMCK) sát thương vật lý trong một khu vực 1 ô.Sau đó cắn xé, nhận thêm 200% Morgana Thần Sứ cho 3 đòn đánh tiếp theo và thay thế chúng bằng các nhát chém gây 100/150/240 (SMCK) sát thương vật lý."
+   "name": "Cắn Miếng Nào",
+   "desc": "Hồi máu 80/120/160 (SMPT) và đá một món ăn nhẹ về phía kẻ địch xa nhất trong phạm vi 3 ô. Lao tới mục tiêu, gây 95/145/230 (SMCK) sát thương vật lý trong phạm vi 1 ô.\r\n\r\nSau đó cắn xé, tăng 200% Tốc Độ Đánh cho 3 đòn đánh tiếp theo và thay thế chúng bằng các nhát chém gây 80/120/190 (SMCK) sát thương vật lý."
   },
   "unlockLevel": null,
   "unlock": null
@@ -441,7 +441,7 @@
   },
   "ability": {
    "name": "Bắn Móc Xuyên Tim",
-   "desc": "Passive: When the target dies, hookshot to the next one and deal 90/135/210 (SMCK) physical damage to them.\r\n\r\nActive: Do a sweeping kick, dealing 260/390/600 (SMCK+SMPT) physical damage in a cone."
+   "desc": "Nội Tại: Khi mục tiêu bị hạ gục, bắn dây móc sang mục tiêu tiếp theo và gây 90/135/210 (SMCK) sát thương vật lý lên kẻ đó.\r\n\r\nKích Hoạt: Tung một cú đá quét, gây 240/360/585 (SMCK+SMPT) sát thương vật lý theo hình nón."
   },
   "unlockLevel": null,
   "unlock": null
@@ -471,7 +471,7 @@
   },
   "ability": {
    "name": "You Spin Me Round (Like An Axe)",
-   "desc": "Ném một đĩa nhạc khổng lồ đang xoay vào mục tiêu, gây 155/235/370 (SMCK) sát thương vật lý. Đĩa nhạc để lại một vòng xoáy tồn tại trong 3 giây và gây 130/200/310 (SMCK+SMPT) sát thương vật lý mỗi giây chia đều cho các kẻ địch trong phạm vi 1 ô."
+   "desc": "Ném một đĩa nhạc khổng lồ đang xoay vào mục tiêu, gây 155/235/370 (SMCK) sát thương vật lý. Đĩa nhạc để lại một vòng xoáy tồn tại trong 3 giây và gây 140/215/335 (SMCK+SMPT) sát thương vật lý mỗi giây chia đều cho các kẻ địch trong phạm vi 1 ô."
   },
   "unlockLevel": null,
   "unlock": null
@@ -501,7 +501,7 @@
   },
   "ability": {
    "name": "Làm Ăn Lớn",
-   "desc": "Nội tại: Khi Dr. Mundo có 3000 1907 Fenerbahçe Esports MSI 2021 trở lên, hắn trở nên Rồng Siêu Nhân, nhận thêm 20% 1907 Fenerbahçe Esports MSI 2021 và khiến các đòn đánh gây thêm 89/114/2300 (Máu) sát thương phép.Kích hoạt: Hồi phục 480/530/4300 (Máu) 1907 Fenerbahçe Esports MSI 2021 trong 5 giây và gây 25/29/102 (Máu+SMPT) sát thương phép mỗi giây lên tất cả kẻ địch trong 2 ô."
+   "desc": "Nội Tại: Khi Dr. Mundo có 3000 Máu tối đa trở lên, hắn sẽ trở nên Máu Chiến, nhận 25% Máu tối đa và làm cho các đòn đánh gây thêm 89/114/2300 (Máu) sát thương phép.\r\n\r\nKích Hoạt: Hồi phục 555/605/4300 (Máu) Máu trong 5 giây và gây 25/29/102 (Máu+SMPT) sát thương phép mỗi giây cho mọi kẻ địch trong phạm vi 2 ô."
   },
   "unlockLevel": null,
   "unlock": null
@@ -532,7 +532,7 @@
   },
   "ability": {
    "name": "Quay Ngược Thời Gian",
-   "desc": "Passive: Rewind 30% of damage taken over 4 seconds.\r\n\r\nActive: Instantly heal all damage being rewinded + 150/180/250 (SMPT) Health. Then whack the current target for 230/345/675 (SMPT) magic damage."
+   "desc": "Nội Tại: Tua ngược 30% sát thương gánh chịu trong 4 giây.\r\n\r\nKích Hoạt: Hồi lại ngay lập tức toàn bộ lượng sát thương đã tua ngược + 125/150/200 (SMPT) Máu. Sau đó, đập vào mục tiêu hiện tại, gây 230/345/675 (SMPT) sát thương phép."
   },
   "unlockLevel": null,
   "unlock": null
@@ -561,8 +561,8 @@
    "startMana": 60
   },
   "ability": {
-   "name": "Cocoon",
-   "desc": "Transform into Spider Form, gaining 280/330/400 (SMPT) Health. Then, fire webbing at the enemy that dealt the most damage this round, Stunning the first enemy hit for 1.5 seconds and dealing 90/135/200 (SMPT) magic damage.\r\n\r\nSubsequent casts heal 230/300/350 (SMPT), then fire webbing."
+   "name": "Kén Nhện",
+   "desc": "Biến thành Dạng Nhện, nhận 280/330/400 (SMPT) Máu. Sau đó, bắn tơ nhện vào kẻ địch gây nhiều sát thương nhất trong vòng này, Làm Choáng kẻ địch đầu tiên trúng đòn trong 1.5 giây và gây 90/135/200 (SMPT) sát thương phép.\r\n\r\nNhững lần tung kỹ năng tiếp theo sẽ hồi 230/300/350 (SMPT) máu, sau đó bắn tơ."
   },
   "unlockLevel": null,
   "unlock": null
@@ -592,10 +592,10 @@
   },
   "ability": {
    "name": "Hung Ác",
-   "desc": "Nội Tại: Khi bắt đầu giao tranh, dịch chuyển ra phía sau mục tiêu hiện tại, sau đó tiến vào trạng thái ẩn mình trong 15 giây. Trong trạng thái ẩn mình, không thể bị đòn đánh chọn làm mục tiêu và nhận 50% Chống Chịu nếu còn ít nhất 3 đồng minh khác sống sót.\r\n\r\nKích Hoạt: Gây 280/420/700 (SMPT) sát thương phép lên mục tiêu hiện tại và 120/180/300 (SMPT) sát thương phép lên những kẻ địch khác trong phạm vi hình bán nguyệt. Bỏ qua 40% Kháng Phép của kẻ địch."
+   "desc": "Nội Tại: Khi bắt đầu giao tranh, dịch chuyển ra phía sau mục tiêu hiện tại, sau đó tiến vào trạng thái ẩn mình trong 15 giây. Trong trạng thái ẩn mình, không thể bị đòn đánh chọn làm mục tiêu và nhận 50% Chống Chịu nếu còn ít nhất 3 đồng minh khác sống sót.\r\n\r\nKích Hoạt: Gây 230/345/550 (SMPT) sát thương phép lên mục tiêu hiện tại và 90/135/215 (SMPT) sát thương phép lên những kẻ địch khác trong phạm vi hình bán nguyệt. Bỏ qua 40% Kháng Phép của kẻ địch."
   },
   "unlockLevel": null,
-  "unlock": "3 unique K/DA or Renegade Champions."
+  "unlock": "3 unique K/DA or Renegade champions."
  },
  {
   "id": "DA_Ezreal19",
@@ -622,7 +622,7 @@
   },
   "ability": {
    "name": "Cắn Răng Chịu Đựng",
-   "desc": "Fire a missile that marks the target, then fire a second blast that detonates it. The explosion deals 240/360/545 (SMCK+SMPT) physical damage to the target and 79/119/180 (SMCK+SMPT) physical damage to enemies within 1 hex.\r\n\r\nHeartsteel Upgrade: Detonation deals 25% more damage. Every 3rd cast hits enemies in a 2 hex radius instead."
+   "desc": "Bắn ra một đạn đạo đánh dấu mục tiêu, sau đó khai hỏa phát thứ hai để kích nổ. Vụ nổ gây 230/345/530 (SMCK+SMPT) sát thương vật lý lên mục tiêu và 76/114/175 (SMCK+SMPT) sát thương vật lý lên những kẻ địch trong phạm vi 1 ô.\r\n\r\nNâng Cấp Heartsteel: Kích nổ gây thêm 25% sát thương. Mỗi lần thi triển thứ 3, thay vào đó, sẽ đánh trúng kẻ địch trong bán kính 2 ô."
   },
   "unlockLevel": null,
   "unlock": null
@@ -651,8 +651,8 @@
    "startMana": 50
   },
   "ability": {
-   "name": "Blow Up a Storm",
-   "desc": "Nhận 435/510/610 (Máu+SMPT) Lá Chắn trong 4 giây Làm choáng trong 1 giây và gây 120/180/300 (SMPT) sát thương phép lên kẻ địch gây nhiều sát thương nhất trong giao tranh này."
+   "name": "Hô Phong Hoán Vũ",
+   "desc": "Nhận 410/460/660 (Máu+SMPT) Lá Chắn trong 4 giây. Làm choáng kẻ địch gây nhiều sát thương nhất trong giao tranh này trong 1 giây và gây 120/180/300 (SMPT) sát thương phép lên chúng."
   },
   "unlockLevel": null,
   "unlock": null
@@ -682,7 +682,7 @@
   },
   "ability": {
    "name": "Thanh Kiếm Chân Lý",
-   "desc": "Hồi 456/506/2556 (Máu+SMPT) Máu, sau đó bắn một luồng sóng về phía mục tiêu hiện tại, gây 70/105/3000 (SMCK) sát thương vật lý lên kẻ địch trúng chiêu và Làm Suy Yếu chúng 10% trong 4 giây.\r\n\r\nSuy Yếu: Giảm Sát Thương Gây Ra"
+   "desc": "Hồi 531/591/2556 (Máu+SMPT) Máu, sau đó bắn một luồng sóng về phía mục tiêu hiện tại, gây 70/105/2800 (SMCK) sát thương vật lý lên kẻ địch trúng chiêu và Làm Suy Yếu chúng 10% trong 4 giây.\r\n\r\nSuy Yếu: Giảm Sát Thương Gây Ra"
   },
   "unlockLevel": null,
   "unlock": null
@@ -711,7 +711,7 @@
    "startMana": 0
   },
   "ability": {
-   "name": "Làm Việc Chăm Chỉ",
+   "name": "Rock Căng Cực",
    "desc": "Nội Tại: Mỗi đòn đánh thứ 3 sẽ được thay thế bằng một tảng đá gây 120/180/270 (SMCK) sát thương vật lý và trao cho Gnar 9% (SMPT) Tốc Độ Đánh."
   },
   "unlockLevel": null,
@@ -741,8 +741,8 @@
    "startMana": 30
   },
   "ability": {
-   "name": "Fan Clubbing",
-   "desc": "Trở nên phấn khích trong 5 giây, hồi 75/80/87 (Máu+SMPT) máu mỗi giây và gây thêm 117/137/157 (Máu+SMPT) sát thương phép trên đòn đánh.\r\n\r\nVới mỗi đồng minh K/DA 3 sao, tăng cả hai hiệu ứng thêm 15%. (Tổng Tăng: ?)"
+   "name": "Hội Hâm Mộ Đi Quẩy",
+   "desc": "Trở nên phấn khích trong 5 giây, hồi 79/85/93 (Máu+SMPT) máu mỗi giây và gây thêm 117/137/157 (Máu+SMPT) sát thương phép trên đòn đánh.\r\n\r\nVới mỗi đồng minh K/DA 3 sao, tăng cả hai hiệu ứng thêm 12%. (Tổng Tăng: ?)"
   },
   "unlockLevel": null,
   "unlock": null
@@ -752,7 +752,7 @@
   "name": "Graves",
   "nameEn": "Graves",
   "cost": 4,
-  "code": null,
+  "code": "449",
   "traits": [
    "DA_OceanSong19",
    "DA_Renegade19"
@@ -771,8 +771,8 @@
    "startMana": 0
   },
   "ability": {
-   "name": "Left Hand Free",
-   "desc": "Trong 2 đòn đánh tiếp theo, nhận 125% Tốc Độ Đánh, lướt tới mục tiêu và thay thế các đòn đánh bằng 5 viên đạn theo hình nón, mỗi viên gây 45/67/360 (SMCK+SMPT) sát thương vật lý. Khi hạ gục, cường hóa thêm 1 đòn đánh."
+   "name": "Tay Trái Tự Do",
+   "desc": "Trong 2 đòn đánh tiếp theo, nhận 125% Tốc Độ Đánh, lướt tới mục tiêu và thay thế các đòn đánh bằng 5 viên đạn theo hình nón, mỗi viên gây 47/70/360 (SMCK+SMPT) sát thương vật lý. Khi hạ gục, cường hóa thêm 1 đòn đánh."
   },
   "unlockLevel": null,
   "unlock": null
@@ -801,7 +801,7 @@
    "startMana": 0
   },
   "ability": {
-   "name": "Glimmer in the Night",
+   "name": "Lấp Lánh Trong Đêm",
    "desc": "Nội Tại: Đòn đánh gây thêm 60/90/1000 (SMPT) sát thương phép lên mục tiêu và 22/35/500 (SMPT) sát thương phép lên những kẻ địch khác trong phạm vi hình nón. Lướt tới các mục tiêu mới.\r\n\r\nKích Hoạt: Triệu hồi một chiếc kéo khổng lồ trên đấu trường. Sau một khoảng trễ ngắn, chiếc kéo cắt ngang qua mục tiêu, gây 90/135/4000 (SMPT) sát thương phép lên tất cả kẻ địch trúng phải, cộng thêm 830/1300/8000 (SMPT) sát thương chia đều giữa chúng. Nếu đánh trúng 1 kẻ địch trở xuống, hoàn lại 50 Năng Lượng."
   },
   "unlockLevel": null,
@@ -832,7 +832,7 @@
   },
   "ability": {
    "name": "Tiền Bản Quyền Bom Tấn",
-   "desc": "Active: Heal 275/325/475 (SMPT) and deal 120/180/270 (SMPT) magic damage in a 2 hex line.\r\n\r\nQuest: On cast during player combat, Illaoi gains 2 Fame + 1 more for every 10g you have, up to 70g. At 200 Fame, Illaoi goes Platinum, gaining 15% Durability and dropping 1 gold on cast instead. \r\n\r\n(Current Fame: ?/200)Illaoi has gone Platinum! (Gold Generated: ?)"
+   "desc": "Kích Hoạt: Hồi 300/350/550 (SMPT) máu và gây 120/180/270 (SMPT) sát thương phép trên một đường thẳng dài 2 ô.\r\n\r\nNhiệm Vụ: Khi thi triển trong giao tranh người chơi, Illaoi nhận 2 Danh Vọng + 1 cho mỗi 10 vàng bạn đang sở hữu, tối đa 70 vàng. Khi có 185 Danh Vọng, Illaoi đạt chứng nhận Đĩa Bạch Kim, nhận 15% Chống Chịu và thay vào đó tạo ra 1 vàng khi thi triển. \r\n\r\n(Danh Vọng hiện tại: ?/185)Illaoi đã trở thành Ngôi Sao Bạch Kim! (Vàng Đã Tạo: ?)"
   },
   "unlockLevel": null,
   "unlock": null
@@ -863,7 +863,7 @@
   },
   "ability": {
    "name": "Thánh Ca Cuồng Phong Thiên Giới",
-   "desc": "Phóng thiên long vào tối đa 3 kẻ địch ở gần, mỗi thiên long gây 155/250/9999 (SMPT) sát thương phép.\r\n\r\nSau 4 lần thi triển, Cuồng Phong Thiên Giới bao phủ đấu trường, gây 1800/2700/9000 (SMPT) sát thương phép lên tất cả kẻ địch trong 45 giây."
+   "desc": "Phóng thiên long vào tối đa 3 kẻ địch ở gần, mỗi thiên long gây 155/250/9999 (SMPT) sát thương phép.\r\n\r\nSau 4 lần thi triển, Cuồng Phong Thiên Giới bao phủ đấu trường, gây 1950/3000/9000 (SMPT) sát thương phép lên tất cả kẻ địch trong 45 giây."
   },
   "unlockLevel": null,
   "unlock": "Earn 25 interest while fielding Xayah."
@@ -923,8 +923,8 @@
    "startMana": 4
   },
   "ability": {
-   "name": "String Quartet",
-   "desc": "Passive: Convert 1% bonus Attack Speed into 0.8% Attack Damage.\r\n\r\nAttacks summon violins that attack in unison, dealing 27/41/124 (SMCK) physical damage and Captivating the target for 4 seconds. Every 4th attack is empowered, dealing 94/141/848 (SMCK+SMPT) physical damage and resetting the violins.\r\n\r\nOn the 4th sequence onwards, all violins remain out, Jhin gains infinite range, and attacks pierce, dealing 60% reduced damage for each target hit."
+   "name": "Tứ Tấu Đàn Dây",
+   "desc": "Nội Tại: Chuyển hóa 1% Tốc Độ Đánh cộng thêm thành 0,8% Sức Mạnh Công Kích.\r\n\r\nCác đòn đánh triệu hồi những cây vĩ cầm cùng lúc tấn công, gây 25/38/124 (SMCK) sát thương vật lý và Mê Hoặc mục tiêu trong 4 giây. Mỗi đòn đánh thứ 4 được cường hóa, gây 94/141/848 (SMCK+SMPT) sát thương vật lý và đặt lại các cây vĩ cầm.\r\n\r\nTừ chuỗi thứ 4 trở đi, tất cả vĩ cầm sẽ ở lại, Jhin nhận được tầm đánh vô hạn và đòn đánh xuyên thấu, gây sát thương giảm đi 60% với mỗi mục tiêu trúng đòn."
   },
   "unlockLevel": null,
   "unlock": null
@@ -954,10 +954,10 @@
   },
   "ability": {
    "name": "Boom Boom POW POW",
-   "desc": "Rapidly fire ? missiles at nearby enemies, each dealing 49/74/330 (SMCK+SMPT) physical damage."
+   "desc": "Bắn liên tục ? tên lửa vào những kẻ địch ở gần, mỗi quả gây 49/74/380 (SMCK+SMPT) sát thương vật lý."
   },
   "unlockLevel": 7,
-  "unlock": "3 items on an Ionic Spark or Hitmaker Champion."
+  "unlock": "3 items on an Ionic Spark or Hitmaker champion."
  },
  {
   "id": "DA_Kaisa19",
@@ -983,7 +983,7 @@
    "startMana": 0
   },
   "ability": {
-   "name": "Make it Rain",
+   "name": "Mưa Đạn",
    "desc": "Nội Tại: Cứ mỗi 3 đòn đánh, bắn 3 tên lửa gây 39/59/95 (SMCK+SMPT) sát thương vật lý. \r\n\r\nKích Hoạt: Nhận 15% Tốc Độ Đánh cho đến hết giao tranh."
   },
   "unlockLevel": null,
@@ -1014,7 +1014,7 @@
   },
   "ability": {
    "name": "Khúc Cầu Hồn",
-   "desc": "Sau một khoảng trễ ngắn, gây 440/660/930 (SMPT) sát thương phép lên mục tiêu hiện tại. Nếu hạ gục mục tiêu, tái kích hoạt kỹ năng này với 70% hiệu lực."
+   "desc": "Sau một khoảng trễ ngắn, gây 440/660/1000 (SMPT) sát thương phép lên mục tiêu hiện tại. Nếu hạ gục mục tiêu, tái kích hoạt kỹ năng này với 70% hiệu lực."
   },
   "unlockLevel": null,
   "unlock": null
@@ -1044,7 +1044,7 @@
   },
   "ability": {
    "name": "Bản Sonata Lưỡi Kiếm",
-   "desc": "Xoay tròn, chém những kẻ địch liền kề gây 120/180/285 (SMPT) sát thương phép. Sau đó, xẻ thịt mục tiêu hiện tại, gây 240/360/575 (SMPT) sát thương phép lên chúng. Kẻ địch trúng chiêu bị Mê Hoặc trong 5 giây.\r\n\r\nKẻ địch bị Mê Hoặc sẽ trao hiệu ứng thưởng cho tướng Cổ Điển."
+   "desc": "Xoay tròn, chém những kẻ địch liền kề gây 120/180/285 (SMPT) sát thương phép. Sau đó, xẻ thịt mục tiêu hiện tại, gây 240/360/610 (SMPT) sát thương phép lên chúng. Kẻ địch trúng chiêu bị Mê Hoặc trong 8 giây.\r\n\r\nKẻ địch bị Mê Hoặc sẽ trao hiệu ứng thưởng cho tướng Cổ Điển."
   },
   "unlockLevel": null,
   "unlock": null
@@ -1074,10 +1074,10 @@
   },
   "ability": {
    "name": "Bậc Thang Tới Địa Ngục",
-   "desc": "Nội Tại: Đòn đánh gây thêm 40/60/500 (SMPT) sát thương phép.\r\n\r\nKích Hoạt: Trong 4 giây, nhận 80% Tốc Độ Đánh, tầm đánh vô hạn và triệu hồi một thanh kiếm với mỗi đòn đánh. Sau đó, trút mưa kiếm xuống mục tiêu, gây 180/270/2000 (SMPT) lên tất cả kẻ địch trong phạm vi 2 ô, cộng thêm 37/55/400 (SMPT) sát thương phép lên mục tiêu với mỗi thanh kiếm."
+   "desc": "Nội Tại: Đòn đánh gây thêm 45/67/500 (SMPT) sát thương phép.\r\n\r\nKích Hoạt: Trong 4 giây, nhận 80% Tốc Độ Đánh, tầm đánh vô hạn và triệu hồi một thanh kiếm với mỗi đòn đánh. Sau đó, trút mưa kiếm xuống mục tiêu, gây 180/270/2000 (SMPT) lên tất cả kẻ địch trong phạm vi 2 ô, cộng thêm 42/63/480 (SMPT) sát thương phép lên mục tiêu với mỗi thanh kiếm."
   },
   "unlockLevel": 7,
-  "unlock": "4 unique Pentakill or Swiftstriker Champions."
+  "unlock": "4 unique Pentakill or Swiftstriker champions."
  },
  {
   "id": "DA_Kayn19",
@@ -1104,7 +1104,7 @@
   },
   "ability": {
    "name": "Bóng Đêm Huyền Bí",
-   "desc": "Dash and swipe, dealing 130/200/315 (SMCK+SMPT) physical damage to enemies in a 2 hex line.\r\n\r\nHeartsteel Upgrade: At 70% Health, turn into the Shadow Assassin, briefly becoming untargetable and dealing 35% bonus magic damage for the rest of combat."
+   "desc": "Lướt tới và chém, gây 120/185/285 (SMCK+SMPT) sát thương vật lý lên kẻ địch trong một đường thẳng 2 ô.\r\n\r\nNâng Cấp Heartsteel: Ở mức 70% Máu, biến thành Sát Thủ Bóng Tối, trở nên không thể bị chỉ định trong thoáng chốc và gây thêm 35% sát thương phép cho đến hết giao tranh."
   },
   "unlockLevel": null,
   "unlock": null
@@ -1134,7 +1134,7 @@
   },
   "ability": {
    "name": "Điện Giật",
-   "desc": "Passive: Reduce all incoming damage by 12/15/19 (SMPT). Every second, zap adjacent enemies, dealing 12/18/30 (SMPT) magic damage."
+   "desc": "Nội Tại: Giảm tất cả sát thương nhận vào đi 13/16/21 (SMPT). Mỗi giây, giật sét những kẻ địch liền kề, gây 12/18/30 (SMPT) sát thương phép."
   },
   "unlockLevel": null,
   "unlock": null
@@ -1163,8 +1163,8 @@
    "startMana": 40
   },
   "ability": {
-   "name": "Pump It Up!",
-   "desc": "Nội Tại: Kobuko mạnh nhất của bạn nhận Máu cộng thêm bằng 85% lượng Phấn Khích Hyperpop của bạn. (Máu Hiện Tại: ?)\r\n\r\nKích Hoạt: Tăng Cường Sức Mạnh trong 8 giây, hồi 57/67/92 (Máu+SMPT) máu mỗi giây."
+   "name": "Khuấy Động Nào!",
+   "desc": "Nội Tại: Kobuko mạnh nhất của bạn nhận Máu cộng thêm bằng 75% lượng Phấn Khích Hyperpop của bạn. (Máu Hiện Tại: ?)\r\n\r\nKích Hoạt: Tăng Cường Sức Mạnh trong 8 giây, hồi 42/52/67 (Máu+SMPT) máu mỗi giây."
   },
   "unlockLevel": null,
   "unlock": "2-star Ziggs with 1 item"
@@ -1194,7 +1194,7 @@
   },
   "ability": {
    "name": "Đến Rồi Đây!",
-   "desc": "Gain 550/650/800 (SMPT) Shield for 4 seconds. Charge and push the target, Stunning them and other enemies hit for 1.25 seconds. Then slam them, dealing 150/225/360 (SMCK) physical damage. After charging, Taunt nearby enemies.\r\n\r\nHeartsteel Upgrade: Gain 2525 Armor and Magic Resist and deal 50/75/120 (Giáp+Kháng phép)50/75/120 (Giáp+Kháng phép) bonus physical damage on attack."
+   "desc": "Nhận 550/650/800 (SMPT) Lá Chắn trong 4 giây. Lao tới và đẩy lùi mục tiêu, Làm Choáng chúng và những kẻ địch khác trúng chiêu trong 1.25 giây. Sau đó đập mạnh chúng, gây 150/225/360 (SMCK) sát thương vật lý. Sau khi lao tới, Khiêu Khích những kẻ địch ở gần.\r\n\r\nNâng Cấp Heartsteel: Nhận 2525 Giáp & Kháng Phép và gây 50/75/120 (Giáp+Kháng phép)50/75/120 (Giáp+Kháng phép) sát thương vật lý cộng thêm trên đòn đánh."
   },
   "unlockLevel": null,
   "unlock": null
@@ -1254,7 +1254,7 @@
   },
   "ability": {
    "name": "Màn Trình Diễn Ánh Sáng Đồng Bộ",
-   "desc": "Nhận 600/750/2000 (SMPT) Lá Chắn trong 4 giây Gọi xuống 7 tia mad lions - msi 2023 lên kẻ địch xung quanh, mỗi tia gây 50/75/2000 (SMPT) sát thương phép và giảm Kháng Phép của mục tiêu đi 4."
+   "desc": "Nhận 625/775/2000 (SMPT) Lá Chắn trong 4 giây Gọi 7 tia sáng giáng xuống kẻ địch xung quanh, mỗi tia gây 50/75/1500 (SMPT) sát thương phép và giảm Kháng Phép của mục tiêu đi 4."
   },
   "unlockLevel": null,
   "unlock": null
@@ -1284,7 +1284,7 @@
   },
   "ability": {
    "name": "Chúng Tôi Yêu K/DA",
-   "desc": "Heal 280/350/550 (SMPT) Health and strike the target, dealing 120/180/270 (SMPT) magic damage to enemies in a 1 Hex circle and 10% Weakening them for 5 seconds. \r\n\r\nWeaken: Reduce Damage Dealt"
+   "desc": "Hồi 305/375/575 (SMPT) Máu và tấn công mục tiêu, gây 120/180/270 (SMPT) sát thương phép lên kẻ địch trong bán kính 1 ô và gây Suy Yếu 10% lên chúng trong 5 giây.\r\n\r\nSuy Yếu: giảm Khuếch Đại Sát Thương"
   },
   "unlockLevel": null,
   "unlock": null
@@ -1306,14 +1306,14 @@
    "armor": 65,
    "mr": 65,
    "ad": 10,
-   "as": 0.9,
+   "as": 0.85,
    "range": 1,
-   "mana": 30,
+   "mana": 25,
    "startMana": 0
   },
   "ability": {
    "name": "Truy Đuổi Tội Lỗi (Bài Hát Đinh Hồn)",
-   "desc": "Passive: Attacks deal 45/68/500 (SMPT) bonus magic damage. All damage Locke deals to enemies is increased by 15% for each mark he has applied to them.\r\n\r\nActive: Hurl 3 Soul Nails at the furthest enemy within 4 hexes, each dealing 15/22/400 (SMPT) magic damage and marking all enemies hit. Then, teleport to the enemy and deal 135/205/2000 (SMPT) magic damage."
+   "desc": "Nội Tại: Đòn đánh gây thêm 50/75/500 (SMPT) sát thương phép. Mọi sát thương Locke gây lên kẻ địch được tăng thêm 15% với mỗi dấu ấn hắn đã đặt lên chúng.\r\n\r\nKích Hoạt: Phóng 3 Đinh Hồn vào kẻ địch xa nhất trong phạm vi 4 ô, mỗi chiếc gây 15/22/400 (SMPT) sát thương phép và đánh dấu mọi kẻ địch trúng chiêu. Sau đó, dịch chuyển đến kẻ địch đó và gây 125/185/2500 (SMPT) sát thương phép."
   },
   "unlockLevel": null,
   "unlock": null
@@ -1344,7 +1344,7 @@
   },
   "ability": {
    "name": "Truy Cùng Diệt Tận",
-   "desc": "Lướt tới một ô gần đó, sau đó bắn 2 phát vào mục tiêu, mỗi phát gây 88/132/198 (SMCK+SMPT) sát thương vật lý."
+   "desc": "Lướt tới một ô gần đó, sau đó bắn 2 phát vào mục tiêu, mỗi phát gây 98/147/223 (SMCK+SMPT) sát thương vật lý."
   },
   "unlockLevel": null,
   "unlock": null
@@ -1374,10 +1374,10 @@
   },
   "ability": {
    "name": "Cô Nàng Phấn Khích",
-   "desc": "Rotate between 2 effects:\r\n\r\nWhimsy!: Grant an ally 80%/90%/100% (SMPT) decaying Attack Speed and 20/30/45 (SMPT) magic damage on hit for 5 seconds. \r\n\r\nWild Growth: Increase an ally's Health by 175/260/395 (SMPT) for 5 seconds. While active, adjacent enemies take 20/30/45 (SMPT) magic damage each second."
+   "desc": "Luân phiên giữa 2 hiệu ứng:\r\n\r\nBiến Hóa!: Cho một đồng minh 80%/90%/100% (SMPT) Tốc Độ Đánh giảm dần và 20/30/45 (SMPT) sát thương phép trên đòn đánh trong 5 giây. \r\n\r\nKhổng Lồ Hóa: Tăng Máu của một đồng minh thêm 175/260/395 (SMPT) trong 5 giây. Khi đang kích hoạt, kẻ địch liền kề nhận 20/30/45 (SMPT) sát thương phép mỗi giây."
   },
   "unlockLevel": null,
-  "unlock": "Have your Hyperpop Champions cast 10 times with the trait active."
+  "unlock": "Have your Hyperpop champions cast 10 times with the trait active."
  },
  {
   "id": "DA_Lux19",
@@ -1429,12 +1429,12 @@
    "ad": 35,
    "as": 0.8,
    "range": 4,
-   "mana": 50,
+   "mana": 55,
    "startMana": 0
   },
   "ability": {
    "name": "Tạp Âm Cấm Kỵ",
-   "desc": "Bắn một tia năng lượng vào mục tiêu trong 2 giây, gây 325/485/815 (SMPT) sát thương phép. Năng lượng phát nổ 4 lần theo nhịp, Cào Xé kẻ địch 30% trong phạm vi 1 ô trong 4 giây và gây 40/60/110 (SMPT) sát thương phép mỗi lần nổ.\r\n\r\nCào Xé: Giảm Kháng Phép"
+   "desc": "Bắn một tia năng lượng vào mục tiêu trong 2 giây, gây 275/415/660 (SMPT) sát thương phép. Năng lượng phát nổ 4 lần theo nhịp, Cào Xé kẻ địch 30% trong phạm vi 1 ô trong 4 giây và gây 36/54/86 (SMPT) sát thương phép mỗi lần nổ.\r\n\r\nCào Xé: giảm Kháng Phép"
   },
   "unlockLevel": null,
   "unlock": null
@@ -1457,14 +1457,14 @@
    "armor": 40,
    "mr": 40,
    "ad": 30,
-   "as": 0.75,
+   "as": 0.8,
    "range": 4,
    "mana": 40,
    "startMana": 0
   },
   "ability": {
    "name": "Chuỗi Blues",
-   "desc": "Bắn 30 tia năng lượng chia cho 3 kẻ địch gần nhất, mỗi tia gây 18/28/200 (SMPT) sát thương phép và gây 1 cộng dồn Xanh Lam. Với mỗi 3 cộng dồn Xanh Lam, kẻ địch chịu thêm 5% sát thương từ Kỹ Năng này."
+   "desc": "Bắn 30 tia năng lượng chia cho 3 kẻ địch gần nhất, mỗi tia gây 19/29/200 (SMPT) sát thương phép và gây 1 cộng dồn Blues. Với mỗi 3 cộng dồn Blues, kẻ địch chịu thêm 5% sát thương từ Kỹ Năng này."
   },
   "unlockLevel": null,
   "unlock": null
@@ -1486,15 +1486,15 @@
    "hp": 900,
    "armor": 45,
    "mr": 45,
-   "ad": 80,
-   "as": 0.8,
+   "ad": 85,
+   "as": 0.85,
    "range": 4,
    "mana": 50,
    "startMana": 0
   },
   "ability": {
    "name": "Phù Thủy Bi Lăn",
-   "desc": "Bắn 1 viên bi lăn về phía mục tiêu, gây 155/235/2245 (SMCK+SMPT) sát thương vật lý. Sau khi trúng 1 kẻ địch, nó tiếp tục nảy cho đến khi gây sát thương lên kẻ địch 12 lần, mỗi lần trúng giảm 30% sát thương. (Sát thương tối thiểu: 20%)"
+   "desc": "Bắn 1 viên bi lăn về phía mục tiêu, gây 165/250/2245 (SMCK+SMPT) sát thương vật lý. Sau khi trúng 1 kẻ địch, nó tiếp tục nảy cho đến khi gây sát thương lên kẻ địch 12 lần, mỗi lần trúng giảm 30% sát thương. (Sát thương tối thiểu: 20%)"
   },
   "unlockLevel": null,
   "unlock": null
@@ -1504,7 +1504,7 @@
   "name": "Mordekaiser",
   "nameEn": "Mordekaiser",
   "cost": 5,
-  "code": null,
+  "code": "44b",
   "traits": [
    "DA_Pentakill19"
   ],
@@ -1526,14 +1526,14 @@
    "desc": "Nhận 40% Chống Chịu trong thời gian ngắn. Triệu hồi một móng vuốt gây 100/150/800 (SMPT) sát thương phép trên một đường thẳng cực rộng. 4 kẻ địch gần nhất chịu thêm 25% sát thương và bị kéo về phía Mordekaiser.\r\n\r\nTrong phần còn lại của giao tranh, nhận 20% Hút Máu Toàn Phần, tăng 1 Tầm Đánh và thay thế đòn đánh bằng cú nện gây 300/480/3000 (SMPT) sát thương phép lên mục tiêu và 70/105/1500 (SMPT) sát thương lên những kẻ địch khác trong phạm vi 2 ô."
   },
   "unlockLevel": null,
-  "unlock": "10 unique star levels of Pentakill"
+  "unlock": "9 unique star levels of Pentakill."
  },
  {
   "id": "DA_Nasus19",
   "name": "Nasus",
   "nameEn": "Nasus",
   "cost": 2,
-  "code": null,
+  "code": "44a",
   "traits": [
    "DA_Virtuosos19",
    "DA_Bodyguard19"
@@ -1553,7 +1553,7 @@
   },
   "ability": {
    "name": "Hộ Thần Nghệ Thuật",
-   "desc": "Tạo ra một vùng ảnh hưởng tráng lệ rộng 2 ô, tồn tại trong 5 giây. Trong thời gian hiệu lực, Nasus hồi 100/150/250 (SMPT) máu mỗi giây và các đồng minh trong vùng được hồi 25/35/60 (SMPT) máu. Kẻ địch chịu 30/45/70 (SMPT) sát thương phép và bị Mê Hoặc nếu có Máu tối đa thấp hơn Nasus.\r\n\r\nKẻ địch bị Mê Hoặc sẽ trao hiệu ứng thưởng cho tướng Cổ Điển."
+   "desc": "Tạo ra một vùng ảnh hưởng tráng lệ rộng 2 ô, tồn tại trong 5 giây. Trong thời gian hiệu lực, Nasus hồi 100/130/225 (SMPT) máu mỗi giây và các đồng minh trong vùng được hồi 20/30/50 (SMPT) máu. Kẻ địch chịu 30/45/70 (SMPT) sát thương phép và bị Mê Hoặc nếu có Máu tối đa thấp hơn Nasus.\r\n\r\nKẻ địch bị Mê Hoặc sẽ trao hiệu ứng thưởng cho tướng Cổ Điển."
   },
   "unlockLevel": null,
   "unlock": null
@@ -1583,8 +1583,8 @@
    "startMana": 0
   },
   "ability": {
-   "name": "K/DA Fan Club",
-   "desc": "Convene the K/DA fan club, throwing 3 confetti streams at target that each deal 75/115/175 (SMPT) magic damage. If they kill, permanently gain 1% Ability Power.\r\n\r\nCurrent Bonus: ? Ability Power"
+   "name": "Fan Club K/DA",
+   "desc": "Triệu tập câu lạc bộ người hâm mộ K/DA, ném 3 dải hoa giấy vào mục tiêu, mỗi dải gây 70/105/155 (SMPT) sát thương phép. Nếu chúng hạ gục kẻ địch, vĩnh viễn nhận 1% Sức Mạnh Phép Thuật.\r\n\r\nThưởng Hiện Tại: ? Sức Mạnh Phép Thuật"
   },
   "unlockLevel": null,
   "unlock": null
@@ -1613,8 +1613,8 @@
    "startMana": 20
   },
   "ability": {
-   "name": "Tiệc Vồ/Vũ Điệu Đời Thường",
-   "desc": "Tiệc Vồ Mồi: Vồ 4 lần lên kẻ địch, gây 125/185/1500 (SMPT) sát thương phép, tăng thêm 40% với mỗi cú vồ.\r\n\r\nVũ Điệu Đời Thường: Hồi 325/500/2000 (SMPT) Máu. Phóng một ngọn giáo vào mục tiêu, gây 360/540/3000 (SMPT) sát thương phép và rải 3 bông hoa quanh chúng. Hoa gây 80/120/500 (SMPT) sát thương phép lên kẻ địch trong bán kính 1 ô sau một khoảng trễ ngắn.\r\n\r\nThi triển Tiệc Vồ Mồi ở Dạng Báo và Vũ Điệu Đời Thường ở Dạng Người."
+   "name": "Tiệc Vồ Mồi/Vũ Điệu Đời Thường",
+   "desc": "Tiệc Vồ Mồi: Vồ 4 lần lên kẻ địch, gây 150/225/2000 (SMPT) sát thương phép, tăng thêm 40% với mỗi cú vồ.\r\n\r\nVũ Điệu Đời Thường: Hồi 350/525/2000 (SMPT) Máu. Phóng một ngọn giáo vào mục tiêu, gây 360/540/3000 (SMPT) sát thương phép và rải 3 bông hoa quanh chúng. Hoa gây 80/120/500 (SMPT) sát thương phép lên kẻ địch trong bán kính 1 ô sau một khoảng trễ ngắn.\r\n\r\nThi triển Tiệc Vồ Mồi ở Dạng Báo và Vũ Điệu Đời Thường ở Dạng Người."
   },
   "unlockLevel": null,
   "unlock": null
@@ -1644,7 +1644,7 @@
   },
   "ability": {
    "name": "Đã đến giờ nhảy Disco!",
-   "desc": "Nhận Hồi Năng Lượng. Chậm rãi lăn quanh một Biểu cảm động Bạn Vừa Mới?, gây ? sát thương phép lên tất cả kẻ địch mà nó đi qua.Kích hoạt: Trong phần còn lại của giao tranh, di chuyển nhanh hơn và tăng kích thước cũng như sát thương của Biểu cảm động Bạn Vừa Mới? lên 30%."
+   "desc": "Nội Tại: Nhận 10 Hồi Năng Lượng. Từ từ lăn một quả cầu disco, gây ? sát thương phép lên tất cả kẻ địch nó đi qua.\r\n\r\nKích Hoạt: Trong thời gian giao tranh còn lại, di chuyển nhanh hơn, đồng thời tăng kích thước cũng như sát thương của quả cầu disco thêm 30%."
   },
   "unlockLevel": null,
   "unlock": null
@@ -1698,17 +1698,17 @@
    "armor": 65,
    "mr": 65,
    "ad": 70,
-   "as": 0.9,
+   "as": 0.85,
    "range": 1,
    "mana": 30,
    "startMana": 0
   },
   "ability": {
    "name": "Hành Quyết Tới Đây",
-   "desc": "Nội Tại: Mỗi khi 1 kẻ địch tụt xuống dưới 10%/10%/93% (SMPT) Máu tối đa, lập tức thi triển lên chúng, rồi lướt về mục tiêu hiện tại.\r\n\r\nKích Hoạt: Gây 320/515/4000 (SMCK) sát thương vật lý lên mục tiêu và 130/215/800 (SMCK) lên tất cả kẻ địch khác theo hình chữ X. Hành quyết mọi kẻ địch dưới 10%/10%/93% (SMPT) Máu."
+   "desc": "Nội Tại: Mỗi khi 1 kẻ địch tụt xuống dưới 10%/10%/93% (SMPT) Máu tối đa, lập tức thi triển lên chúng, rồi lướt về mục tiêu hiện tại.\r\n\r\nKích Hoạt: Gây 300/470/4000 (SMCK) sát thương vật lý lên mục tiêu và 90/135/800 (SMCK) lên tất cả kẻ địch khác theo hình chữ X. Hành quyết mọi kẻ địch dưới 10%/10%/93% (SMPT) Máu."
   },
   "unlockLevel": 7,
-  "unlock": "Have 85 or more Gold at the end of combat."
+  "unlock": "Have 85 or more gold at the end of combat."
  },
  {
   "id": "DA_Qiyana19",
@@ -1735,7 +1735,7 @@
   },
   "ability": {
    "name": "Danh Sách Nhạc Ngẫu Nhiên",
-   "desc": "Nội Tại: Vòng của Qiyana thay đổi màu sắc theo chu kỳ, ban cho kỹ năng của cô các hiệu ứng thưởng khác nhau.\r\n\r\nKích Hoạt: Lướt đi để tấn công những kẻ địch trên một đường thẳng, gây 225/335/510 (SMCK+SMPT) sát thương vật lý lên mục tiêu và 113/168/255 (SMCK+SMPT) sát thương lên những kẻ địch khác trúng chiêu.\r\n\r\nĐỏ: Gây 20% sát thương cộng thêm\r\nXanh Lá: Hồi máu bằng 20% lượng sát thương gây ra\r\nXanh Lam: Hoàn trả 10 năng lượng\r\nVàng: Nhận 1 vàng và áp dụng ngẫu nhiên một trong các hiệu ứng khác. (Vàng Nhận Được: ?)"
+   "desc": "Nội Tại: Vòng của Qiyana thay đổi màu sắc theo chu kỳ, ban cho Kỹ Năng của cô các hiệu ứng thưởng.\r\n\r\nKích Hoạt: Lướt đi để tấn công những kẻ địch trên một đường thẳng, gây 240/360/545 (SMCK+SMPT) sát thương vật lý lên mục tiêu và 120/180/273 (SMCK+SMPT) sát thương lên những kẻ địch khác trúng chiêu.\r\n\r\nĐỏ: Gây 20% sát thương cộng thêm\r\nXanh Lá: Hồi máu bằng 20% lượng sát thương gây ra\r\nXanh Lam: Hoàn trả 10 Năng Lượng\r\nVàng: Nhận 1 vàng và áp dụng ngẫu nhiên một hiệu ứng khác. (Vàng Nhận Được: ?)"
   },
   "unlockLevel": null,
   "unlock": null
@@ -1765,7 +1765,7 @@
   },
   "ability": {
    "name": "Bay Lượn Như Chim Công",
-   "desc": "Lao tới một nhóm kẻ địch gần đó, sau đó hất 8 lông vũ chia đều cho các kẻ địch trong phạm vi 1 ô, mỗi chiếc gây 100/180/2400 (SMPT) sát thương phép.LCK Mùa Xuân 2023 chính đánh trúng kẻ địch trong phạm vi 2 ô và hất tung chúng trong chốc lát."
+   "desc": "Lướt một nhóm kẻ địch gần đó, sau đó phóng ra 8 lông vũ chia đều cho các kẻ địch trong phạm vi 1 ô, mỗi chiếc gây 125/210/2400 (SMPT) sát thương phép.\r\n\r\nRakan chính đánh trúng kẻ địch trong phạm vi 2 ô và hất tung chúng lên trong giây lát."
   },
   "unlockLevel": null,
   "unlock": "Win 4 combats in a row at Level 8+ / Lose 3 combats in a row at Level 8+"
@@ -1784,18 +1784,18 @@
   "icon": "https://cdn.metatft.com/file/metatft/champions/da_rell19.png",
   "pool": 9,
   "stats": {
-   "hp": 1300,
+   "hp": 1400,
    "armor": 65,
    "mr": 65,
    "ad": 50,
    "as": 0.7,
    "range": 1,
    "mana": 100,
-   "startMana": 30
+   "startMana": 40
   },
   "ability": {
    "name": "Pháo Nhịp Điệu / Kim Mã Chiến",
-   "desc": "Rhythm Blaster: For 4 seconds, gain 600/725/2000 (SMPT) Shield and summon 3 speakers. Each second, they blast a wave of sound, dealing 104/156/1950 (Giáp+Kháng phép) magic damage to enemies hit.\r\n\r\nMetal Pony Club: Slam into a crowd of enemies, dealing 125/187/39000 (Giáp+Kháng phép) magic damage to the center enemy and 187/281/39000 (Giáp+Kháng phép) damage split among enemies within 2 hexes.\r\n\r\nCasts Rhythm Blaster while unmounted and Metal Pony Club while mounted."
+   "desc": "Pháo Nhịp Điệu: Trong 4 giây, nhận 650/800/2000 (SMPT) Lá Chắn và triệu hồi 3 chiếc loa. Mỗi giây, chúng phát ra một đợt sóng âm, gây 104/156/1950 (Giáp+Kháng phép) sát thương phép lên kẻ địch trúng chiêu.\r\n\r\nKim Mã Chiến: Lao vào đám đông kẻ địch, gây 125/187/39000 (Giáp+Kháng phép) sát thương phép lên kẻ địch ở trung tâm và 187/281/39000 (Giáp+Kháng phép) sát thương chia ra cho các kẻ địch trong phạm vi 2 ô.\r\n\r\nThi triển Pháo Nhịp Điệu khi không cưỡi ngựa và Kim Mã Chiến khi đang cưỡi ngựa."
   },
   "unlockLevel": null,
   "unlock": null
@@ -1824,8 +1824,8 @@
    "startMana": 0
   },
   "ability": {
-   "name": "Hostile Measures",
-   "desc": "Bắn 1 khuông nhạc vào mục tiêu, áp dụng 2 cộng dồn Độc Tố. Các cộng dồn Độc Tố gây 160/240/580 (SMPT) sát thương phép trong 15 giây. Ngoài ra, áp dụng 1 cộng dồn Độc Tố lên 2 kẻ địch ở gần, ưu tiên những kẻ địch chưa bị trúng độc.\r\n\r\nKẻ địch bị Mê Hoặc trong 3 giây khi trúng Độc Tố, tăng lên 9 giây nếu cấp sao của chúng thấp hơn của Renata.\r\n\r\nKẻ địch bị Mê Hoặc trao hiệu ứng thưởng cho các tướng Cổ Điển."
+   "name": "Biện Pháp Thù Địch",
+   "desc": "Bắn 1 khuông nhạc vào mục tiêu, áp dụng 2 cộng dồn Độc Tố. Các cộng dồn Độc Tố gây 160/240/580 (SMPT) sát thương phép trong 15 giây. Ngoài ra, áp dụng 1 cộng dồn Độc Tố lên 2 kẻ địch ở gần, ưu tiên những kẻ địch chưa bị trúng độc.\r\n\r\nKẻ địch bị Mê Hoặc trong 3 giây khi trúng Độc Tố, tăng lên 6 giây nếu cấp sao của chúng thấp hơn của Renata.\r\n\r\nKẻ địch bị Mê Hoặc trao hiệu ứng thưởng cho các tướng Cổ Điển."
   },
   "unlockLevel": null,
   "unlock": null
@@ -1854,7 +1854,7 @@
    "startMana": 60
   },
   "ability": {
-   "name": "Crocodile Rock",
+   "name": "Rock Cá Sấu",
    "desc": "Hóa lớn, nhận 180/230/325 (SMPT) Máu tối đa cho đến hết giao tranh. Sau đó xoay tròn, gây 176/221/316 (Máu+SMCK) sát thương vật lý lên những kẻ địch liền kề."
   },
   "unlockLevel": null,
@@ -1886,10 +1886,10 @@
   },
   "ability": {
    "name": "Bullets N' Roses",
-   "desc": "Nội Tại: Khi Samira chí mạng một kẻ địch, kẻ đó bị Mê Hoặc trong 3 giây.\r\n\r\nKích Hoạt: Bắn 10 viên đạn vào mục tiêu hiện tại, mỗi viên gây 42/48/95 (SMCK+SMPT) sát thương.\r\n\r\nNhững kẻ địch bị Mê Hoặc sẽ ban hiệu ứng thưởng cho tướng Cổ Điển."
+   "desc": "Nội Tại: Khi Samira chí mạng một kẻ địch, kẻ đó bị Mê Hoặc trong 7 giây.\r\n\r\nKích Hoạt: Bắn 10 viên đạn vào mục tiêu hiện tại, mỗi viên gây 35/53/79 (SMCK+SMPT) sát thương.\r\n\r\nNhững kẻ địch bị Mê Hoặc sẽ ban hiệu ứng thưởng cho tướng Cổ Điển."
   },
   "unlockLevel": null,
-  "unlock": "2 items on a Classical, Renegade, or Trickshot Champion."
+  "unlock": "2 items on a Classical, Renegade, or Trickshot champion."
  },
  {
   "id": "DA_Senna19",
@@ -1915,8 +1915,8 @@
    "startMana": 0
   },
   "ability": {
-   "name": "Reverberation Devastation",
-   "desc": "Bắn vào mục tiêu, gây 185/275/445 (SMCK+SMPT) sát thương vật lý và đánh dấu chúng. Nếu mục tiêu đã bị đánh dấu, thay vào đó kích nổ dấu ấn, gây 278/413/668 (SMCK+SMPT) sát thương.\r\n\r\nKhi kích nổ dấu ấn hoặc hạ gục kẻ địch bị đánh dấu, nhận 8% Khuếch Đại Sát Thương cho đến hết giao tranh."
+   "name": "Âm Dội Hủy Diệt",
+   "desc": "Bắn vào mục tiêu, gây 200/300/510 (SMCK+SMPT) sát thương vật lý và đánh dấu chúng. Nếu mục tiêu đã bị đánh dấu, thay vào đó kích nổ dấu ấn, gây 300/450/765 (SMCK+SMPT) sát thương.\r\n\r\nKhi kích nổ dấu ấn hoặc hạ gục kẻ địch bị đánh dấu, nhận 8% Khuếch Đại Sát Thương cho đến hết giao tranh."
   },
   "unlockLevel": null,
   "unlock": null
@@ -1975,7 +1975,7 @@
   },
   "ability": {
    "name": "Live My Life",
-   "desc": "Passive: Gain 30% more max Health from all sources.\r\n\r\nActive: Heal 228/238/248 (SMPT+Máu). Strike the target twice, dealing 49 (Máu) physical damage on each hit.\r\n\r\nHeartsteel Upgrade: Every 4 seconds, heal 4% max Health, increased by up to 100% based on missing Health."
+   "desc": "Nội Tại: Nhận thêm 30% Máu tối đa từ mọi nguồn.\r\n\r\nKích Hoạt: Hồi 228/238/248 (SMPT+Máu) Máu. Sau đó đánh mục tiêu hai lần, gây 49 (Máu) sát thương vật lý mỗi đòn.\r\n\r\nNâng Cấp Heartsteel: Mỗi 4 giây, hồi 4% Máu tối đa, tăng thêm tối đa 100% dựa trên Máu đã mất."
   },
   "unlockLevel": null,
   "unlock": null
@@ -2004,7 +2004,7 @@
   },
   "ability": {
    "name": "Long Lực",
-   "desc": "Passive: At 70% Health, transform into Dragon Form. While transformed, gain 300 max Health, 150% Attack Speed, and every 3rd attacks deals 100/150/3000 (SMPT) bonus magic damage in a 1 hex area.\r\n\r\nActive: Gain ? Shield for 4 seconds."
+   "desc": "Nội Tại: Ở 70% Máu, biến đổi thành Dạng Rồng. Khi biến hình, nhận 250 Máu tối đa, 150% Tốc Độ Đánh, và mỗi đòn đánh thứ 3 gây thêm 100/150/3000 (SMPT) sát thương phép trong phạm vi 1 ô.\r\n\r\nKích Hoạt: Nhận ? Lá Chắn trong 4 giây."
   },
   "unlockLevel": null,
   "unlock": null
@@ -2034,10 +2034,10 @@
   },
   "ability": {
    "name": "Nổi Lên",
-   "desc": "Nội Tại: Nhận từ 1 đến 4 Nhịp mỗi đòn đánh. Mỗi 4 giây, thi triển.\r\n\r\nKích Hoạt: Nhận 250/375/40000 (SMPT) Lá Chắn trong 3 giây và gây 100/150/4000 (SMCK) sát thương vật lý lên tất cả kẻ địch trong phạm vi 2 ô. Sau đó tấn công mục tiêu hiện tại 4 lần, mỗi lần gây 240/360/2600 (SMCK) sát thương vật lý + 12/18/350 (SMCK) cho mỗi Nhịp.\r\n\r\nSau khi tung ra 15 Nhịp, nhận 1 Ấn của một tộc/hệ bạn chưa kích hoạt và tăng số Nhịp cần thiết.\r\n\r\n(Nhịp đã tung: ?/15)"
+   "desc": "Nội Tại: Nhận từ 1 đến 4 Nhịp mỗi đòn đánh. Mỗi 4 giây, thi triển.\r\n\r\nKích Hoạt: Nhận 200/300/40000 (SMPT) Lá Chắn trong 3 giây và gây 100/150/4000 (SMCK) sát thương vật lý lên tất cả kẻ địch trong phạm vi 2 ô. Sau đó tấn công mục tiêu hiện tại 4 lần, mỗi lần gây 215/325/2600 (SMCK) sát thương vật lý + 10/15/350 (SMCK) cho mỗi Nhịp.\r\n\r\nSau khi tung ra 15 Nhịp, nhận 1 Ấn của một tộc/hệ bạn chưa kích hoạt và tăng số Nhịp cần thiết.\r\n\r\n(Nhịp đã tung: ?/15)"
   },
   "unlockLevel": 9,
-  "unlock": "Have 8 or more non-unique traits active"
+  "unlock": "Activate 9 or more non-unique traits."
  },
  {
   "id": "DA_Sona19",
@@ -2063,10 +2063,10 @@
   },
   "ability": {
    "name": "feat. Sona",
-   "desc": "Passive: Cannot attack, instead every 3 seconds, gain ? Mana, deal 120/180/1000 (SMPT) magic damage to the 3 nearest enemies, and 2 allies gain 40/65/9999 (SMPT) Shield for 3 seconds. Sona is Unstoppable.\r\n\r\nActive: Unleash a sonic wave across the battlefield, dealing 1500/2400/9999999 (SMPT) magic damage split between all enemies and Stunning them for 2 seconds. Allies gain 250/450/99999 (SMPT) Shield split amongst allies for 5 seconds."
+   "desc": "Nội Tại: Không thể tấn công, thay vào đó, mỗi 3 giây, nhận ? Năng Lượng, gây 120/180/1000 (SMPT) sát thương phép lên 3 kẻ địch gần nhất, và 2 đồng minh nhận 40/65/9999 (SMPT) Lá Chắn trong 3 giây. Sona đang trong trạng thái Không Thể Cản Phá.\r\n\r\nKích Hoạt: Phóng một đợt sóng âm khắp chiến trường, gây 1750/2750/9999999 (SMPT) sát thương phép chia ra cho mọi kẻ địch và Làm Choáng chúng trong 2 giây. Đồng minh nhận 300/650/99999 (SMPT) Lá Chắn chia ra cho các đồng minh trong 5 giây."
   },
   "unlockLevel": 10,
-  "unlock": "Collab Champions are inspired 15 times during player combat."
+  "unlock": "Collab champions are inspired 20 times during player combat."
  },
  {
   "id": "DA_Swain19",
@@ -2123,8 +2123,8 @@
    "startMana": 0
   },
   "ability": {
-   "name": "Serve's Up",
-   "desc": "Spike a volleyball at target, dealing 330/495/790 (SMPT) magic damage. It bounces to an enemy behind them with the least items, dealing 110/165/265 (SMPT) magic damage."
+   "name": "Giao Bóng",
+   "desc": "Đập 1 quả bóng chuyền vào mục tiêu, gây 350/525/850 (SMPT) sát thương phép. Bóng sẽ nảy sang kẻ địch có ít trang bị nhất phía sau mục tiêu, gây 110/165/265 (SMPT) sát thương phép."
   },
   "unlockLevel": null,
   "unlock": null
@@ -2154,10 +2154,10 @@
   },
   "ability": {
    "name": "Lướt Sóng Khán Giả",
-   "desc": "Ném 3 tảng đá vào mục tiêu, mỗi tảng gây 200/300/2000 (SMPT) sát thương phép.\r\n\r\nMỗi lần tung chiêu thứ 3, nhanh chóng đổi vị trí và thay vào đó lướt đi theo một đường thẳng. Kẻ địch trúng chiêu chịu sát thương phép bằng 160/240/2000 (SMPT) + 2%/3%/50% (SMPT) Máu tối đa và bị hất tung trong chốc lát."
+   "desc": "Ném 3 tảng đá vào mục tiêu, mỗi tảng gây 200/300/2000 (SMPT) sát thương phép.\r\n\r\nMỗi lần tung chiêu thứ 3, nhanh chóng đổi vị trí và thay vào đó lướt đi theo một đường thẳng. Kẻ địch trúng chiêu chịu sát thương phép bằng 160/240/2000 (SMPT) + 3%/4%/50% (SMPT) Máu tối đa và bị hất tung trong chốc lát."
   },
   "unlockLevel": null,
-  "unlock": "A Champion of each cost starts in a Beach Pop hex."
+  "unlock": "A champion of each cost starts in a Beach Pop hex."
  },
  {
   "id": "DA_Taric19",
@@ -2183,8 +2183,8 @@
    "startMana": 30
   },
   "ability": {
-   "name": "Âm Dội Du Dương",
-   "desc": "Grant 275/350/500 (SMPT) Shield to Taric and a nearby damaged ally for 4 seconds."
+   "name": "Âm Dội Dịu Êm",
+   "desc": "Trao 275/350/500 (SMPT) Lá Chắn cho Taric và 1 đồng đội chịu sát thương gần đó trong 4 giây."
   },
   "unlockLevel": null,
   "unlock": null
@@ -2214,7 +2214,7 @@
   },
   "ability": {
    "name": "Gây Sốt",
-   "desc": "Nội Tại: Đòn đánh áp dụng Lây Lan, gây 90/135/1337 (SMPT) sát thương phép trong 15 giây. Kẻ địch bị lây nhiễm sẽ biến thành thây ma khi bị hạ gục, tìm kiếm những kẻ địch chưa bị ảnh hưởng và phát nổ, gây 70/105/800 (SMPT) sát thương lên kẻ địch liền kề và áp dụng Lây Lan.\r\n\r\nKích Hoạt: Phóng ra một cây nấm áp dụng Lây Lan lên kẻ địch trong bán kính 3 ô và gây 530/800/13337 (SMPT) sát thương phép, giảm đi 20% với mỗi ô cách xa tâm."
+   "desc": "Nội Tại: Đòn đánh áp dụng Lây Lan, gây 85/130/1337 (SMPT) sát thương phép trong 15 giây. Kẻ địch bị lây nhiễm sẽ biến thành thây ma khi bị hạ gục, tìm kiếm những kẻ địch chưa bị ảnh hưởng và phát nổ, gây 70/105/800 (SMPT) sát thương lên kẻ địch liền kề và áp dụng Lây Lan.\r\n\r\nKích Hoạt: Phóng ra một cây nấm áp dụng Lây Lan lên kẻ địch trong bán kính 3 ô và gây 460/725/13337 (SMPT) sát thương phép, giảm đi 20% với mỗi ô cách xa tâm."
   },
   "unlockLevel": null,
   "unlock": "Collect 900 Hyperpop Hype."
@@ -2244,10 +2244,10 @@
   },
   "ability": {
    "name": "Con Đường Tăm Tối (Điệp Khúc)",
-   "desc": "Nội tại: Khi kẻ địch gây sát thương lên Thresh, chúng sẽ bị Mê Hoặc trong 12 giây nếu lượng Máu hiện tại của chúng thấp hơn Thresh.\r\n\r\nKích hoạt: Hồi phục 350/450/2000 (SMPT) Máu. Sau đó, hút 80/100/1200 (SMPT) Máu tối đa từ tối đa 3 kẻ địch gần đó trong 3 giây.\r\n\r\nCác tướng Cổ Điển có thể Thu Hút kẻ địch, nhận thêm hiệu ứng thưởng khi tấn công chúng."
+   "desc": "Nội Tại: Sau mỗi 6 giây, Mê Hoặc kẻ địch ở xa nhất chưa bị Mê Hoặc trong 12 giây.\r\n\r\nKích Hoạt: Hồi 320/440/2000 (SMPT) máu. Sau đó, hút 50/75/1000 (SMPT) Máu tối đa từ tối đa 3 kẻ địch gần đó trong 3 giây. Trong khi hút máu, nhận 15% Chống Chịu.\r\n\r\nKẻ địch bị Mê Hoặc sẽ trao hiệu ứng thưởng cho tướng Cổ Điển."
   },
   "unlockLevel": null,
-  "unlock": "Have enemies spend 275 seconds Captivated by Classical."
+  "unlock": "Enemies spend 275 seconds Captivated by Classical."
  },
  {
   "id": "DA_Tibbers19",
@@ -2272,11 +2272,11 @@
    "startMana": 40
   },
   "ability": {
-   "name": "Girl's Best Friend",
+   "name": "Bạn Thân Của Phái Đẹp",
    "desc": "Nội Tại: Khi còn 30% Máu hoặc khi Annie mạnh nhất của bạn bị hạ gục, trở nên điên cuồng, nhận 300 Máu tối đa, 100% Sức Mạnh Công Kích và 200% Tốc Độ Đánh giảm dần trong 6 giây.\r\n\r\nKích Hoạt: Nhận 550/650/800 (SMPT) Lá Chắn trong 4 giây. Nếu đang điên cuồng, làm mới lượng Tốc Độ Đánh đang giảm dần."
   },
   "unlockLevel": null,
-  "unlock": "2-star Annie with 1 item"
+  "unlock": "2-star Annie holding 1 item."
  },
  {
   "id": "DA_Tristana19",
@@ -2303,10 +2303,10 @@
   },
   "ability": {
    "name": "Kẻ Lắc Lư",
-   "desc": "Throw bombs at 3 nearby enemies and detonate them, each dealing 140/210/315 (SMCK+SMPT) physical damage. The final blast deals 280/420/630 (SMCK+SMPT) damage instead."
+   "desc": "Ném bom vào 3 kẻ địch ở gần và kích nổ chúng, mỗi quả gây 150/225/340 (SMCK+SMPT) sát thương vật lý. Vụ nổ cuối cùng, thay vào đó gây 300/450/680 (SMCK+SMPT) sát thương."
   },
   "unlockLevel": null,
-  "unlock": "Get 5 kills with Hyperpop Active"
+  "unlock": "Get 5 kills with Hyperpop active."
  },
  {
   "id": "DA_TwistedFate19",
@@ -2333,7 +2333,7 @@
   },
   "ability": {
    "name": "Cortado Biến Số",
-   "desc": "Passive: At Combat Start, draw a card for each champion in the shop. If your shop has refreshed this round, gain loot based on the cards drawn!\r\n\r\n1 or 2 of a Kind: 1 Gold\r\n3 of a Kind: Random champion\r\n4 of a Kind: Item Component\r\n5 of a Kind: Mystery Box!\r\n\r\nActive: The next 5 attacks gain 100% Attack Speed and are replaced with cards that deal 100/150/2000 (SMPT) magic damage to the target and 30/45/1000 (SMPT) magic damage to 2 nearby enemies."
+   "desc": "Nội Tại: Khi bắt đầu giao tranh, rút 1 lá bài cho mỗi tướng trong cửa hàng. Nếu cửa hàng của bạn đã được làm mới trong vòng này, nhận báu vật dựa trên các lá bài đã rút!\r\n\r\nĐơn hoặc Đôi: 1 Vàng\r\nBộ Ba: Tướng ngẫu nhiên\r\nTứ Quý: Hộp Bí Ẩn\r\nNgũ Quý: Hộp Bí Ẩn Hoàng Gia!\r\n\r\nKích Hoạt: 5 đòn đánh tiếp theo nhận 100% Tốc Độ Đánh và được thay thế bằng các lá bài gây 110/165/2000 (SMPT) sát thương phép lên mục tiêu và 30/45/1000 (SMPT) sát thương phép lên 2 kẻ địch ở gần."
   },
   "unlockLevel": null,
   "unlock": null
@@ -2363,7 +2363,7 @@
   },
   "ability": {
    "name": "Một Ngàn Mũi Tên",
-   "desc": "Fire a hail of arrows, dealing 260/390/590 (SMCK+SMPT) physical damage to the target and 130/195/295 (SMCK+SMPT) damage to adjacent enemies. 20% Slow them for 4 seconds.\r\n\r\nSlow: Reduce Attack Speed"
+   "desc": "Bắn một cơn mưa tên, gây 275/415/660 (SMCK+SMPT) sát thương vật lý lên mục tiêu và 138/208/330 (SMCK+SMPT) sát thương lên các kẻ địch liền kề. Làm Chậm chúng đi 20% trong 4 giây.\r\n\r\nLàm Chậm: Giảm Tốc Độ Đánh"
   },
   "unlockLevel": null,
   "unlock": null
@@ -2392,11 +2392,11 @@
    "startMana": 0
   },
   "ability": {
-   "name": "Darkest Hour",
-   "desc": "Passive: On cast or when hit, tumble and gain 25% (SMPT) Durability for 2 seconds. (4 second cooldown)\r\n\r\nActive: Gain demonic power, enhancing the next 3 attacks to deal 165/250/2000 (SMCK) physical damage + 1.5% of the target's max Health as true damage."
+   "name": "Thời Khắc Đen Tối Nhất",
+   "desc": "Nội Tại: Khi thi triển hoặc khi trúng đòn, nhào lộn và nhận 25% (SMPT) Chống Chịu trong 2 giây. (4 giây hồi chiêu)\r\n\r\nKích Hoạt: Nhận sức mạnh hắc ám, cường hóa 3 đòn đánh tiếp theo để gây 175/265/2400 (SMCK) sát thương vật lý + 1.5% Máu tối đa của mục tiêu dưới dạng sát thương chuẩn."
   },
   "unlockLevel": 7,
-  "unlock": "Field Rock for 3 combats."
+  "unlock": "5 unique star levels of Rock or Trickshot."
  },
  {
   "id": "DA_Vi19",
@@ -2423,7 +2423,7 @@
   },
   "ability": {
    "name": "Thả Beat Thôi Nào",
-   "desc": "Triệu hồi 2 nắm đấm ảo ảnh khổng lồ. Nhận 300/400/500 (SMPT) Lá Chắn trong 2 giây và ban 125/165/215 (SMPT) Lá Chắn cho 2 đồng minh ở gần. Nện mục tiêu 5 lần, mỗi lần gây 130/200/1000 (SMCK) sát thương vật lý lên mục tiêu và 35/55/400 (SMCK) sát thương lên tất cả kẻ địch khác trong phạm vi 2 ô.\r\n\r\nNâng Cấp EDM: Nện thêm một lần nữa và hồi máu bằng 15% lượng sát thương gây ra bởi kỹ năng này."
+   "desc": "Triệu hồi 2 nắm đấm ảo ảnh khổng lồ. Nhận 300/400/2500 (SMPT) Lá Chắn trong 2 giây và ban 125/165/215 (SMPT) Lá Chắn cho 2 đồng minh ở gần. Nện mục tiêu 5 lần, mỗi lần gây 130/200/1500 (SMCK) sát thương vật lý lên mục tiêu và 35/55/500 (SMCK) sát thương lên tất cả kẻ địch khác trong phạm vi 2 ô.\r\n\r\nNâng Cấp EDM: Nện thêm một lần nữa và hồi máu bằng 15% lượng sát thương gây ra bởi kỹ năng này."
   },
   "unlockLevel": null,
   "unlock": null
@@ -2446,7 +2446,7 @@
    "hp": 850,
    "armor": 55,
    "mr": 55,
-   "ad": 60,
+   "ad": 55,
    "as": 0.8,
    "range": 1,
    "mana": 40,
@@ -2454,7 +2454,7 @@
   },
   "ability": {
    "name": "Tách Biệt",
-   "desc": "Summon ? swords around the target. After a brief delay, impale them, dealing 37/56/89 (SMCK+SMPT) physical damage per sword.\r\n\r\nEvery 8 takedowns, gain a permanent sword. (Current Takedowns: ?)"
+   "desc": "Triệu hồi ? thanh kiếm xung quanh mục tiêu. Sau một khoảng trễ ngắn, các thanh kiếm đâm xuyên mục tiêu, mỗi thanh gây 29/45/70 (SMCK+SMPT) sát thương vật lý.\r\n\r\nMỗi 8 lần tham gia hạ gục, nhận 1 thanh kiếm vĩnh viễn. (Tham Gia Hạ Gục Hiện Tại: ?)"
   },
   "unlockLevel": null,
   "unlock": null
@@ -2484,10 +2484,10 @@
   },
   "ability": {
    "name": "Bóng Ma Nhà Hát",
-   "desc": "Nội tại: Khi một kẻ địch bị Cào Xé, chúng sẽ bị Thu Hút cho đến hết giao tranh.\r\n\r\nKích hoạt: Gây 120/180/999 (SMPT) sát thương phép lên 3 kẻ địch gần nhất, 20% Cào Xé chúng trong ? giây và hồi máu bằng ? lượng sát thương gây ra.\r\n\r\nCứ mỗi lần thi triển thứ 5, thả một chiếc đèn chùm xuống giữa sân đấu. Chiếc đèn gây 380/600/9999 (SMPT) sát thương phép lên tất cả kẻ địch, giảm đi 10% với mỗi ô mà chúng cách tâm chấn.\r\n\r\nCào Xé: Giảm Kháng Phép\r\nCác tướng Cổ Điển có thể Thu Hút kẻ địch, nhận thêm hiệu ứng thưởng khi tấn công chúng."
+   "desc": "Nội Tại: Nhận 30% Hút Máu Toàn Phần. Những kẻ địch Chịu Hiệu Ứng Bất Lợi sẽ bị Mê Hoặc.\r\n\r\nKích Hoạt: Gây 110/165/999 (SMPT) sát thương phép lên 3 kẻ địch gần nhất và Mê Hoặc chúng trong 3 giây.\r\n\r\nMỗi lần tung chiêu thứ 5, thả 1 chiếc đèn chùm xuống bàn đấu. Chiếc đèn gây 400/640/9999 (SMPT) sát thương phép lên tất cả kẻ địch, giảm đi 10% với mỗi ô khoảng cách tính từ tâm điểm.\r\n\r\nHiệu Ứng Bất Lợi: Thiêu Đốt, Vết Thương Sâu, Cào Xé, Phân Tách, Phá Năng Lượng, Suy Yếu, Làm Chậm, Tổn Thương"
   },
   "unlockLevel": 8,
-  "unlock": "Only 1 Champion in the two front rows of the battlefield."
+  "unlock": "Only 1 champion in the 2 front rows of the battlefield."
  },
  {
   "id": "DA_Wukong19",
@@ -2512,8 +2512,8 @@
    "startMana": 40
   },
   "ability": {
-   "name": "Những Mánh Khóe của Vô Số Kẻ Lừa Đảo Huyền Thoại",
-   "desc": "Hồi 508/608/2108 (Máu+SMPT) Máu và phóng ra 6 phân thân theo vòng tròn 2 ô rồi nhanh chóng quay lại. Các phân thân đánh cắp 5 Giáp và Kháng Phép từ những kẻ địch chúng đi qua và gây 30/45/3000 (SMCK) sát thương vật lý. Khi phân thân quay lại, Ngộ Không nhận được chỉ số chống chịu đã đánh cắp."
+   "name": "Thiên Biến Vạn Hóa",
+   "desc": "Hồi 483/558/2108 (Máu+SMPT) Máu và phóng ra 6 phân thân theo vòng tròn 2 ô rồi nhanh chóng quay lại. Các phân thân đánh cắp 5 Giáp và Kháng Phép từ những kẻ địch chúng đi qua và gây 30/45/2500 (SMCK) sát thương vật lý. Khi phân thân quay lại, Ngộ Không nhận được chỉ số chống chịu đã đánh cắp."
   },
   "unlockLevel": null,
   "unlock": "Allies deal 25000 damage while fielding Xayah."
@@ -2536,14 +2536,14 @@
    "armor": 40,
    "mr": 40,
    "ad": 55,
-   "as": 0.75,
+   "as": 0.8,
    "range": 4,
    "mana": 60,
    "startMana": 0
   },
   "ability": {
    "name": "Lông Vũ Bay Như Lá Trong Gió",
-   "desc": "Triệu hồi 30 lông vũ tấn công mục tiêu, mỗi chiếc gây 25/38/166 (SMCK+SMPT) sát thương vật lý và giảm 1 Giáp."
+   "desc": "Triệu hồi 30 lông vũ tấn công mục tiêu, mỗi chiếc gây 26/40/166 (SMCK+SMPT) sát thương vật lý và giảm 1 Giáp."
   },
   "unlockLevel": null,
   "unlock": null
@@ -2573,10 +2573,10 @@
   },
   "ability": {
    "name": "Trăng Trối",
-   "desc": "Lao tới và đâm về phía trước, gây 165/250/1400 (SMCK) sát thương vật lý lên kẻ địch theo đường thẳng.Mỗi lần tung chiêu thứ 3, hất tung mục tiêu và gây 400/600/2500 (SMCK) sát thương vật lý.\r\n\r\nSau đó đập chúng xuống, gây 210/315/1700 (SMCK+SMPT) sát thương vật lý lên kẻ địch trong phạm vi 1 Hex."
+   "desc": "Lướt tới và đâm kiếm về phía trước, gây 180/270/1400 (SMCK) sát thương vật lý lên kẻ địch theo đường thẳng.\r\n\r\nMỗi lần tung chiêu thứ 3, hất tung mục tiêu và gây 400/600/2500 (SMCK) sát thương vật lý. Sau đó, quật mục tiêu xuống gây 210/315/2200 (SMCK+SMPT) sát thương vật lý lên những kẻ địch trong phạm vi 1 Ô."
   },
   "unlockLevel": 7,
-  "unlock": "6 unique star levels of True Damage or Slayer Champions."
+  "unlock": "6 unique star levels of True Damage or Slayer champions."
  },
  {
   "id": "DA_Yone19",
@@ -2595,7 +2595,7 @@
    "hp": 1150,
    "armor": 70,
    "mr": 70,
-   "ad": 55,
+   "ad": 58,
    "as": 0.85,
    "range": 1,
    "mana": 50,
@@ -2603,7 +2603,7 @@
   },
   "ability": {
    "name": "Hai Mặt",
-   "desc": "Nội Tại: Kỹ năng này tỉ lệ với Sức Mạnh Công Kích hoặc Sức Mạnh Phép Thuật, tùy vào chỉ số nào cao hơn. Đòn đánh gây 55/82/123 (SMCK) sát thương vật lý.\r\n\r\nKích Hoạt: Chém liên hoàn vào mục tiêu và tối đa 2 kẻ địch ở gần 10 lần, mỗi lần gây 35/55/400 (SMCK) sát thương vật lý. Sau loạt tấn công, tung ra một nhát chém cực mạnh gây 175/265/1500 (SMCK) sát thương vật lý lên mục tiêu.\r\n\r\nNâng Cấp Heartsteel: Chiêu thức chém thêm 2 lần và bỏ qua 25%25% Giáp."
+   "desc": "Nội Tại: Kỹ năng này tỉ lệ với Sức Mạnh Công Kích hoặc Sức Mạnh Phép Thuật, tùy vào chỉ số nào cao hơn. Đòn đánh gây 58/87/131 (SMCK) sát thương vật lý.\r\n\r\nKích Hoạt: Chém liên hoàn vào mục tiêu và tối đa 2 kẻ địch ở gần 10 lần, mỗi lần gây 40/60/350 (SMCK) sát thương vật lý. Sau loạt tấn công, tung ra một nhát chém cực mạnh gây 185/280/1500 (SMCK) sát thương vật lý lên mục tiêu.\r\n\r\nNâng Cấp Heartsteel: Chiêu thức chém thêm 2 lần và bỏ qua 25%25% Giáp."
   },
   "unlockLevel": null,
   "unlock": null
@@ -2633,7 +2633,7 @@
   },
   "ability": {
    "name": "Vũ Khúc Tử Thần",
-   "desc": "Chơi một bản solo hoành tráng, hồi 544/629/2104 (Máu+SMPT) Máu và tạo ra một khu vực 2 ô gây 25/40/1250 (SMPT) sát thương phép mỗi giây cho các kẻ địch. Nốt nhạc cuối cùng gây 100/150/2400 (SMPT) sát thương lên những kẻ địch bên trong và Làm Chậm chúng đi 20% trong 4 giây.\r\n\r\nLàm Chậm: Giảm Tốc Độ Đánh"
+   "desc": "Chơi một bản solo hoành tráng, hồi 579/669/2104 (Máu+SMPT) Máu và tạo ra một khu vực 2 ô gây 25/40/1250 (SMPT) sát thương phép mỗi giây cho các kẻ địch. Nốt nhạc cuối cùng gây 100/150/2400 (SMPT) sát thương lên những kẻ địch bên trong và Làm Chậm chúng đi 20% trong 4 giây.\r\n\r\nLàm Chậm: Giảm Tốc Độ Đánh"
   },
   "unlockLevel": null,
   "unlock": null
@@ -2663,7 +2663,7 @@
   },
   "ability": {
    "name": "Kết Linh Thiếu Nữ",
-   "desc": "For the rest of combat, attacks fire an additional orb that deals 16/25/37 (SMCK+SMPT) physical damage."
+   "desc": "Trong phần còn lại của giao tranh, các đòn đánh bắn ra thêm 1 quả cầu gây 17/26/40 (SMCK+SMPT) sát thương vật lý."
   },
   "unlockLevel": null,
   "unlock": null
@@ -2693,7 +2693,7 @@
   },
   "ability": {
    "name": "Girl, Put Your Records On (Your Head)",
-   "desc": "Ném ra một chiếc đĩa xoay gây 185/280/1400 (SMPT) sát thương phép và chồng lên đầu mục tiêu, giảm Kháng Phép của kẻ đó đi 1 mỗi giây.\r\n\r\nKhi mục tiêu có 5 chiếc đĩa, chồng đĩa sẽ đổ sụp, gây 40% tổng sát thương của chồng đĩa trên mục tiêu và 40% sát thương chia đều cho 4 kẻ địch lân cận.\r\n\r\nNếu một kẻ địch bị hạ gục khi đang có đĩa, đĩa sẽ bay sang kẻ địch khác."
+   "desc": "Ném ra một chiếc đĩa xoay gây 195/295/1500 (SMPT) sát thương phép và chồng lên đầu mục tiêu, giảm Kháng Phép của kẻ đó đi 1 mỗi giây.\r\n\r\nKhi mục tiêu có 5 chiếc đĩa, chồng đĩa sẽ đổ sụp, gây 40% tổng sát thương của chồng đĩa trên mục tiêu và 40% sát thương chia đều cho 4 kẻ địch lân cận.\r\n\r\nNếu một kẻ địch bị hạ gục khi đang có đĩa, đĩa sẽ bay sang kẻ địch khác."
   },
   "unlockLevel": null,
   "unlock": null
@@ -2726,7 +2726,7 @@
    "desc": "Vận sức trong 2 giây, nhận 15% Chống Chịu và hồi lại 631/681/2656 (SMPT+Máu) Máu. Sau đó nhảy và giáng xuống mục tiêu, gây 250/375/3500 (SMPT) sát thương phép lên kẻ địch liền kề và hất tung chúng trong thoáng chốc."
   },
   "unlockLevel": 7,
-  "unlock": "5 unique Beach Pop or Juggernaut Champions."
+  "unlock": "5 unique Beach Pop or Juggernaut champions."
  },
  {
   "id": "DA_Zeri19",
@@ -2752,8 +2752,8 @@
    "startMana": 0
   },
   "ability": {
-   "name": "Lasers After Midnight",
-   "desc": "Lướt nhanh quanh sân đấu, nhắm 6 tia laser vào mục tiêu hiện tại. Các tia laser bắn liên tiếp, mỗi tia gây 165/250/1500 (SMCK+SMPT) sát thương vật lý lên kẻ địch trúng phải và bỏ qua 40% Giáp của chúng."
+   "name": "Laser Xuyên Màn Đêm",
+   "desc": "Lướt nhanh quanh sân đấu, nhắm 6 tia laser vào mục tiêu hiện tại. Các tia laser bắn liên tiếp, mỗi tia gây 155/235/1500 (SMCK+SMPT) sát thương vật lý lên kẻ địch trúng phải và bỏ qua 40% Giáp của chúng."
   },
   "unlockLevel": null,
   "unlock": null
@@ -2784,7 +2784,7 @@
   },
   "ability": {
    "name": "GlitterBOM3S",
-   "desc": "Nội Tại: Đòn đánh gây 40/60/90 (SMPT) sát thương phép cộng thêm.\r\n\r\nKích Hoạt: Ném một quả bom vào mục tiêu gây 155/235/355 (SMPT) sát thương phép lên kẻ đó và 70/105/160 (SMPT) sát thương phép lên những kẻ địch liền kề."
+   "desc": "Nội Tại: Đòn đánh gây 37/56/84 (SMPT) sát thương phép cộng thêm.\r\n\r\nKích Hoạt: Ném một quả bom vào mục tiêu gây 155/235/355 (SMPT) sát thương phép lên kẻ đó và 70/105/160 (SMPT) sát thương phép lên những kẻ địch liền kề."
   },
   "unlockLevel": null,
   "unlock": null
@@ -2814,7 +2814,7 @@
   },
   "ability": {
    "name": "Nghịch Bóng",
-   "desc": "Bắn một quả bóng nảy về phía sau và chuyển hướng nó về phía kẻ địch xa nhất, gây 450/675/1000 (SMPT) sát thương phép lên kẻ địch đầu tiên trúng phải. Nếu mục tiêu bị hạ gục, bóng sẽ nảy đi, gây sát thương phụ trội lên kẻ địch tiếp theo trúng đòn."
+   "desc": "Bắn một quả bóng nảy về phía sau và chuyển hướng nó về phía kẻ địch xa nhất, gây 470/705/1200 (SMPT) sát thương phép lên kẻ địch đầu tiên trúng phải. Nếu mục tiêu bị hạ gục, bóng sẽ nảy đi, gây sát thương phụ trội lên kẻ địch tiếp theo trúng đòn."
   },
   "unlockLevel": null,
   "unlock": null
