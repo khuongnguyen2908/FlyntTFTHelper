@@ -11,7 +11,7 @@
   - Web tra cứu 7 tab: Tình huống của tôi, Đội hình mạnh, Tướng, Tộc hệ, Trang bị, Lõi, Mẹo nhanh.
   - Skill tư vấn `tft-tu-van` (đọc ảnh chụp game).
   - Lần 2: nút Copy mã đội hình; khung "Đội đang nhắm" (mức khớp, việc nên làm, đồ cần, lõi hợp).
-  - Lần 11 (02/12/2026, chưa commit): script tự chọn queue đội hình (`loadComps` trong `scripts/update-data.mjs`): thử 1100 (rank) trước, đúng Set thì dùng, chưa thì PBE. Web ghi "Số liệu rank / PBE" theo `meta.compsQueue`.
+  - Lần 11 (02/12/2026, đã push): script tự chọn queue đội hình (`loadComps` trong `scripts/update-data.mjs`): thử 1100 (rank) trước, đúng Set thì dùng, chưa thì PBE. Web ghi "Số liệu rank / PBE" theo `meta.compsQueue`.
   - Lần 10: đã push. 📒 Đội tự ghi: `web/guides.js` (sửa tay, `window.TFT_GUIDES`) → `GUIDE_COMPS` trong `web/app.js` đổi sang dạng đội MetaTFT (id `g:<id>`, tier `G`, `levellingVi` "📒 Tự ghi", không có avg / path / counters; đồ chủ lực lấy theo `unitItems`), thêm vào cuối `D.comps`. Hiện đầu tab Đội hình mạnh, Nhắm được (khung 📝 Cách chơi + bàn xếp vị trí), Nhắc việc mở khoá dùng chung. Bài đầu: Ngoại Đạo + Graves (Nâng Tầm TFT).
   - Lần 9: đã push.
     - Đọc màn hình bằng OCR của Windows (không cần Claude): bấm đúp `Doc-man-hinh.bat` → `scripts/ocr-live.ps1` cứ 2 giây chụp cửa sổ game (process `League of Legends` đang ở trên cùng), đọc vòng / cấp + XP / vàng / máu / 5 tướng cửa hàng / tộc hệ / tên + máu các nhà, ghi `web/live-ocr.js` khi có thay đổi (~0,8 giây mỗi lần đọc). Web: `applyOcr` (cập nhật ô số, đặt tên Nhà 1–7 + máu `o.hp`), khung 🛒 Cửa hàng (`shopCardHtml`: ✓ đã có, ★ trong đội nhắm / gợi ý số 1, ⚔ nhà khác giữ), so tên gần đúng `fuzzyPick` / `lev`.
