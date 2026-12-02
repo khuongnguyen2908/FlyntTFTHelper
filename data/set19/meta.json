@@ -5,9 +5,9 @@
  "patch": "pbe",
  "release": "rls-19.1.0.6056524.Set19.Shipping.pbe",
  "dataGenerated": "2026-12-01T09:41:07.660Z",
- "compsQueue": "PBE",
+ "compsQueue": "1100",
  "compsSet": "TFTSet19",
- "compsGames": 1368125,
- "fetchedAt": "2026-12-02T03:38:48.064Z",
+ "compsGames": 851383,
+ "fetchedAt": "2026-12-02T15:20:20.003Z",
  "lang": "vi_vn"
 }

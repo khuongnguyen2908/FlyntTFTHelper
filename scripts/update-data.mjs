@@ -364,6 +364,45 @@ function buildUnitItems(comps) {
   return out;
 }
 
+// Tướng cầm tạo tác / ấn: số liệu từng cặp tướng + món từ MetaTFT Data Explorer (chỉ có ở rank, queue 1100).
+// d = hạng TB khi cầm món đó − hạng TB thường ngày của tướng đó (âm = cầm vào tốt hơn).
+const RANKS = 'CHALLENGER,DIAMOND,EMERALD,GRANDMASTER,MASTER,PLATINUM';
+const EXPLORER_DAYS = 3;
+async function fetchItemHolders(items) {
+  // Không phụ thuộc queue đội hình: rank có thể có số liệu đồ trước khi có bảng đội hình.
+  const base = await getJson('https://api-hc.metatft.com/tft-comps-api/unit_items_processed').catch(e => { console.warn('Không tải được unit_items_processed:', e.message); return null; });
+  if (!base || base.tft_set !== `TFTSet${SET}`) { console.warn('Số liệu tướng cầm đồ chưa có Set này, bỏ qua.'); return null; }
+  const unitAvg = Object.fromEntries(Object.values(base.units || {}).map(u => [u.unit, u.avg]));
+  const targets = items.filter(i => i.kind === 'artifact' || i.kind === 'emblem');
+  const url = id => `https://api-hc.metatft.com/tft-explorer-api/unit_items_unique?formatnoarray=true&compact=true&queue=1100&patch=current&days=${EXPLORER_DAYS}&rank=${RANKS}&permit_filter_adjustment=true&item_unique=${encodeURIComponent(id + '-1')}`;
+  const out = {}; let fail = 0, patch = null;
+  let next = 0;
+  async function worker() {
+    while (next < targets.length) {
+      const it = targets[next++];
+      const all = base.itemNames?.[it.id];
+      const entry = { avg: all?.avg ?? null, count: all?.count ?? 0, pick: all?.pick ?? null, holders: [] };
+      try {
+        const j = await getJson(url(it.id));
+        patch ||= j.resolved_patch?.patch || null;
+        entry.holders = (j.data || []).map(r => {
+          const [u, i] = String(r.unit_items_unique).split('&').map(s => s.replace(/-\d+$/, ''));
+          if (i !== it.id) return null;
+          const p = r.placement_count || [], n = p.reduce((a, b) => a + b, 0);
+          if (n < 30) return null;
+          const avg = p.reduce((a, b, k) => a + b * (k + 1), 0) / n;
+          return { u, n, avg: +avg.toFixed(2), d: unitAvg[u] != null ? +(avg - unitAvg[u]).toFixed(2) : null };
+        }).filter(Boolean).sort((a, b) => b.n - a.n).slice(0, 20);
+      } catch (e) { fail++; }
+      out[it.id] = entry;
+      await new Promise(r => setTimeout(r, 300));
+    }
+  }
+  await Promise.all(Array.from({ length: 3 }, worker));
+  console.log(`Tướng cầm tạo tác / ấn: ${targets.length - fail}/${targets.length} món có số liệu.`);
+  return { info: { queue: '1100', days: EXPLORER_DAYS, rank: 'Bạch Kim+', patch, games: base.overall?.count ?? null }, items: out };
+}
+
 async function main() {
   console.log(`Đang tải dữ liệu Set ${SET}, đội hình queue=${QUEUE === 'auto' ? `tự chọn (${AUTO_QUEUES.join(' → ')})` : QUEUE} ...`);
   const [en, vi, picked] = await Promise.all([
@@ -403,6 +442,8 @@ async function main() {
     console.log(`Lộ trình theo cấp: ${lp.ok} đội có, ${lp.fail} đội thiếu.${lp.lost.length ? ' Mã tướng không quy đổi được (bỏ bàn đó): ' + lp.lost.join(', ') : ''}`);
   }
 
+  const holders = await fetchItemHolders(items).catch(e => { console.warn('Lỗi số liệu tướng cầm tạo tác / ấn:', e.message); return null; });
+
   const data = {
     meta: {
       set: SET, setKey: en._metadata?.set || `TFTSet${SET}`, setName: en._metadata?.setName, patch: en._metadata?.patch, release: en._metadata?.release,
@@ -413,11 +454,13 @@ async function main() {
     units, traits, items, augments,
     comps: comps?.comps || [],
     unitItems: comps ? buildUnitItems(comps.comps) : {},
+    // { info: {queue, days, rank, patch, games}, items: { itemId: {avg, count, pick, holders: [{u, n, avg, d}]} } } hoặc null
+    itemHolders: holders,
   };
 
   const dir = join(ROOT, 'data', `set${SET}`);
   await mkdir(dir, { recursive: true });
-  for (const k of ['units', 'traits', 'items', 'augments', 'comps', 'unitItems', 'meta']) {
+  for (const k of ['units', 'traits', 'items', 'augments', 'comps', 'unitItems', 'itemHolders', 'meta']) {
     await writeFile(join(dir, `${k}.json`), JSON.stringify(data[k], null, 1));
   }
   await mkdir(join(ROOT, 'web'), { recursive: true });

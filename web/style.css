@@ -199,6 +199,13 @@ main { padding: 14px 18px 20px; }
 .steps3 div { background: var(--bg2); border: 1px solid var(--line); border-radius: 8px; padding: 10px; font-size: 13px; }
 .steps3 b { display: block; color: var(--gold-hi); margin-bottom: 2px; }
 
+/* ---------- Tướng cầm tạo tác / ấn ---------- */
+.hchip { display: inline-flex; align-items: center; gap: 4px; padding: 2px 6px 2px 2px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel2); font-size: 12px; }
+.hchip small { color: var(--muted); }
+.hchip.good { border-color: var(--good); } .hchip.good small { color: var(--good); }
+.hchip.bad { border-color: var(--bad); } .hchip.bad small { color: var(--bad); }
+.build-row.few { opacity: .55; }
+
 /* ---------- Cửa hàng đọc từ màn hình (OCR) ---------- */
 .shop .hint-inline { text-transform: none; letter-spacing: 0; font-weight: 500; }
 .shop-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }

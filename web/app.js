@@ -1121,6 +1121,15 @@ function unitDetail(id) {
       <tr><td>Năng lượng</td><td>${s.startMana ?? 0}/${s.mana ?? '–'}</td><td></td><td></td><td></td><td></td></tr></table>
     <h3>Đồ hay lên</h3>${ui2 ? `<div>${ui2.items.slice(0, 8).map(x => `<span class="recipe">${iIcon(x.id, 'md')} ${esc(I.get(x.id)?.name || x.id)} <span class="muted">TB ${fmt(x.avg)}</span></span>`).join('')}</div>
       <h3>Bộ 3 món tốt</h3>${ui2.builds.map(b => `<div class="build-row">${b.items.map(x => iIcon(x, 'md')).join('')}<span class="muted" style="font-size:12px">hạng TB ${fmt(b.avg)} · ${b.count} trận</span></div>`).join('')}` : '<div class="muted">Chưa có số liệu đồ.</div>'}
+    ${(() => {
+      const rows = Object.entries(IH).flatMap(([iid, x]) => (x.holders || []).filter(h => h.u === id && h.n >= IH_MIN && h.d != null).map(h => ({ iid, ...h })));
+      if (!rows.length) return '';
+      const good = rows.filter(r => r.d < 0).sort((a, b) => a.d - b.d).slice(0, 8), bad = rows.filter(r => r.d >= 0.3).sort((a, b) => b.d - a.d).slice(0, 4);
+      const row = r => `<span class="recipe">${iIcon(r.iid, 'md')} ${esc(I.get(r.iid)?.name || r.iid)} <span class="muted">TB ${fmt(r.avg)}</span> <b class="${r.d <= -0.3 ? 'good' : r.d >= 0.3 ? 'bad' : ''}">${signed(r.d)}</b></span>`;
+      return `<h3>Tạo tác / ấn hợp <span class="hint-inline" data-tip-text="${esc(IH_NOTE())}">ⓘ</span></h3>
+        <div>${good.map(row).join('') || '<span class="muted">Không món nào làm tướng này tốt hơn rõ rệt.</span>'}</div>
+        ${bad.length ? `<div class="sub-title bad">Tránh</div><div>${bad.map(row).join('')}</div>` : ''}`;
+    })()}
     <h3>Lên đồ từ mảnh đang có</h3>${!compTotal(state.comps) ? '<div class="muted">Chưa chọn mảnh ở tab Tình huống.</div>' : plan.length ? plan.map(p => recipeHtml(I.get(p.item))).join('') : '<div class="muted">Mảnh hiện có chưa ghép được món hợp tướng này.</div>'}
     ${inComps.length ? `<h3>Có trong đội hình</h3>${inComps.map(c => `<div class="build-row"><span class="tier sm ${esc(c.tier)}">${esc(c.tier)}</span><a href="#" data-comp-detail="${esc(c.id)}">${esc(c.name)}</a><span class="muted" style="font-size:12px">hạng TB ${fmt(c.avg)}</span><span style="flex:1"></span><button class="icon-btn target" data-set-target="${esc(c.id)}">🎯 Nhắm</button></div>`).join('')}` : ''}`);
 }
@@ -1145,6 +1154,18 @@ function renderTraits() {
 // =====================================================================
 // Tab Trang bị
 // =====================================================================
+// Tướng cầm tạo tác / ấn (số liệu rank từ MetaTFT Data Explorer, xem scripts/update-data.mjs fetchItemHolders).
+// avg = hạng TB khi tướng cầm món; d = chênh so với hạng TB thường của tướng (âm = tốt hơn). Chỉ tin cặp đủ IH_MIN trận.
+const IH = D.itemHolders?.items || {};
+const IH_MIN = 60;
+const ihInfo = () => { const x = D.itemHolders?.info; return x ? `rank ${esc(x.rank)}${x.patch ? ', bản ' + esc(x.patch) : ''}, ${x.days} ngày gần nhất` : ''; };
+function holdersOf(itemId) {
+  const all = (IH[itemId]?.holders || []).filter(x => x.d != null);
+  const ok = all.filter(x => x.n >= IH_MIN);
+  return { all, good: ok.filter(x => x.d < 0).sort((a, b) => a.d - b.d), bad: ok.filter(x => x.d >= 0.3).sort((a, b) => b.d - a.d) };
+}
+const holderChip = x => `<span class="hchip ${x.d <= -0.3 ? 'good' : x.d >= 0.3 ? 'bad' : ''}" data-tip-text="${esc(uname(x.u))}: hạng TB ${fmt(x.avg)} khi cầm (${signed(x.d)} so với thường) · ${x.n} trận">${uIcon(x.u, { size: 'sm' })}<b>${fmt(x.avg)}</b><small>${signed(x.d)}</small></span>`;
+const IH_NOTE = () => `ⓘ Số liệu ${ihInfo()}. Số đậm = hạng TB khi tướng cầm món này; số nhỏ = chênh so với hạng TB thường ngày của tướng (âm = cầm vào tốt hơn). Chỉ tính cặp có ≥ ${IH_MIN} trận. Ấn hay rơi vào bàn cuối trận nên số liệu hơi nghiêng về ván mạnh.`;
 function usersOf(itemId) {
   return Object.entries(D.unitItems).map(([u, x]) => ({ u, c: x.items.find(i => i.id === itemId)?.count || 0 }))
     .filter(x => x.c).sort((a, b) => b.c - a.c).slice(0, 8).map(x => x.u);
@@ -1168,13 +1189,19 @@ function renderItems() {
   $('#item-matrix').style.display = ui.itemKind === 'craftable' && !q ? '' : 'none';
   if (ui.itemKind === 'craftable') renderMatrix();
   const list = D.items.filter(i => i.kind === ui.itemKind && (!q || norm(i.name).includes(q) || norm(i.nameEn).includes(q)));
-  $('#item-list').innerHTML = list.map(i => {
+  const withIH = ['artifact', 'emblem'].includes(ui.itemKind) && Object.keys(IH).length;
+  if (withIH) list.sort((a, b) => (IH[a.id]?.avg ?? 9) - (IH[b.id]?.avg ?? 9));
+  $('#item-list').innerHTML = (withIH ? `<p class="note" style="grid-column:1/-1">${IH_NOTE()}</p>` : '') + list.map(i => {
     const users = usersOf(i.id);
+    const ih = withIH && IH[i.id], h = ih ? holdersOf(i.id) : null;
+    const ihHtml = ih ? `<div class="sub-title">Cầm tốt <span class="muted">· hạng TB món ${fmt(ih.avg)} · dùng ${pct(ih.pick)}</span></div>
+      <div class="icons">${h.good.slice(0, 4).map(holderChip).join('') || '<span class="muted">Chưa đủ số liệu</span>'}</div>
+      ${h.bad.length ? `<div class="sub-title bad">Tránh</div><div class="icons">${h.bad.slice(0, 3).map(holderChip).join('')}</div>` : ''}` : '';
     return `<div class="card"><div class="row">${iIcon(i.id, 'lg')}<div><b style="font-size:15px">${esc(i.name)}</b> <span class="muted" style="font-size:12px">${esc(i.nameEn)}</span>
       ${i.from.length === 2 ? `<div class="icons">${iIcon(i.from[0])}+${iIcon(i.from[1])}</div>` : ''}
       ${i.stats ? `<div class="muted" style="font-size:12px">${esc(i.stats)}</div>` : ''}</div></div>
       <div class="desc" style="margin-top:6px">${esc(i.desc)}</div>
-      ${users.length ? `<div class="sub-title">Hay dùng cho</div><div class="icons">${users.map(u => uIcon(u, { size: 'sm' })).join('')}</div>` : ''}</div>`;
+      ${ihHtml || (users.length ? `<div class="sub-title">Hay dùng cho</div><div class="icons">${users.map(u => uIcon(u, { size: 'sm' })).join('')}</div>` : '')}</div>`;
   }).join('') || '<p class="muted">Không có trang bị nào khớp.</p>';
 }
 function itemDetail(id) {
@@ -1184,6 +1211,11 @@ function itemDetail(id) {
     ${i.from.length === 2 ? `<h3>Công thức</h3><div class="icons">${iIcon(i.from[0], 'md')} ${esc(I.get(i.from[0])?.name)} + ${iIcon(i.from[1], 'md')} ${esc(I.get(i.from[1])?.name)}</div>` : ''}
     ${i.stats ? `<h3>Chỉ số</h3><div>${esc(i.stats)}</div>` : ''}<h3>Hiệu ứng</h3><div class="desc">${esc(i.desc)}</div>
     ${users.length ? `<h3>Hay dùng cho</h3><div class="icons">${users.map(u => uIcon(u)).join('')}</div>` : ''}
+    ${IH[id] ? (() => { const h = holdersOf(id); return `<h3>Ai cầm tốt <span class="hint-inline">hạng TB món ${fmt(IH[id].avg)} · dùng ${pct(IH[id].pick)}</span></h3>
+      <div class="hint-inline">${IH_NOTE()}</div>
+      ${h.all.length ? [...h.all].sort((a, b) => a.d - b.d).map(x => `<div class="build-row ${x.n < IH_MIN ? 'few' : ''}"><span class="who">${uIcon(x.u, { size: 'sm' })}${esc(uname(x.u))}</span>
+        <span class="pill">hạng TB <b>${fmt(x.avg)}</b></span><span class="pill ${x.d <= -0.3 ? 'good' : x.d >= 0.3 ? 'bad' : ''}">${signed(x.d)}</span>
+        <span class="muted" style="font-size:12px">${x.n} trận${x.n < IH_MIN ? ' · ít mẫu' : ''}</span></div>`).join('') : '<div class="muted">Chưa đủ số liệu.</div>'}`; })() : ''}
     ${i.kind === 'component' ? `<h3>Ghép với mảnh khác</h3>${COMPONENTS.map(c => RECIPE.get([id, c.id].sort().join('|'))).filter(Boolean).map(recipeHtml).join('')}` : ''}`);
 }
 

@@ -11,6 +11,7 @@
   - Web tra cứu 7 tab: Tình huống của tôi, Đội hình mạnh, Tướng, Tộc hệ, Trang bị, Lõi, Mẹo nhanh.
   - Skill tư vấn `tft-tu-van` (đọc ảnh chụp game).
   - Lần 2: nút Copy mã đội hình; khung "Đội đang nhắm" (mức khớp, việc nên làm, đồ cần, lõi hợp).
+  - Lần 13 (02/12/2026, đã push): số liệu **tướng cầm tạo tác / ấn** (rank Bạch Kim+, bản hiện tại, 3 ngày). Script `fetchItemHolders` trong `scripts/update-data.mjs` → `data/set19/itemHolders.json` + `D.itemHolders` (`{info, items: {itemId: {avg, count, pick, holders: [{u, n, avg, d}]}}}`, d = hạng TB khi cầm − hạng TB thường của tướng, giữ 20 tướng cầm nhiều nhất, n ≥ 30). Không phụ thuộc queue đội hình; Set chưa có thì `null`. Web: tab Trang bị (Tạo tác / Ấn) sắp theo hạng TB món, hiện "Cầm tốt" / "Tránh" (`holdersOf`, `holderChip`, chỉ tin cặp ≥ 60 trận `IH_MIN`); chi tiết món có bảng đủ; chi tiết tướng có mục "Tạo tác / ấn hợp". Cũng từ 02/12 đội hình đã lấy được từ rank (60 đội, ~851 nghìn trận).
   - Lần 12 (02/12/2026, đã push): thêm 12 đội 📒 từ clip Em Chè "Top 10 đội đầu mùa 19" vào `web/guides.js` (id `emche-*`). Xem clip YouTube khi máy không có yt-dlp: mở trong trình duyệt tích hợp, lấy bản chép lời ở nút "Show transcript", vẽ khung hình `video` lên canvas để đọc bàn cờ (khung là team builder tactics.tools; bỏ hình nộm và nhạc cụ).
     Lỗi có sẵn chưa sửa: hệ Beach Pop trong dữ liệu không có mốc (`steps` min 0) nên web không tính là hệ đang bật.
   - Lần 11 (02/12/2026, đã push): script tự chọn queue đội hình (`loadComps` trong `scripts/update-data.mjs`): thử 1100 (rank) trước, đúng Set thì dùng, chưa thì PBE. Web ghi "Số liệu rank / PBE" theo `meta.compsQueue`.
@@ -34,7 +35,7 @@
 - Dữ liệu: Set 19 bản PBE. Ngày 02/12/2026 Set 19 đã ra chính thức nhưng queue 1100 của MetaTFT vẫn trả Set 18, nên đội hình còn lấy từ PBE; khi 1100 thành Set 19 script tự chuyển, không cần sửa gì.
 - Chưa có:
   - Số liệu tỉ lệ thắng của lõi Set 19. `tft-stat-api/augments_tiers` chỉ là bảng xếp lõi do một người chơi tự làm (đã có lõi Set 19), không phải tỉ lệ thắng.
-  - Số liệu tướng / đồ riêng (các API thống kê của MetaTFT vẫn trả Set 18).
+  - Số liệu tướng / đồ thường (craftable) riêng theo rank: chưa lấy (mới có tạo tác / ấn, lần 13).
 - Khi đội hình đã lấy từ rank: kiểm tra lại đội hình, chữ "PBE" còn sót trên web (`web/index.html` ghi chú tab Lõi, đầu trang lấy `meta.patch` của bảng tra).
 - Chưa quyết: có thêm số liệu lõi vào web khi có nguồn không.
 
@@ -52,6 +53,7 @@
 - **Nguồn dữ liệu (MetaTFT, không chính thức):**
   - `data.metatft.com/lookups/TFTSet19_latest_{en_us|vi_vn}.json`: tướng, tộc hệ, đồ, lõi.
   - `api-hc.metatft.com/tft-comps-api/comps_data?queue=<1100|PBE>`: đội hình (`tft_set` cho biết của Set nào). Không ghi `--queue` thì script tự chọn 1100 → PBE; `--queue X` ép một queue.
+  - `api-hc.metatft.com/tft-comps-api/unit_items_processed`: hạng TB từng tướng (rank) + món hay dùng. `api-hc.metatft.com/tft-explorer-api/unit_items_unique?...&item_unique=<id>-1`: số trận theo hạng 1–8 của từng cặp tướng + món (Data Explorer, chỉ rank `queue=1100`, có `rank=`, `days=`). Không lọc thì chỉ trả 600 cặp phổ biến nhất.
   - `api-hc.metatft.com/tft-comps-api/comp_details?comp=<id>&cluster_id=<cluster>&queue=<queue đã chọn>`: chi tiết từng đội; dùng `early_options` (bàn cấp 4–7), `options` (cấp 7–10), `levels` (vòng lên cấp). Mã tướng cũ (`DA_18_X`, Seraphine các dạng) quy đổi trong `makeUnitResolver`; vật trên bàn (nhạc cụ Beach Pop, hình nộm...) bỏ qua; bàn có tướng Set cũ bị bỏ. Kết quả ở `comps[].path[cấp] = { stage, boards: [chính, thay thế 1, 2] }`.
   - Ảnh: `cdn.metatft.com/file/metatft/{champions|items|traits|augments}/<apiName viết thường>.png`.
 - **Lệnh kiểm tra:**
