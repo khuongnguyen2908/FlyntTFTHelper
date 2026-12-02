@@ -11,7 +11,7 @@
   - Web tra cứu 7 tab: Tình huống của tôi, Đội hình mạnh, Tướng, Tộc hệ, Trang bị, Lõi, Mẹo nhanh.
   - Skill tư vấn `tft-tu-van` (đọc ảnh chụp game).
   - Lần 2: nút Copy mã đội hình; khung "Đội đang nhắm" (mức khớp, việc nên làm, đồ cần, lõi hợp).
-  - Lần 12 (02/12/2026, chưa commit): thêm 12 đội 📒 từ clip Em Chè "Top 10 đội đầu mùa 19" vào `web/guides.js` (id `emche-*`). Xem clip YouTube khi máy không có yt-dlp: mở trong trình duyệt tích hợp, lấy bản chép lời ở nút "Show transcript", vẽ khung hình `video` lên canvas để đọc bàn cờ (khung là team builder tactics.tools; bỏ hình nộm và nhạc cụ).
+  - Lần 12 (02/12/2026, đã push): thêm 12 đội 📒 từ clip Em Chè "Top 10 đội đầu mùa 19" vào `web/guides.js` (id `emche-*`). Xem clip YouTube khi máy không có yt-dlp: mở trong trình duyệt tích hợp, lấy bản chép lời ở nút "Show transcript", vẽ khung hình `video` lên canvas để đọc bàn cờ (khung là team builder tactics.tools; bỏ hình nộm và nhạc cụ).
     Lỗi có sẵn chưa sửa: hệ Beach Pop trong dữ liệu không có mốc (`steps` min 0) nên web không tính là hệ đang bật.
   - Lần 11 (02/12/2026, đã push): script tự chọn queue đội hình (`loadComps` trong `scripts/update-data.mjs`): thử 1100 (rank) trước, đúng Set thì dùng, chưa thì PBE. Web ghi "Số liệu rank / PBE" theo `meta.compsQueue`.
   - Lần 10: đã push. 📒 Đội tự ghi: `web/guides.js` (sửa tay, `window.TFT_GUIDES`) → `GUIDE_COMPS` trong `web/app.js` đổi sang dạng đội MetaTFT (id `g:<id>`, tier `G`, `levellingVi` "📒 Tự ghi", không có avg / path / counters; đồ chủ lực lấy theo `unitItems`), thêm vào cuối `D.comps`. Hiện đầu tab Đội hình mạnh, Nhắm được (khung 📝 Cách chơi + bàn xếp vị trí), Nhắc việc mở khoá dùng chung. Bài đầu: Ngoại Đạo + Graves (Nâng Tầm TFT).
