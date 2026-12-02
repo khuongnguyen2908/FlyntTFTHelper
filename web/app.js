@@ -87,6 +87,8 @@ function uIcon(id, opt = {}) {
 function iIcon(id, size = '') {
   const i = I.get(id);
   if (!i) return '';
+  // Đồ có khung viền (Ánh Sáng, Tạo tác): ảnh đồ làm nền, khung (giữa trong suốt) là ảnh chính — vẫn một thẻ <img> như cũ.
+  if (i.frame) return `<img class="it framed ${size}" data-item="${esc(id)}" src="${esc(i.frame)}" style="background-image:url('${esc(i.icon)}')" alt="${esc(i.name)}" loading="lazy" onerror="this.onerror=null;this.src='${esc(i.icon)}'">`;
   return `<img class="it ${size}" data-item="${esc(id)}" src="${esc(i.icon)}" alt="${esc(i.name)}" loading="lazy" onerror="this.style.visibility='hidden'">`;
 }
 function tChip(id, extra = '', cls = '') {
@@ -508,6 +510,19 @@ function levelPathCard(c, mine) {
   </div>`;
 }
 
+// ✨ Được chọn tạo tác / Ánh Sáng thì lấy gì: theo chủ lực + tank của đội (số liệu cặp tướng + món ở rank).
+function specialPickCard(c) {
+  if (!Object.keys(IH).length) return '';
+  const who = [...new Set([...c.carries, ...c.builds.map(b => b.unit)])].filter(u => U.has(u)).slice(0, 4);
+  const row = r => `<span class="recipe">${iIcon(r.iid, 'md')} ${tierBadge(r.iid)} ${esc(I.get(r.iid)?.name || r.iid)} <span class="muted">TB ${fmt(r.avg)}</span> <b class="${r.d <= -0.3 ? 'good' : ''}">${signed(r.d)}</b></span>`;
+  const rows = who.map(u => ({ u, art: bestSpecialFor(u, 'artifact'), rad: bestSpecialFor(u, 'radiant') })).filter(x => x.art.length || x.rad.length);
+  if (!rows.length) return '';
+  return `<div class="card"><div class="card-title">✨ Được chọn tạo tác / Ánh Sáng thì lấy gì <span class="hint-inline" data-tip-text="${esc(IH_NOTE())}">ⓘ</span></div>
+    ${rows.map(x => `<div class="build-row"><span class="who">${uIcon(x.u, { size: 'sm' })}${esc(uname(x.u))}</span></div>
+      ${x.art.length ? `<div class="sp-line"><span class="sub-title">Tạo tác</span>${x.art.map(row).join('')}</div>` : ''}
+      ${x.rad.length ? `<div class="sp-line"><span class="sub-title">Ánh Sáng</span>${x.rad.map(row).join('')}</div>` : ''}`).join('')}
+  </div>`;
+}
 function lobbyCard(c) {
   const L = LOBBY();
   const known = L.filter(l => l.o.units.length);
@@ -605,6 +620,7 @@ function renderTargetView(c) {
     </div>
     ${c.guide ? `<div class="card guide"><div class="card-title">📝 Cách chơi <span class="hint-inline">${esc(c.levelling)}</span></div>${guideStepsHtml(c.guide)}
       ${c.positions ? `<div class="sub-title">📍 Xếp vị trí</div>${hexBoardHtml(c, c.units, a.mine)}` : ''}</div>` : ''}
+    ${specialPickCard(c)}
     ${lobbyCard(c)}
     ${levelPathCard(c, a.mine)}
     <div class="cards2">
@@ -1165,6 +1181,24 @@ function holdersOf(itemId) {
   return { all, good: ok.filter(x => x.d < 0).sort((a, b) => a.d - b.d), bad: ok.filter(x => x.d >= 0.3).sort((a, b) => b.d - a.d) };
 }
 const holderChip = x => `<span class="hchip ${x.d <= -0.3 ? 'good' : x.d >= 0.3 ? 'bad' : ''}" data-tip-text="${esc(uname(x.u))}: hạng TB ${fmt(x.avg)} khi cầm (${signed(x.d)} so với thường) · ${x.n} trận">${uIcon(x.u, { size: 'sm' })}<b>${fmt(x.avg)}</b><small>${signed(x.d)}</small></span>`;
+// Bậc S–D cho Ánh Sáng / Tạo tác: so trong từng loại theo hạng TB món (rank). S 15% · A 25% · B 30% · C 20% · D 10%. Dưới 1.000 trận = "?".
+const TIER_KINDS = ['radiant', 'artifact'];
+const ITEM_TIER = (() => {
+  const out = {};
+  TIER_KINDS.forEach(k => {
+    const list = D.items.filter(i => i.kind === k && IH[i.id]?.avg != null && IH[i.id].count >= 1000).sort((a, b) => IH[a.id].avg - IH[b.id].avg);
+    const cut = [[0.15, 'S'], [0.40, 'A'], [0.70, 'B'], [0.90, 'C'], [1.01, 'D']];
+    list.forEach((it, idx) => { out[it.id] = cut.find(([q]) => (idx + 0.5) / list.length <= q)[1]; });
+    D.items.filter(i => i.kind === k && !out[i.id]).forEach(i => { out[i.id] = '?'; });
+  });
+  return out;
+})();
+const tierBadge = id => ITEM_TIER[id] ? `<span class="tier sm ${ITEM_TIER[id]}" data-tip-text="Bậc theo hạng TB món ở rank, so trong cùng loại">${ITEM_TIER[id]}</span>` : '';
+// Tạo tác / Ánh Sáng hợp nhất cho một tướng (cặp ≥ IH_MIN trận, d âm).
+function bestSpecialFor(unitId, kind, n = 3) {
+  return D.items.filter(i => i.kind === kind).flatMap(i => (IH[i.id]?.holders || []).filter(h => h.u === unitId && h.n >= IH_MIN && h.d != null && h.d < 0).map(h => ({ iid: i.id, ...h })))
+    .sort((a, b) => a.d - b.d).slice(0, n);
+}
 const IH_NOTE = () => `ⓘ Số liệu ${ihInfo()}. Số đậm = hạng TB khi tướng cầm món này; số nhỏ = chênh so với hạng TB thường ngày của tướng (âm = cầm vào tốt hơn). Chỉ tính cặp có ≥ ${IH_MIN} trận. Ấn hay rơi vào bàn cuối trận nên số liệu hơi nghiêng về ván mạnh.`;
 function usersOf(itemId) {
   return Object.entries(D.unitItems).map(([u, x]) => ({ u, c: x.items.find(i => i.id === itemId)?.count || 0 }))
@@ -1189,15 +1223,17 @@ function renderItems() {
   $('#item-matrix').style.display = ui.itemKind === 'craftable' && !q ? '' : 'none';
   if (ui.itemKind === 'craftable') renderMatrix();
   const list = D.items.filter(i => i.kind === ui.itemKind && (!q || norm(i.name).includes(q) || norm(i.nameEn).includes(q)));
-  const withIH = ['artifact', 'emblem'].includes(ui.itemKind) && Object.keys(IH).length;
-  if (withIH) list.sort((a, b) => (IH[a.id]?.avg ?? 9) - (IH[b.id]?.avg ?? 9));
-  $('#item-list').innerHTML = (withIH ? `<p class="note" style="grid-column:1/-1">${IH_NOTE()}</p>` : '') + list.map(i => {
+  const withIH = ['artifact', 'emblem', 'radiant'].includes(ui.itemKind) && Object.keys(IH).length;
+  const TORD = { S: 0, A: 1, B: 2, C: 3, D: 4, '?': 5 };
+  if (withIH) list.sort((a, b) => (TORD[ITEM_TIER[a.id]] ?? 0) - (TORD[ITEM_TIER[b.id]] ?? 0) || (IH[a.id]?.avg ?? 9) - (IH[b.id]?.avg ?? 9));
+  const tierNote = TIER_KINDS.includes(ui.itemKind) ? ' Bậc S–D: so hạng TB món trong cùng loại (15% tốt nhất là S); đồ tank thường có số kém hơn đồ sát thương, nên khi chọn thật hãy xem thẻ ✨ trong khung Đội đang nhắm.' : '';
+  $('#item-list').innerHTML = (withIH ? `<p class="note" style="grid-column:1/-1">${IH_NOTE()}${tierNote}</p>` : '') + list.map(i => {
     const users = usersOf(i.id);
     const ih = withIH && IH[i.id], h = ih ? holdersOf(i.id) : null;
     const ihHtml = ih ? `<div class="sub-title">Cầm tốt <span class="muted">· hạng TB món ${fmt(ih.avg)} · dùng ${pct(ih.pick)}</span></div>
       <div class="icons">${h.good.slice(0, 4).map(holderChip).join('') || '<span class="muted">Chưa đủ số liệu</span>'}</div>
       ${h.bad.length ? `<div class="sub-title bad">Tránh</div><div class="icons">${h.bad.slice(0, 3).map(holderChip).join('')}</div>` : ''}` : '';
-    return `<div class="card"><div class="row">${iIcon(i.id, 'lg')}<div><b style="font-size:15px">${esc(i.name)}</b> <span class="muted" style="font-size:12px">${esc(i.nameEn)}</span>
+    return `<div class="card"><div class="row">${iIcon(i.id, 'lg')}<div>${withIH ? tierBadge(i.id) + ' ' : ''}<b style="font-size:15px">${esc(i.name)}</b> <span class="muted" style="font-size:12px">${esc(i.nameEn)}</span>
       ${i.from.length === 2 ? `<div class="icons">${iIcon(i.from[0])}+${iIcon(i.from[1])}</div>` : ''}
       ${i.stats ? `<div class="muted" style="font-size:12px">${esc(i.stats)}</div>` : ''}</div></div>
       <div class="desc" style="margin-top:6px">${esc(i.desc)}</div>
@@ -1207,7 +1243,7 @@ function renderItems() {
 function itemDetail(id) {
   const i = I.get(id); if (!i) return;
   const users = usersOf(id);
-  openDrawer(`<div class="row">${iIcon(id, 'lg')}<div><h2>${esc(i.name)}</h2><span class="muted">${esc(i.nameEn)} · ${KIND_VI[i.kind] || ''}</span></div></div>
+  openDrawer(`<div class="row">${iIcon(id, 'lg')}<div><h2>${tierBadge(id)} ${esc(i.name)}</h2><span class="muted">${esc(i.nameEn)} · ${KIND_VI[i.kind] || ''}</span></div></div>
     ${i.from.length === 2 ? `<h3>Công thức</h3><div class="icons">${iIcon(i.from[0], 'md')} ${esc(I.get(i.from[0])?.name)} + ${iIcon(i.from[1], 'md')} ${esc(I.get(i.from[1])?.name)}</div>` : ''}
     ${i.stats ? `<h3>Chỉ số</h3><div>${esc(i.stats)}</div>` : ''}<h3>Hiệu ứng</h3><div class="desc">${esc(i.desc)}</div>
     ${users.length ? `<h3>Hay dùng cho</h3><div class="icons">${users.map(u => uIcon(u)).join('')}</div>` : ''}

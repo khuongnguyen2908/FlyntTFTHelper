@@ -10,7 +10,8 @@
   "desc": "Ban 25% Sức Mạnh Phép Thuật và 1 Hồi Năng Lượng cho chủ sở hữu và đồng minh trong phạm vi 2 ô cùng hàng.",
   "stats": "150 Máu",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_chaliceofpower.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_chaliceofpower.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_support.png"
  },
  {
   "id": "DA_RanduinsOmen",
@@ -23,7 +24,8 @@
   "desc": "Trao 33 Giáp và Kháng Phép cho chủ sở hữu và các đồng minh trong phạm vi 1 ô.",
   "stats": "150 Máu",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_randuinsomen.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_randuinsomen.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_support.png"
  },
  {
   "id": "DA_ZekesHerald",
@@ -36,7 +38,8 @@
   "desc": "Tăng 33% Tốc Độ Đánh cho chủ sở hữu và các đồng minh trong phạm vi 2 ô trên cùng hàng.",
   "stats": "150 Máu",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_zekesherald.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_zekesherald.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_support.png"
  },
  {
   "id": "DA_ZZRotPortal",
@@ -49,7 +52,8 @@
   "desc": "Triệu hồi 1 Bọ Hư Không. Sức mạnh của nó tăng theo Giai Đoạn.",
   "stats": "150 Máu",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_zzrotportal.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_zzrotportal.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_support.png"
  },
  {
   "id": "DA_AdaptiveHelm",
@@ -68,7 +72,8 @@
   "desc": "Nhận thêm 15% Năng Lượng từ mọi nguồn. Chủ sở hữu nhận thêm hiệu ứng tùy theo Vai Trò:\r\n\r\nĐỡ Đòn và Đấu Sĩ: Nhận 80 Giáp và Kháng Phép.\r\n\r\nCác Vai Trò khác: Nhận 10% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật.",
   "stats": "20 Kháng phép 3 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_adaptivehelm.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_adaptivehelm.png",
+  "frame": null
  },
  {
   "id": "DA_AdaptiveHelm_Radiant",
@@ -84,7 +89,8 @@
   "desc": "Nhận thêm 30% Năng Lượng từ mọi nguồn. Chủ sở hữu nhận thêm hiệu ứng tùy theo Vai Trò:\r\n\r\nĐỡ Đòn và Đấu Sĩ: Nhận 80 Giáp và Kháng Phép.\r\n\r\nCác Vai Trò khác: Nhận 35% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật.",
   "stats": "40 Kháng phép 6 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_adaptivehelm_radiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_adaptivehelm_radiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_ArchangelsStaff",
@@ -102,7 +108,8 @@
   "desc": "Nhận 20% Sức Mạnh Phép Thuật mỗi 5 giây trong giao tranh.",
   "stats": "30% SMPT 1 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_archangelsstaff.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_archangelsstaff.png",
+  "frame": null
  },
  {
   "id": "DA_ArchangelsStaffRadiant",
@@ -117,7 +124,8 @@
   "desc": "Nhận 40% Sức Mạnh Phép Thuật mỗi 5 giây trong giao tranh.",
   "stats": "60% SMPT 2 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_archangelsstaffradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_archangelsstaffradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_Artifact_AegisOfDawn",
@@ -130,7 +138,8 @@
   "desc": "Mỗi 2.5 giây, đánh cắp 3 Giáp từ các kẻ địch trong phạm vi 1 ô và hồi máu bằng ? Giáp của chủ sở hữu.\r\n\r\nNếu Khiên Hoàng Hôn cũng được trang bị, thay vào đó kích hoạt hiệu ứng của trang bị này mỗi 1.25 giây.\r\n\r\nLượng hồi phục tăng lên dựa trên Giai Đoạn.",
   "stats": "400 Máu 50 Giáp",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_aegisofdawn.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_aegisofdawn.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_AegisOfDusk",
@@ -143,7 +152,8 @@
   "desc": "Cứ mỗi 2.5 giây, đánh cắp 3 Kháng Phép từ kẻ địch trong phạm vi 1 ô và gây lượng sát thương phép bằng 18% Kháng Phép của chủ sở hữu.\r\n\r\nNếu đang trang bị Khiên Hừng Đông, hiệu ứng của trang bị này sẽ kích hoạt mỗi 1.25 giây.\r\n\r\nSát thương tăng theo Giai Đoạn.",
   "stats": "400 Máu 70 Kháng phép",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_aegisofdusk.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_aegisofdusk.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_BlightingJewel",
@@ -156,7 +166,8 @@
   "desc": "Gây sát thương phép sẽ giảm Kháng Phép của mục tiêu đi 3. Nếu Kháng Phép của mục tiêu là 0, thay vào đó, tăng 2 Năng Lượng cho chủ sở hữu.\r\n\r\nHiệu ứng sát thương theo thời gian chỉ có thể kích hoạt trên mỗi kẻ địch 1 lần mỗi 0.5 giây.",
   "stats": "20% SMPT 2 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_blightingjewel.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_blightingjewel.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_CappaJuice",
@@ -169,7 +180,8 @@
   "desc": "Chủ sở hữu đội thêm 1 Mũ mỗi lần tham gia hạ gục. Chủ sở hữu nhận 1% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật với mỗi Mũ. Nếu hy sinh sẽ mất 20% tổng số Mũ.\r\n\r\nSố Mũ hiện tại: ?",
   "stats": "25% SMCK 25% SMPT 25% Tốc đánh",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_cappajuice.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_cappajuice.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_Dawncore",
@@ -182,7 +194,8 @@
   "desc": "Kỹ Năng của chủ sở hữu tiêu hao ít hơn 10 Năng Lượng để thi triển. Các lần thi triển tiếp theo khiến Kỹ Năng tiêu hao ít hơn 5%, xuống tối thiểu 15.",
   "stats": "20% SMCK 20% SMPT 1 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_dawncore.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_dawncore.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_DeathsDefiance",
@@ -195,7 +208,8 @@
   "desc": "50% lượng sát thương chủ sở hữu nhận vào sẽ được gây ra theo dạng sát thương theo thời gian trong 4 giây.\r\n\r\nDuy nhất - chỉ 1 mỗi tướng",
   "stats": "25% SMCK 40 Giáp 15% Tốc đánh 25% Hút máu toàn phần",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_deathsdefiance.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_deathsdefiance.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_EternalPact",
@@ -208,7 +222,8 @@
   "desc": "Mỗi lần giao tranh, liên kết với tướng đồng minh có Máu Tối Đa cao nhất. Nếu tướng đó bị hạ gục, nhận 10 Hồi Năng Lượng và 40% Sức Mạnh Phép Thuật.\r\n\r\nKhi đồng minh dùng kỹ năng, nhận 10 Năng Lượng. Mỗi 6 giây, tạo lá chắn cho đồng minh bằng 200% Sức Mạnh Phép Thuật của chủ sở hữu.",
   "stats": "35% SMPT 1 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_eternalpact.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_eternalpact.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_Fishbones",
@@ -221,7 +236,8 @@
   "desc": "Đòn đánh của chủ sở hữu sẽ nhắm tới những kẻ địch ngẫu nhiên. Tăng +2 Tầm Đánh.",
   "stats": "35% SMCK 25% Tốc đánh",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_fishbones.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_fishbones.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_ForbiddenIdol",
@@ -234,7 +250,8 @@
   "desc": "40% giá trị lá chắn sẽ được chuyển sang Máu tối đa.",
   "stats": "500 Máu 2 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_forbiddenidol.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_forbiddenidol.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_GamblersBlade",
@@ -247,7 +264,8 @@
   "desc": "Cho 1% Tốc Độ Đánh cộng thêm với mỗi vàng đang sở hữu (tối đa 30 vàng).\r\n\r\nMỗi đòn đánh có 6% tỉ lệ rơi ra 1 vàng.\r\n\r\nVàng đã tạo ra trong trận này: ?\r\n\r\nDuy nhất - chỉ 1 mỗi tướng",
   "stats": "55% Tốc đánh",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_gamblersblade.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_gamblersblade.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_GoldCollector",
@@ -260,7 +278,8 @@
   "desc": "Các Đòn Đánh và Kỹ Năng sẽ hành quyết kẻ địch còn dưới 12% Máu tối đa. Khi hành quyết tướng, có 33% xác suất rơi ra 1 vàng.\r\n\r\nVàng đã thu được: ?\r\n\r\n[Duy nhất - chỉ 1 mỗi tướng]",
   "stats": "35% SMCK 20% Chí mạng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_goldcollector.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_goldcollector.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_HellfireHatchet",
@@ -273,7 +292,8 @@
   "desc": "Các đòn đánh gây thêm sát thương vật lý bằng 3% Máu tối đa của chủ sở hữu. Với mỗi 1% Máu đã mất, nhận 1.5% Tốc Độ Đánh.",
   "stats": "400 Máu 20% Hút máu toàn phần",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_hellfirehatchet.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_hellfirehatchet.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_HorizonFocus",
@@ -286,7 +306,8 @@
   "desc": "Làm choáng kẻ địch sẽ triệu hồi sấm sét tấn công chúng, gây sát thương phép bằng 30% Máu tối đa của chúng.",
   "stats": "250 Máu 20 Giáp 20 Kháng phép 2 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_horizonfocus.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_horizonfocus.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_Hullcrusher",
@@ -299,7 +320,8 @@
   "desc": "Bắt đầu giao tranh: Nếu không có đồng minh liền kề, được tăng 500 Máu, 15% Sức Mạnh Công Kích và 15% Sức Mạnh Phép Thuật.",
   "stats": "60 Giáp 60 Kháng phép",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_hullcrusher.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_hullcrusher.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_InfinityForce",
@@ -312,7 +334,8 @@
   "desc": "Tăng MỌI CHỈ SỐ!",
   "stats": "300 Máu 30% SMCK 30% SMPT 30 Giáp 30 Kháng phép 30% Tốc đánh",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_infinityforce.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_infinityforce.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_LichBane",
@@ -325,7 +348,8 @@
   "desc": "Đòn đánh đầu tiên của chủ sở hữu sau mỗi lần thi triển Kỹ Năng sẽ gây thêm ? sát thương phép.\r\n\r\nSát thương tăng lên theo Giai Đoạn.",
   "stats": "55% SMPT 10% Tốc đánh",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_lichbane.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_lichbane.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_LightshieldCrest",
@@ -338,7 +362,8 @@
   "desc": "Mỗi 3 giây, tạo Lá Chắn cho đồng minh có phần trăm Máu thấp nhất, giá trị lá chắn bằng 70% tổng Giáp và Kháng Phép của chủ sở hữu trong 5 giây.\r\n\r\nKhi bị hạ gục, trao Lá Chắn này cho tất cả đồng minh.",
   "stats": "55 Giáp 55 Kháng phép",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_lightshieldcrest.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_lightshieldcrest.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_LudensTempest",
@@ -351,7 +376,8 @@
   "desc": "100% sát thương kết liễu vượt trội + 130 sẽ được gây thành sát thương phép lên 2 kẻ địch gần mục tiêu nhất.",
   "stats": "55% SMCK 55% SMPT",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_ludenstempest.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_ludenstempest.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_Manazane",
@@ -364,7 +390,8 @@
   "desc": "Sau khi thi triển lần đầu trong giao tranh, hồi lại 110 Năng Lượng trong vòng 5 giây.",
   "stats": "15% SMCK 15% SMPT 1 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_manazane.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_manazane.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_Mittens",
@@ -377,7 +404,8 @@
   "desc": "Thu nhỏ chủ sở hữu, tăng tốc độ di chuyển và miễn nhiễm với Làm Chậm, Thiêu Đốt và Vết Thương Sâu.\r\n\r\nLàm Chậm: Giảm Tốc Độ Đánh.\r\nThiêu Đốt: Gây sát thương chuẩn mỗi giây dựa trên phần trăm Máu tối đa của mục tiêu.\r\nVết Thương Sâu: Giảm hồi máu nhận được.",
   "stats": "65% Tốc đánh 15% Khuếch đại ST",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_mittens.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_mittens.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_MogulsMail",
@@ -390,7 +418,8 @@
   "desc": "Tăng 1 Giáp, 1 Kháng Phép và 3 Máu khi nhận sát thương, cộng dồn tối đa 35 lần.\r\n\r\nKhi đạt cộng dồn tối đa, nhận 1 vàng và tiếp tục nhận 1 vàng mỗi 11 giây.\r\n\r\nSố vàng đã tạo ra trong trận này: ?\r\n\r\n[Duy nhất - chỉ 1 mỗi tướng]",
   "stats": "300 Máu",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_mogulsmail.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_mogulsmail.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_NavoriFlickerblade",
@@ -403,7 +432,8 @@
   "desc": "Đòn đánh cho 4% Tốc Độ Đánh cộng dồn. Mỗi 3 đòn đánh cũng sẽ cho 2% Sức Mạnh Công Kích và 2% Sức Mạnh Phép Thuật.",
   "stats": "10% SMPT 20% Tốc đánh",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_navoriflickerblade.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_navoriflickerblade.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_RapidFireCannon",
@@ -416,7 +446,8 @@
   "desc": "Tăng +1 Tầm Đánh, tăng thêm 1 mỗi khi chủ sở hữu hạ gục 1 kẻ địch.",
   "stats": "55% Tốc đánh 5% Khuếch đại ST",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_rapidfirecannon.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_rapidfirecannon.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_SeekersArmguard",
@@ -429,7 +460,8 @@
   "desc": "Tham gia hạ gục sẽ tăng 20 Sức Mạnh Phép Thuật, Giáp và Kháng Phép cho chủ sở hữu.",
   "stats": "25% SMPT 10 Giáp 10 Kháng phép 20% Hút máu toàn phần",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_seekersarmguard.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_seekersarmguard.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_SilvermereDawn",
@@ -442,7 +474,8 @@
   "desc": "Trao miễn nhiễm Làm Choáng và đòn đánh của chủ sở hữu sẽ Làm Choáng kẻ địch trong 0.8 giây.\r\n\r\nTốc Độ Đánh của chủ sở hữu được đặt cố định là 0.5.",
   "stats": "150% SMCK 30 Giáp 30 Kháng phép 30% Hút máu toàn phần",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_silvermeredawn.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_silvermeredawn.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_SnipersFocus",
@@ -455,7 +488,8 @@
   "desc": "Nhận 40% Khuếch Đại Sát Thương lên các mục tiêu cách xa từ 4 ô trở lên.",
   "stats": "20% SMCK 20% SMPT 20% Tốc đánh 3 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_snipersfocus.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_snipersfocus.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_StatikkShiv",
@@ -468,7 +502,8 @@
   "desc": "Mỗi đòn đánh thứ 3 gây thêm sát thương phép bằng 15 + 35% Sức Mạnh Phép Thuật của chủ sở hữu lên 6 kẻ địch.",
   "stats": "25% SMPT 40% Tốc đánh",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_statikkshiv.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_statikkshiv.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Item_Artifact_TalismanOfAscension",
@@ -481,7 +516,8 @@
   "desc": "Sau 22 giây, tăng 100% Máu tối đa, 12 Hồi Năng Lượng, và 120% Khuếch Đại Sát Thương cho đến hết giao tranh.",
   "stats": "450 Máu 20% SMCK 20% SMPT",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_item_artifact_talismanofascension.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_item_artifact_talismanofascension.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_TheIndomitable",
@@ -494,7 +530,8 @@
   "desc": "Tốc Độ Di Chuyển của chủ sở hữu bị giảm mạnh.\r\n\r\nNhận 15% Máu tối đa, trở nên không thể cản phá và kéo mục tiêu hiện tại vào tầm đánh cận chiến.",
   "stats": "500 Máu 20 Giáp 20 Kháng phép",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_theindomitable.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_theindomitable.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_TitanicHydra",
@@ -507,7 +544,8 @@
   "desc": "Đòn đánh gây sát thương vật lý cộng thêm bằng 2% Máu tối đa + 4% Sức Mạnh Công Kích của chủ sở hữu lên mục tiêu và những kẻ địch liền kề.",
   "stats": "300 Máu 20% SMCK 20% Tốc đánh",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_titanichydra.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_titanichydra.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_VoidGauntlet",
@@ -520,7 +558,8 @@
   "desc": "Tích trữ 30% Máu tối đa và thêm 2.5% mỗi giây. Khi hy sinh, giải phóng sát thương phép tương đương lượng Máu đã tích trữ cho các kẻ địch trong phạm vi 4 ô.\r\n\r\nDuy nhất - chỉ 1 mỗi tướng",
   "stats": "300 Máu 10% Bền bỉ",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_voidgauntlet.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_voidgauntlet.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_WitsEnd",
@@ -533,7 +572,8 @@
   "desc": "Đòn đánh gây thêm ? sát thương phép.\r\nHồi máu cho chủ sở hữu bằng 25% tổng lượng sát thương phép đã gây ra.\r\n\r\nSát thương tăng dựa theo Giai Đoạn.",
   "stats": "300 Máu 20 Giáp 20 Kháng phép 25% Tốc đánh",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_witsend.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_witsend.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Artifact_ZhonyasParadox",
@@ -546,7 +586,8 @@
   "desc": "Một lần mỗi giao tranh, khi còn 40% Máu, trở nên bất tử, không thể cản phá và không thể chỉ định trong 3 giây.\r\n\r\nDuy nhất - chỉ 1 mỗi tướng",
   "stats": "25% SMPT 25 Giáp 25 Kháng phép",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_zhonyasparadox.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_artifact_zhonyasparadox.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_artifact.png"
  },
  {
   "id": "DA_Bloodthirster",
@@ -564,7 +605,8 @@
   "desc": "Một lần mỗi giao tranh khi còn 50% Máu, nhận Lá Chắn bằng 25% Máu tối đa. Sau khi hiệu ứng này được kích hoạt, nhận 15% Hút Máu Toàn Phần cho đến hết giao tranh.",
   "stats": "15% SMCK 15% SMPT 20 Kháng phép 20% Hút máu toàn phần",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_bloodthirster.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_bloodthirster.png",
+  "frame": null
  },
  {
   "id": "DA_BloodthirsterRadiant",
@@ -579,7 +621,8 @@
   "desc": "Một lần mỗi giao tranh khi còn 50% Máu, nhận Lá Chắn bằng 50% Máu tối đa. Sau khi hiệu ứng này được kích hoạt, nhận 30% Hút Máu Toàn Phần cho đến hết giao tranh.",
   "stats": "30% SMCK 30% SMPT 40 Kháng phép 40% Hút máu toàn phần",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_bloodthirsterradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_bloodthirsterradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_BlueBuff",
@@ -597,7 +640,8 @@
   "desc": "Bắt đầu giao tranh: Nhận 10 Năng Lượng.",
   "stats": "15% SMCK 15% SMPT 6 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_bluebuff.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_bluebuff.png",
+  "frame": null
  },
  {
   "id": "DA_BlueBuffRadiant",
@@ -612,7 +656,8 @@
   "desc": "Bắt đầu giao tranh: Nhận 20 Năng Lượng.",
   "stats": "40% SMCK 40% SMPT 12 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_bluebuffradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_bluebuffradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_BrambleVest",
@@ -630,7 +675,8 @@
   "desc": "Nhận 6% Máu tối đa.\r\n\r\nGiảm 5% sát thương nhận vào từ đòn đánh. Khi bị trúng đòn đánh bất kỳ, gây 100 sát thương phép lên tất cả kẻ địch liền kề.\r\n\r\nHồi chiêu: 2 giây",
   "stats": "50 Giáp",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_bramblevest.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_bramblevest.png",
+  "frame": null
  },
  {
   "id": "DA_BrambleVestRadiant",
@@ -645,7 +691,8 @@
   "desc": "Nhận 12% Máu tối đa.\r\n\r\nGiảm 10% sát thương nhận vào từ đòn đánh. Khi bị trúng đòn đánh bất kỳ, gây 200 sát thương phép lên tất cả kẻ địch liền kề.\r\n\r\nHồi chiêu: 2 giây",
   "stats": "100 Giáp",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_bramblevestradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_bramblevestradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_Component_BFSword",
@@ -658,7 +705,8 @@
   "desc": "+10% Sức Mạnh Công Kích",
   "stats": "10% SMCK",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_component_bfsword.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_component_bfsword.png",
+  "frame": null
  },
  {
   "id": "DA_Component_ChainVest",
@@ -671,7 +719,8 @@
   "desc": "+20 Giáp",
   "stats": "20 Giáp",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_component_chainvest.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_component_chainvest.png",
+  "frame": null
  },
  {
   "id": "DA_Component_FryingPan",
@@ -684,7 +733,8 @@
   "desc": "...còn lý do nào khác để nó ở đây nữa?",
   "stats": "",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_component_fryingpan.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_component_fryingpan.png",
+  "frame": null
  },
  {
   "id": "DA_Component_GiantsBelt",
@@ -697,7 +747,8 @@
   "desc": "+150 Máu",
   "stats": "150 Máu",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_component_giantsbelt.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_component_giantsbelt.png",
+  "frame": null
  },
  {
   "id": "DA_Component_NeedlesslyLargeRod",
@@ -710,7 +761,8 @@
   "desc": "+10% Sức Mạnh Phép Thuật",
   "stats": "10% SMPT",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_component_needlesslylargerod.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_component_needlesslylargerod.png",
+  "frame": null
  },
  {
   "id": "DA_Component_NegatronCloak",
@@ -723,7 +775,8 @@
   "desc": "+20 Kháng Phép",
   "stats": "20 Kháng phép",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_component_negatroncloak.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_component_negatroncloak.png",
+  "frame": null
  },
  {
   "id": "DA_Component_RecurveBow",
@@ -736,7 +789,8 @@
   "desc": "+10% Tốc Độ Đánh",
   "stats": "10% Tốc đánh",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_component_recurvebow.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_component_recurvebow.png",
+  "frame": null
  },
  {
   "id": "DA_Component_SparringGloves",
@@ -749,7 +803,8 @@
   "desc": "+20% Tỉ Lệ Chí Mạng",
   "stats": "20% Chí mạng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_component_sparringgloves.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_component_sparringgloves.png",
+  "frame": null
  },
  {
   "id": "DA_Component_Spatula",
@@ -762,7 +817,8 @@
   "desc": "Nó phải có tác dụng gì đó...",
   "stats": "",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_component_spatula.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_component_spatula.png",
+  "frame": null
  },
  {
   "id": "DA_Component_TearOfTheGoddess",
@@ -775,7 +831,8 @@
   "desc": "+1 Hồi Năng Lượng",
   "stats": "1 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_component_tearofthegoddess.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_component_tearofthegoddess.png",
+  "frame": null
  },
  {
   "id": "DA_Crownguard",
@@ -793,7 +850,8 @@
   "desc": "Bắt đầu giao tranh: Nhận Lá Chắn bằng 20% Máu tối đa trong 8 giây.\r\n\r\nMọi hiệu ứng hồi máu và lá chắn lên chủ sở hữu được tăng thêm 25%.",
   "stats": "100 Máu 10% SMPT 20 Giáp",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_crownguard.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_crownguard.png",
+  "frame": null
  },
  {
   "id": "DA_CrownguardRadiant",
@@ -808,7 +866,8 @@
   "desc": "Bắt đầu giao tranh: Nhận Lá Chắn bằng 30% Máu tối đa trong 8 giây.\r\n\r\nMọi hiệu ứng hồi máu và lá chắn lên chủ sở hữu được tăng thêm 50%.",
   "stats": "200 Máu 10% SMPT 20 Giáp",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_crownguardradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_crownguardradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_Deathblade",
@@ -826,7 +885,8 @@
   "desc": "Nhận thêm 15% Sức Mạnh Công Kích từ mọi nguồn.{ItemTags.Deathblade.DeadlierBladeStacks}",
   "stats": "60% SMCK",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_deathblade.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_deathblade.png",
+  "frame": null
  },
  {
   "id": "DA_DeathbladeRadiant",
@@ -841,7 +901,8 @@
   "desc": "Nhận thêm 30% Sức Mạnh Công Kích từ mọi nguồn.{ItemTags.Deathblade.DeadlierBladeStacks}",
   "stats": "100% SMCK",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_deathbladeradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_deathbladeradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_DragonsClaw",
@@ -859,7 +920,8 @@
   "desc": "Nhận 6% Máu tối đa. Mỗi 2 giây, hồi 2.5% Máu tối đa.",
   "stats": "60 Kháng phép",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_dragonsclaw.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_dragonsclaw.png",
+  "frame": null
  },
  {
   "id": "DA_DragonsClawRadiant",
@@ -874,7 +936,8 @@
   "desc": "Nhận 28% Máu tối đa.\r\n\r\nMỗi 2 giây, hồi 5% Máu tối đa.",
   "stats": "120 Kháng phép",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_dragonsclawradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_dragonsclawradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_EdgeOfNight",
@@ -892,7 +955,8 @@
   "desc": "Khi còn 40% Máu, trở nên không thể bị nhắm tới trong thoáng chốc, loại bỏ các hiệu ứng bất lợi và hồi lại 15% Máu đã mất.",
   "stats": "10% SMCK 10% SMPT 20 Giáp 15% Tốc đánh",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_edgeofnight.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_edgeofnight.png",
+  "frame": null
  },
  {
   "id": "DA_EdgeOfNightRadiant",
@@ -907,7 +971,8 @@
   "desc": "Khi còn 40% Máu, trở nên không thể bị nhắm tới trong thoáng chốc, loại bỏ mọi hiệu ứng bất lợi và hồi lại toàn bộ Máu đã mất.",
   "stats": "30% SMCK 30% SMPT 40 Giáp 30% Tốc đánh",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_edgeofnightradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_edgeofnightradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_Evenshroud",
@@ -925,7 +990,8 @@
   "desc": "Phân Tách 30% kẻ địch trong vòng 2 ô. Nhận 15 Giáp và Kháng Phép trong 15 giây đầu tiên của giao tranh.\r\n\r\nPhân Tách: Giảm Giáp",
   "stats": "20 Kháng phép 250 Máu",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_evenshroud.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_evenshroud.png",
+  "frame": null
  },
  {
   "id": "DA_EvenshroudRadiant",
@@ -940,7 +1006,8 @@
   "desc": "Phân Tách 30% kẻ địch trong phạm vi 3 ô. Nhận 50 Giáp và Kháng Phép trong 20 giây đầu tiên của giao tranh.\r\n\r\nPhân Tách: Giảm Giáp",
   "stats": "500 Máu 40 Kháng phép",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_evenshroudradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_evenshroudradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_GargoyleStoneplate",
@@ -958,7 +1025,8 @@
   "desc": "Tăng 10 Giáp và 10 Kháng Phép với mỗi kẻ địch đang nhắm vào chủ sở hữu.",
   "stats": "100 Máu 25 Giáp 25 Kháng phép",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate.png",
+  "frame": null
  },
  {
   "id": "DA_GargoyleStoneplate_Radiant",
@@ -973,7 +1041,8 @@
   "desc": "Tăng 20 Giáp và 20 Kháng Phép với mỗi kẻ địch đang nhắm vào chủ sở hữu.",
   "stats": "400 Máu 50 Giáp 50 Kháng phép",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate_radiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_gargoylestoneplate_radiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_GiantSlayer",
@@ -992,7 +1061,8 @@
   "desc": "Nhận thêm 15% Khuếch Đại Sát Thương khi đánh Tướng Đỡ Đòn.",
   "stats": "15% SMCK 15% SMPT 15% Tốc đánh 15% Khuếch đại ST",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_giantslayer.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_giantslayer.png",
+  "frame": null
  },
  {
   "id": "DA_GiantSlayer_Radiant",
@@ -1008,7 +1078,8 @@
   "desc": "Nhận thêm 30% Khuếch Đại Sát Thương khi đánh Tướng Đỡ Đòn.",
   "stats": "30% SMCK 30% SMPT 30% Tốc đánh 30% Khuếch đại ST",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_giantslayer_radiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_giantslayer_radiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_GuinsoosRageblade",
@@ -1026,7 +1097,8 @@
   "desc": "Nhận 7% Tốc Độ Đánh cộng dồn mỗi giây.",
   "stats": "10% SMPT 10% Tốc đánh",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_guinsoosrageblade.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_guinsoosrageblade.png",
+  "frame": null
  },
  {
   "id": "DA_GuinsoosRagebladeRadiant",
@@ -1041,7 +1113,8 @@
   "desc": "Nhận 16% Tốc Độ Đánh cộng dồn mỗi giây.",
   "stats": "20% SMPT 25% Tốc đánh",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_guinsoosragebladeradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_guinsoosragebladeradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_HandOfJustice",
@@ -1060,7 +1133,8 @@
   "desc": "Nhận 2 hiệu ứng:\r\n• 18% Sức Mạnh Công Kích và 18% Sức Mạnh Phép Thuật.\r\n• 12% Hút Máu Toàn Phần.\r\n\r\nKhi còn trên 50% máu, nhận gấp đôi lượng Sức Mạnh Công Kích và Sức Mạnh Phép Thuật. Khi còn dưới 50% Máu, nhận gấp đôi lượng Hút Máu Toàn Phần.",
   "stats": "20% Chí mạng 1 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_handofjustice.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_handofjustice.png",
+  "frame": null
  },
  {
   "id": "DA_HandOfJusticeRadiant",
@@ -1076,7 +1150,8 @@
   "desc": "Nhận 2 hiệu ứng:\r\n• 35% Sức Mạnh Công Kích và 35% Sức Mạnh Phép Thuật.\r\n• 25% Hút Máu Toàn Phần.\r\n\r\nKhi còn trên 50% máu, nhận gấp đôi lượng Sức Mạnh Công Kích và Sức Mạnh Phép Thuật. Khi còn dưới 50% Máu, nhận gấp đôi lượng Hút Máu Toàn Phần.",
   "stats": "40% Chí mạng 2 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_handofjusticeradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_handofjusticeradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_HextechGunblade",
@@ -1094,7 +1169,8 @@
   "desc": "Hồi máu cho đồng minh thấp Máu nhất bằng 20% lượng sát thương gây ra.\r\n\r\nHồi Máu Đồng Minh: ?",
   "stats": "20% SMCK 20% SMPT 15% Hút máu toàn phần 1 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_hextechgunblade.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_hextechgunblade.png",
+  "frame": null
  },
  {
   "id": "DA_HextechGunbladeRadiant",
@@ -1109,7 +1185,8 @@
   "desc": "Hồi máu cho đồng minh thấp Máu nhất bằng 40% lượng sát thương gây ra.\r\n\r\nHồi Máu Đồng Minh: ?",
   "stats": "40% SMCK 40% SMPT 30% Hút máu toàn phần 2 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_hextechgunbladeradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_hextechgunbladeradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_InfinityEdge",
@@ -1127,7 +1204,8 @@
   "desc": "Nhận Chuẩn Xác.\r\n\r\nChuẩn Xác: Sát thương kỹ năng có thể chí mạng. Chỉ số Chuẩn Xác cộng thêm tăng 10% Sát Thương Chí Mạng.",
   "stats": "35% SMCK 35% Chí mạng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_infinityedge.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_infinityedge.png",
+  "frame": null
  },
  {
   "id": "DA_InfinityEdgeRadiant",
@@ -1142,7 +1220,8 @@
   "desc": "Nhận Chuẩn Xác.\r\n\r\nChuẩn Xác: Sát thương kỹ năng có thể chí mạng. Chỉ số Chuẩn Xác cộng thêm tăng 10% Sát Thương Chí Mạng.",
   "stats": "75% SMCK 75% Chí mạng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_infinityedgeradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_infinityedgeradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_IonicSpark",
@@ -1160,7 +1239,8 @@
   "desc": "Cào Xé 30% kẻ địch trong vòng 2 ô. Khi kẻ địch sử dụng Kỹ Năng, gây sát thương phép tương đương 150% Năng Lượng đã tiêu hao.\r\n\r\nCào Xé: Giảm Kháng Phép",
   "stats": "350 Máu 15% SMPT 35 Kháng phép",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_ionicspark.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_ionicspark.png",
+  "frame": null
  },
  {
   "id": "DA_IonicSparkRadiant",
@@ -1175,7 +1255,8 @@
   "desc": "30% Cào Xé những kẻ địch trong phạm vi 2 ô. Khi kẻ địch sử dụng Kỹ Năng, gây sát thương phép tương đương 300% Năng Lượng đã tiêu hao.\r\n\r\nCào Xé: Giảm Kháng Phép",
   "stats": "700 Máu 30% SMPT 70 Kháng phép",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_ionicsparkradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_ionicsparkradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_JeweledGauntlet",
@@ -1193,7 +1274,8 @@
   "desc": "Nhận Chuẩn Xác.\r\n\r\nChuẩn Xác: Sát thương kỹ năng có thể chí mạng. Chỉ số Chuẩn Xác cộng thêm tăng 10% Sát Thương Chí Mạng.",
   "stats": "35% SMPT 35% Chí mạng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_jeweledgauntlet.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_jeweledgauntlet.png",
+  "frame": null
  },
  {
   "id": "DA_JeweledGauntletRadiant",
@@ -1208,7 +1290,8 @@
   "desc": "Nhận Chuẩn Xác.\r\n\r\nChuẩn Xác: Sát thương kỹ năng có thể chí mạng. Chỉ số Chuẩn Xác cộng thêm tăng 10% Sát Thương Chí Mạng.",
   "stats": "75% SMPT 75% Chí mạng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_jeweledgauntletradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_jeweledgauntletradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_KrakensFury",
@@ -1226,7 +1309,8 @@
   "desc": "Đòn đánh cho 3.5% Sức Mạnh Công Kích cộng dồn, tối đa 15 đòn đánh. Sau 15 đòn đánh, nhận 15% Tốc Độ Đánh.",
   "stats": "10% SMCK 20 Kháng phép 10% Tốc đánh",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_krakensfury.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_krakensfury.png",
+  "frame": null
  },
  {
   "id": "DA_KrakensFury_Radiant",
@@ -1241,7 +1325,8 @@
   "desc": "Đòn đánh cho 7% Sức Mạnh Công Kích cộng dồn, tối đa 15 đòn đánh. Sau 15 đòn đánh, nhận 30% Tốc Độ Đánh.",
   "stats": "20% SMCK 40 Kháng phép 20% Tốc đánh",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_krakensfury_radiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_krakensfury_radiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_LastWhisper",
@@ -1259,7 +1344,8 @@
   "desc": "Sát thương Kỹ Năng và Đòn Đánh sẽ gây 30% Phân Tách lên mục tiêu trong 3 giây. Hiệu ứng này không cộng dồn.\r\n\r\nPhân Tách: Giảm Giáp",
   "stats": "15% SMCK 20% Tốc đánh 20% Chí mạng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_lastwhisper.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_lastwhisper.png",
+  "frame": null
  },
  {
   "id": "DA_LastWhisperRadiant",
@@ -1274,7 +1360,8 @@
   "desc": "Đòn Đánh và sát thương Kỹ Năng gây Phân Tách 30% lên mục tiêu cho đến hết giao tranh. Hiệu ứng này không cộng dồn.\r\n\r\nPhân Tách: Giảm Giáp",
   "stats": "45% SMCK 40% Tốc đánh 40% Chí mạng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_lastwhisperradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_lastwhisperradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_LuckyItemChest",
@@ -1287,7 +1374,8 @@
   "desc": "Sử dụng lên 1 tướng để mở kho vũ khí trang bị đặc biệt phù hợp với tướng đó.\r\n\r\nNhững trang bị này được đề xuất dựa trên bộ trang bị khuyến nghị của tướng.",
   "stats": "",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_luckyitemchest.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_luckyitemchest.png",
+  "frame": null
  },
  {
   "id": "DA_RadiantLuckyItemChest",
@@ -1300,7 +1388,8 @@
   "desc": "Sử dụng lên 1 tướng để mở kho vũ khí trang bị đặc biệt phù hợp với tướng đó.\r\n\r\nNhững trang bị này được đề xuất dựa trên bộ trang bị khuyến nghị của tướng.",
   "stats": "",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_radiantluckyitemchest.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_radiantluckyitemchest.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_MasterworkUpgrade",
@@ -1313,7 +1402,8 @@
   "desc": "Sử dụng lên 1 tướng để lựa chọn phiên bản Ánh Sáng của trang bị hoàn chỉnh có thể chế tạo cho tướng đó. Nâng cấp trang bị mà bạn chọn lên dạng Ánh Sáng rồi tháo ra.",
   "stats": "",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_masterworkupgrade.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_masterworkupgrade.png",
+  "frame": null
  },
  {
   "id": "DA_Morellonomicon",
@@ -1331,7 +1421,8 @@
   "desc": "Đòn Đánh và Kỹ Năng gây Thiêu Đốt 1% và Vết Thương Sâu 33% lên kẻ địch trong 10 giây.\r\n\r\nThiêu Đốt: Gây sát thương chuẩn mỗi giây theo Máu tối đa của mục tiêu.\r\nVết Thương Sâu: Giảm hồi máu nhận được.",
   "stats": "150 Máu 20% SMPT 1 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_morellonomicon.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_morellonomicon.png",
+  "frame": null
  },
  {
   "id": "DA_MorellonomiconRadiant",
@@ -1346,7 +1437,8 @@
   "desc": "Đòn Đánh và Kỹ Năng gây Thiêu Đốt 2% và Vết Thương Sâu 33% lên kẻ địch trong 10 giây.\r\n\r\nThiêu Đốt: Gây sát thương chuẩn mỗi giây theo Máu tối đa của mục tiêu.\r\nVết Thương Sâu: Giảm hồi máu nhận được.",
   "stats": "300 Máu 35% SMPT 2 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_morellonomiconradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_morellonomiconradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_NashorsTooth",
@@ -1364,7 +1456,8 @@
   "desc": "Các đòn đánh giúp hồi lại 2 Năng Lượng, tăng thành 4 nếu là đòn chí mạng.",
   "stats": "150 Máu 15% SMPT 10% Tốc đánh 20% Chí mạng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_nashorstooth.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_nashorstooth.png",
+  "frame": null
  },
  {
   "id": "DA_NashorsToothRadiant",
@@ -1379,7 +1472,8 @@
   "desc": "Các đòn đánh giúp hồi lại 4 Năng Lượng, tăng thành 6 nếu là đòn chí mạng.",
   "stats": "300 Máu 30% SMPT 20% Tốc đánh 40% Chí mạng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_nashorstoothradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_nashorstoothradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_ProtectorsVow",
@@ -1397,7 +1491,8 @@
   "desc": "Bắt đầu giao tranh: Nhận 20 Năng Lượng.\r\n\r\nKhi còn 40% Máu, nhận 15 Năng Lượng và một Lá Chắn tương đương 20% Máu tối đa.",
   "stats": "25 Giáp 25 Kháng phép 1 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_protectorsvow.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_protectorsvow.png",
+  "frame": null
  },
  {
   "id": "DA_ProtectorsVowRadiant",
@@ -1412,7 +1507,8 @@
   "desc": "Bắt đầu giao tranh: Nhận 40 Năng Lượng.\r\n\r\nKhi còn 40% Máu, nhận 30 Năng Lượng và một Lá Chắn tương đương 50% Máu tối đa",
   "stats": "50 Giáp 50 Kháng phép 2 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_protectorsvowradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_protectorsvowradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_Quicksilver",
@@ -1430,7 +1526,8 @@
   "desc": "Trở nên Không Thể Cản Phá trong 18 giây đầu giao tranh.\r\n\r\nNhận 3% Tốc Độ Đánh cộng dồn mỗi giây.",
   "stats": "20 Kháng phép 15% Tốc đánh 20% Chí mạng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_quicksilver.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_quicksilver.png",
+  "frame": null
  },
  {
   "id": "DA_QuicksilverRadiant",
@@ -1445,7 +1542,8 @@
   "desc": "Nhận hiệu ứng Không Thể Cản Phá trong 45 giây đầu giao tranh.\r\n\r\nNhận 6% Tốc Độ Đánh cộng dồn mỗi giây.",
   "stats": "40 Kháng phép 40% Tốc đánh 40% Chí mạng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_quicksilverradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_quicksilverradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_RabadonsDeathcap",
@@ -1463,7 +1561,8 @@
   "desc": "Nhận thêm 15% Sức Mạnh Phép Thuật từ mọi nguồn.{ItemTags.RabadonsDeathcap.DeadlierCapsStacks}",
   "stats": "60% SMPT",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_rabadonsdeathcap.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_rabadonsdeathcap.png",
+  "frame": null
  },
  {
   "id": "DA_RabadonsDeathcap_Radiant",
@@ -1478,7 +1577,8 @@
   "desc": "Nhận thêm 30% Sức Mạnh Phép Thuật từ mọi nguồn.{ItemTags.RabadonsDeathcap.DeadlierCapsStacks}",
   "stats": "115% SMPT",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_rabadonsdeathcap_radiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_rabadonsdeathcap_radiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_RedBuff",
@@ -1496,7 +1596,8 @@
   "desc": "Đòn Đánh và Kỹ Năng gây Thiêu Đốt 1% và Vết Thương Sâu 33% lên kẻ địch trong 5 giây.\r\n\r\nThiêu Đốt: Gây sát thương chuẩn mỗi giây theo Máu tối đa của mục tiêu\r\nVết Thương Sâu: Giảm hồi máu nhận được",
   "stats": "45% Tốc đánh 3% Khuếch đại ST",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_redbuff.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_redbuff.png",
+  "frame": null
  },
  {
   "id": "DA_RedBuffRadiant",
@@ -1511,7 +1612,8 @@
   "desc": "Đòn Đánh và Kỹ Năng gây Thiêu Đốt 2% và Vết Thương Sâu 33% lên kẻ địch trong 5 giây.\r\n\r\nThiêu Đốt: Gây sát thương chuẩn mỗi giây theo Máu tối đa của mục tiêu\r\nVết Thương Sâu: Giảm hồi máu nhận được",
   "stats": "80% Tốc đánh 6% Khuếch đại ST",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_redbuffradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_redbuffradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_ScissorSalvager",
@@ -1524,7 +1626,8 @@
   "desc": "Sử dụng lên một tướng để gỡ tất cả trang bị và tách chúng thành các trang bị thành phần.\r\n\r\nKhông thể tháo rời các trang bị Linh Thú và Ấn.\r\nKhông thể sử dụng lên tướng khi đang giao tranh.\r\nTiêu Thụ: Trang bị này sẽ biến mất sau khi sử dụng.",
   "stats": "",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_scissorsalvager.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_scissorsalvager.png",
+  "frame": null
  },
  {
   "id": "DA_SpearOfShojin",
@@ -1543,7 +1646,8 @@
   "desc": "Các đòn đánh giúp hồi lại 5 Năng Lượng.",
   "stats": "18% SMCK 18% SMPT 1 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_spearofshojin.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_spearofshojin.png",
+  "frame": null
  },
  {
   "id": "DA_SpearOfShojinRadiant",
@@ -1559,7 +1663,8 @@
   "desc": "Các đòn đánh giúp hồi lại 10 Năng Lượng.",
   "stats": "35% SMCK 35% SMPT 2 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_spearofshojinradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_spearofshojinradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_SpiritVisage",
@@ -1577,7 +1682,8 @@
   "desc": "Hồi lại 2% Máu đã mất mỗi giây.",
   "stats": "300 Máu 10% Bền bỉ 2 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_spiritvisage.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_spiritvisage.png",
+  "frame": null
  },
  {
   "id": "DA_SpiritVisage_Radiant",
@@ -1592,7 +1698,8 @@
   "desc": "Hồi lại 4% Máu đã mất mỗi giây.",
   "stats": "700 Máu 18% Bền bỉ 4 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_spiritvisage_radiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_spiritvisage_radiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_SteadfastHeart",
@@ -1610,7 +1717,8 @@
   "desc": "Nhận 5% Chống Chịu. Khi còn hơn 50% Máu, thay vào đó nhận 15% Chống Chịu.{Augment.Variant.HeartofSteel.Tooltip}",
   "stats": "250 (Máu) 20 Giáp 20% Chí mạng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_steadfastheart.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_steadfastheart.png",
+  "frame": null
  },
  {
   "id": "DA_SteadfastHeartRadiant",
@@ -1625,7 +1733,8 @@
   "desc": "Nhận 10% Chống Chịu. Khi còn hơn 50% Máu, thay vào đó nhận 30% Chống Chịu.{Augment.Variant.HeartofSteel.Tooltip}",
   "stats": "500 (Máu) 40 Giáp 40% Chí mạng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_steadfastheartradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_steadfastheartradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_SteraksGage",
@@ -1643,7 +1752,8 @@
   "desc": "Khi còn 60% Máu, nhận Lá Chắn bằng 40% Máu tối đa của chủ sở hữu, giảm dần trong vòng 4 giây.",
   "stats": "300 Máu 45% SMCK",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_steraksgage.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_steraksgage.png",
+  "frame": null
  },
  {
   "id": "DA_SteraksGageRadiant",
@@ -1658,7 +1768,8 @@
   "desc": "Khi còn 60% Máu, nhận Lá Chắn bằng 80% Máu tối đa của chủ sở hữu, giảm dần trong vòng 6 giây.",
   "stats": "600 Máu 90% SMCK",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_steraksgageradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_steraksgageradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_StrikersFlail",
@@ -1677,7 +1788,8 @@
   "desc": "Đòn Chí Mạng sẽ cho 5% Khuếch Đại Sát Thương trong 5 giây, cộng dồn tối đa 4 lần.",
   "stats": "150 Máu 10% Tốc đánh 20% Chí mạng 10% Khuếch đại ST",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_strikersflail.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_strikersflail.png",
+  "frame": null
  },
  {
   "id": "DA_StrikersFlailRadiant",
@@ -1693,7 +1805,8 @@
   "desc": "Đòn Chí Mạng sẽ cho 10% Khuếch Đại Sát Thương trong 5 giây, cộng dồn tối đa 4 lần.",
   "stats": "300 Máu 20% Tốc đánh 40% Chí mạng 20% Khuếch đại ST",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_strikersflailradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_strikersflailradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_SunfireCape_Radiant",
@@ -1708,7 +1821,8 @@
   "desc": "Nhận 16% Máu tối đa.\r\n\r\nMỗi 2 giây, gây Thiêu Đốt 2% và Vết Thương Sâu 33% lên 1 kẻ địch trong vòng 2 ô trong 10 giây.\r\n\r\nThiêu Đốt: Gây sát thương chuẩn mỗi giây theo Máu tối đa của mục tiêu.\r\nVết Thương Sâu: Giảm hồi máu.",
   "stats": "300 Máu 40 Giáp",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_sunfirecape_radiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_sunfirecape_radiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_SunfireCape",
@@ -1726,7 +1840,8 @@
   "desc": "Nhận 8% Máu tối đa.\r\n\r\nMỗi 2 giây, gây Thiêu Đốt 1% và Vết Thương Sâu 33% lên 1 kẻ địch trong vòng 2 ô trong 10 giây.\r\n\r\nThiêu Đốt: Gây sát thương chuẩn mỗi giây theo Máu tối đa của mục tiêu.\r\nVết Thương Sâu: Giảm hồi máu.",
   "stats": "150 Máu 20 Giáp",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_sunfirecape.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_sunfirecape.png",
+  "frame": null
  },
  {
   "id": "DA_TacticiansCape",
@@ -1742,7 +1857,8 @@
   "desc": "Đội của bạn được +1 số lượng tướng tối đa.\r\n\r\n10% cơ hội rớt ra 1 vàng sau khi giao tranh 10 giây.\r\n\r\n...và một chút may mắn.",
   "stats": "",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_tacticianscape.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_tacticianscape.png",
+  "frame": null
  },
  {
   "id": "DA_TacticiansCrown",
@@ -1758,7 +1874,8 @@
   "desc": "Đội của bạn được +1 số lượng tướng tối đa.\r\n\r\n10% cơ hội rớt ra 1 vàng khi chiến thắng giao tranh.\r\n\r\n...trái tim của một anh hùng...\"",
   "stats": "",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_tacticianscrown.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_tacticianscrown.png",
+  "frame": null
  },
  {
   "id": "DA_TacticiansShield",
@@ -1774,7 +1891,8 @@
   "desc": "Đội của bạn được +1 số lượng tướng tối đa.\r\n\r\n10% cơ hội rớt ra 1 vàng khi chủ sở hữu tử trận.\r\n\r\nChứa đầy tri thức của một Hiền Triết...",
   "stats": "",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_tacticiansshield.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_tacticiansshield.png",
+  "frame": null
  },
  {
   "id": "DA_ThiefsGloves",
@@ -1790,7 +1908,8 @@
   "desc": "Mỗi vòng đấu: Mang 2 trang bị ngẫu nhiên\r\n\r\n[Tốn 3 ô trang bị.]",
   "stats": "150 Máu 20% Chí mạng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_thiefsgloves.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_thiefsgloves.png",
+  "frame": null
  },
  {
   "id": "DA_ThiefsGlovesRadiant",
@@ -1803,7 +1922,8 @@
   "desc": "Mỗi vòng đấu: Mang 2 trang bị Ánh Sáng ngẫu nhiên\r\n\r\n[Tốn 3 ô trang bị.]",
   "stats": "150 Máu 20% Chí mạng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_thiefsglovesradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_thiefsglovesradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_TitansResolve",
@@ -1821,7 +1941,8 @@
   "desc": "Nhận 2% SMCK và SMPT khi tấn công hoặc nhận sát thương, cộng dồn tối đa 25 lần.\r\n\r\nỞ cộng dồn tối đa, nhận 15% Máu tối đa và trở nên Không Thể Cản Phá.",
   "stats": "20 Giáp 10% Tốc đánh",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_titansresolve.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_titansresolve.png",
+  "frame": null
  },
  {
   "id": "DA_TitansResolve_Radiant",
@@ -1836,7 +1957,8 @@
   "desc": "Nhận 4% SMCK và SMPT khi tấn công hoặc nhận sát thương, cộng dồn tối đa 25 lần.\r\n\r\nỞ cộng dồn tối đa, nhận 30% Máu tối đa và trở nên Không Thể Cản Phá.",
   "stats": "40 Giáp 20% Tốc đánh",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_titansresolve_radiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_titansresolve_radiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_VoidStaff",
@@ -1854,7 +1976,8 @@
   "desc": "Sát thương Kỹ Năng và Đòn Đánh sẽ gây 30% Cào Xé lên mục tiêu trong 5 giây. Hiệu ứng này không cộng dồn.\r\n\r\nCào Xé: Giảm Kháng Phép",
   "stats": "35% SMPT 15% Tốc đánh 1 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_voidstaff.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_voidstaff.png",
+  "frame": null
  },
  {
   "id": "DA_VoidStaffRadiant",
@@ -1869,7 +1992,8 @@
   "desc": "Sát thương từ Đòn Đánh và Kỹ Năng sẽ gây Cào Xé 30% lên mục tiêu cho đến hết giao tranh. Hiệu ứng này không cộng dồn.\r\n\r\nCào Xé: Giảm Kháng Phép",
   "stats": "75% SMPT 30% Tốc đánh 2 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_voidstaffradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_voidstaffradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_WarmogsArmor",
@@ -1887,7 +2011,8 @@
   "desc": "Nhận 18% Máu tối đa.",
   "stats": "550 Máu",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_warmogsarmor.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_warmogsarmor.png",
+  "frame": null
  },
  {
   "id": "DA_WarmogsArmorRadiant",
@@ -1902,7 +2027,8 @@
   "desc": "Nhận 36% Máu tối đa.",
   "stats": "1300 Máu",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_warmogsarmorradiant.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_warmogsarmorradiant.png",
+  "frame": "https://cdn.metatft.com/file/metatft/itemframes/t_item_frame_radiant.png"
  },
  {
   "id": "DA_Bard19_UniqueItem",
@@ -1915,7 +2041,8 @@
   "desc": "Đổi Kỹ Năng của Bard thành kỹ năng triệu hồi tinh linh chuông mà bạn có thể bán để nhận XP. Kỹ Năng này tốn thêm 130 Năng Lượng để thi triển.\r\n\r\nChỉ Bard mới có thể giữ trang bị này. Đưa Bard về hàng chờ để gỡ bỏ trang bị! Tạm thời ngừng hoạt động trong các vòng đấu với quái và sau khi thi triển trong giai đoạn bù giờ.",
   "stats": "",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_bard19_uniqueitem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_bard19_uniqueitem.png",
+  "frame": null
  },
  {
   "id": "TFT19_MundoUnique_Contract",
@@ -1928,7 +2055,8 @@
   "desc": "Sử dụng lên một tướng để ký hợp đồng cho họ làm Nghệ Sĩ Thu Âm. Họ nhận 5% Khuếch Đại Sát Thương và điểm hạ gục của họ trao cho Dr. Mundo Máu vĩnh viễn.\r\n\r\nKhông thể sử dụng lên tướng đang trong giao tranh.\r\nĐưa tướng về hàng chờ hoặc bán tướng để hủy hợp đồng!",
   "stats": "",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/tft19_mundounique_contract.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/tft19_mundounique_contract.png",
+  "frame": null
  },
  {
   "id": "DA_Arcanist19_Emblem",
@@ -1946,7 +2074,8 @@
   "traits": [
    "DA_Arcanist19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_arcanist19_emblem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_arcanist19_emblem.png",
+  "frame": null
  },
  {
   "id": "DA_Bodyguard19_Emblem",
@@ -1964,7 +2093,8 @@
   "traits": [
    "DA_Bodyguard19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_bodyguard19_emblem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_bodyguard19_emblem.png",
+  "frame": null
  },
  {
   "id": "DA_Choreographer19_Emblem",
@@ -1979,7 +2109,8 @@
   "traits": [
    "DA_Choreographer19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_choreographer19_emblem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_choreographer19_emblem.png",
+  "frame": null
  },
  {
   "id": "DA_DemonVision19_Emblem",
@@ -1997,7 +2128,8 @@
   "traits": [
    "DA_DemonVision19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_demonvision19_emblem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_demonvision19_emblem.png",
+  "frame": null
  },
  {
   "id": "DA_Frontman19_Emblem",
@@ -2015,7 +2147,8 @@
   "traits": [
    "DA_Frontman19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_frontman19_emblem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_frontman19_emblem.png",
+  "frame": null
  },
  {
   "id": "DA_GlitterBomb19_Emblem",
@@ -2030,7 +2163,8 @@
   "traits": [
    "DA_GlitterBomb19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_glitterbomb19_emblem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_glitterbomb19_emblem.png",
+  "frame": null
  },
  {
   "id": "DA_Heartsteel19_Emblem",
@@ -2048,7 +2182,8 @@
   "traits": [
    "DA_Heartsteel19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_heartsteel19_emblem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_heartsteel19_emblem.png",
+  "frame": null
  },
  {
   "id": "DA_Heartsteel19_PrismaticQuestItem",
@@ -2061,7 +2196,8 @@
   "desc": "Giúp các thành viên Heartsteel chuẩn bị cho màn tái xuất tiếp theo!",
   "stats": "",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_heartsteel19_prismaticquestitem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_heartsteel19_prismaticquestitem.png",
+  "frame": null
  },
  {
   "id": "TFT19_Heartsteel19_Selector1",
@@ -2074,7 +2210,8 @@
   "desc": "Dùng lên một tướng Heartsteel để chọn tướng đó làm Bias và cường hóa Kỹ Năng của tướng đó.\r\n\r\n{Set19.Trait.Heartsteel.Selected.Selected1Tooltip}",
   "stats": "",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/tft19_heartsteel19_selector1.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/tft19_heartsteel19_selector1.png",
+  "frame": null
  },
  {
   "id": "TFT19_Heartsteel19_Selector2",
@@ -2087,7 +2224,8 @@
   "desc": "Dùng lên một thành viên Heartsteel khác để cường hóa Kỹ Năng của tướng đó.\r\n\r\n{Set19.Trait.Heartsteel.Selected.Selected2Tooltip}",
   "stats": "",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/tft19_heartsteel19_selector2.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/tft19_heartsteel19_selector2.png",
+  "frame": null
  },
  {
   "id": "DA_Heavenscale19_DangerousItem",
@@ -2100,7 +2238,8 @@
   "desc": "Ngay lập tức nhận lượng XP bằng 20% Máu Người Chơi của bạn ({Set19.Trait.Heavenscale.Tooltip.PostDangerousTakenXPGained}? XP). Quái Thú Nuốt Chửng Mọi Bài Hát sẽ rình rập bạn trong phần còn lại của trận đấu. Nếu bạn thua 2 giao tranh người chơi liên tiếp, Quái Thú sẽ nuốt chửng BẠN!\r\n\r\nKhi bạn thắng giao tranh người chơi, nhận 4 XP, tăng lên 200 ở Cấp 10. Đạt Cấp 11 bằng cách nhận 999 XP để khai sáng Quái Thú và nhận lấy sức mạnh Thiên Cung.\r\n\r\nChỉ tướng Cổ Phong mới có thể trang bị vật phẩm này.",
   "stats": "20% SMCK 20% SMPT 15% Hút máu toàn phần 3 Hồi năng lượng",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_heavenscale19_dangerousitem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_heavenscale19_dangerousitem.png",
+  "frame": null
  },
  {
   "id": "DA_Heavenscale19_HeavenlyPrayer",
@@ -2113,7 +2252,8 @@
   "desc": "Mỗi vòng: mang 1 trang bị đề xuất ngẫu nhiên.\r\n\r\nChỉ tướng Cổ Phong mới có thể trang bị vật phẩm này.",
   "stats": "",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_heavenscale19_heavenlyprayer.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_heavenscale19_heavenlyprayer.png",
+  "frame": null
  },
  {
   "id": "DA_Hitmaker19_Emblem",
@@ -2131,7 +2271,8 @@
   "traits": [
    "DA_Hitmaker19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_hitmaker19_emblem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_hitmaker19_emblem.png",
+  "frame": null
  },
  {
   "id": "DA_IllBeats19_Emblem",
@@ -2149,7 +2290,8 @@
   "traits": [
    "DA_Illbeats19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_illbeats19_emblem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_illbeats19_emblem.png",
+  "frame": null
  },
  {
   "id": "DA_IonicSpark19_Emblem",
@@ -2167,7 +2309,8 @@
   "traits": [
    "DA_IonicSpark19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_ionicspark19_emblem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_ionicspark19_emblem.png",
+  "frame": null
  },
  {
   "id": "DA_IonicSpark19_PrismaticQuestItem",
@@ -2180,7 +2323,8 @@
   "desc": "Hãy trở thành fan số 1 của Ionic Spark!",
   "stats": "",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_ionicspark19_prismaticquestitem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_ionicspark19_prismaticquestitem.png",
+  "frame": null
  },
  {
   "id": "DA_Jazz19_Emblem",
@@ -2195,7 +2339,8 @@
   "traits": [
    "DA_Jazz19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_jazz19_emblem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_jazz19_emblem.png",
+  "frame": null
  },
  {
   "id": "DA_Juggernaut19_Emblem",
@@ -2210,7 +2355,8 @@
   "traits": [
    "DA_Juggernaut19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_juggernaut19_emblem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_juggernaut19_emblem.png",
+  "frame": null
  },
  {
   "id": "DA_KDA19_Emblem",
@@ -2228,7 +2374,8 @@
   "traits": [
    "DA_KDA19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_kda19_emblem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_kda19_emblem.png",
+  "frame": null
  },
  {
   "id": "DA_KDA19_PrismaticQuestItem",
@@ -2241,7 +2388,8 @@
   "desc": "Đạt 21 cấp sao K/DA!",
   "stats": "",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_kda19_prismaticquestitem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_kda19_prismaticquestitem.png",
+  "frame": null
  },
  {
   "id": "DA_Manager19_Emblem",
@@ -2256,7 +2404,8 @@
   "traits": [
    "DA_Manager19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_manager19_emblem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_manager19_emblem.png",
+  "frame": null
  },
  {
   "id": "DA_Mosher19_Emblem",
@@ -2274,7 +2423,8 @@
   "traits": [
    "DA_Mosher19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_mosher19_emblem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_mosher19_emblem.png",
+  "frame": null
  },
  {
   "id": "DA_Oceansong19_Emblem",
@@ -2292,7 +2442,8 @@
   "traits": [
    "DA_OceanSong19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_oceansong19_emblem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_oceansong19_emblem.png",
+  "frame": null
  },
  {
   "id": "DA_Pentakill19_Emblem",
@@ -2310,7 +2461,8 @@
   "traits": [
    "DA_Pentakill19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_pentakill19_emblem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_pentakill19_emblem.png",
+  "frame": null
  },
  {
   "id": "DA_Pentakill19_PrismaticQuestItem",
@@ -2323,7 +2475,8 @@
   "desc": "Đạt một Pentakill!",
   "stats": "",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_pentakill19_prismaticquestitem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_pentakill19_prismaticquestitem.png",
+  "frame": null
  },
  {
   "id": "TFT_Emblem_CHANGEME",
@@ -2341,7 +2494,8 @@
   "traits": [
    "DA_Prodigy19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/tft_emblem_changeme.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/tft_emblem_changeme.png",
+  "frame": null
  },
  {
   "id": "DA_Renegade19_Emblem",
@@ -2359,7 +2513,8 @@
   "traits": [
    "DA_Renegade19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_renegade19_emblem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_renegade19_emblem.png",
+  "frame": null
  },
  {
   "id": "DA_Swiftstriker19_Emblem",
@@ -2377,7 +2532,8 @@
   "traits": [
    "DA_Swiftstriker19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_swiftstriker19_emblem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_swiftstriker19_emblem.png",
+  "frame": null
  },
  {
   "id": "DA_TrueDamage19_Emblem",
@@ -2392,7 +2548,8 @@
   "traits": [
    "DA_TrueDamage19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_truedamage19_emblem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_truedamage19_emblem.png",
+  "frame": null
  },
  {
   "id": "DA_TrueDamage19_PrismaticQuestItem",
@@ -2405,7 +2562,8 @@
   "desc": "Viết 1 bản remix True Damage!",
   "stats": "",
   "traits": [],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_truedamage19_prismaticquestitem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_truedamage19_prismaticquestitem.png",
+  "frame": null
  },
  {
   "id": "DA_Virtuosos19_Emblem",
@@ -2423,6 +2581,7 @@
   "traits": [
    "DA_Virtuosos19"
   ],
-  "icon": "https://cdn.metatft.com/file/metatft/items/da_virtuosos19_emblem.png"
+  "icon": "https://cdn.metatft.com/file/metatft/items/da_virtuosos19_emblem.png",
+  "frame": null
  }
 ]

@@ -21,7 +21,7 @@ Tất cả ở `data/set19/` (tạo bởi `scripts/update-data.mjs`, nguồn Met
 | `augments.json` | Lõi: `rarity` (Silver/Gold/Prismatic), `tags`, `traits` liên quan, `desc` |
 | `comps.json` | Đội hình mạnh: `units`, `carries`, `builds` (đồ của chủ lực + hạng TB), `avg` (hạng trung bình, thấp = tốt), `count`, `tier` S–D, `levelling` (lvl 5/6/7 = reroll; Standard; Fast 8/9), `extraUnits`, `counters` (khắc chế: `{id, d, s}`, d = hạng đổi khi sảnh có đội `id`, dương = tệ hơn, s = độ giống), `selfMirror`, `positions` (ô hay đặt của từng tướng, cell 1..28, hàng = floor((cell-1)/7), 0 = hàng cuối, 3 = hàng đầu), `path` (lộ trình theo cấp: `path["5"] = { stage: "3-2", boards: [{units, avg, win, count}, ...] }`, phần tử đầu là bàn chính) |
 | `unitItems.json` | Theo từng tướng: đồ hay lên nhất (`items` có `avg`) và bộ 3 món tốt (`builds`) |
-| `itemHolders.json` | Tạo tác / ấn (rank): `items[itemId] = {avg, pick, holders: [{u, n, avg, d}]}`; `d` âm = tướng đó cầm món này về hạng tốt hơn thường ngày. Chỉ tin `n ≥ 60`. Dùng khi khuyên đưa tạo tác / ấn cho ai. |
+| `itemHolders.json` | Tạo tác / ấn / đồ Ánh Sáng (rank): `items[itemId] = {avg, pick, holders: [{u, n, avg, d}]}`; `d` âm = tướng đó cầm món này về hạng tốt hơn thường ngày. Chỉ tin `n ≥ 60`. Dùng khi khuyên đưa tạo tác / ấn cho ai. |
 | `web/guides.js` | **Đội tự ghi** từ bài hướng dẫn người dùng lưu (`window.TFT_GUIDES`): `units`, `carries`, `tanks`, `extraUnits`, `positions` (ô 1..28), `levelling`, `steps` (cách chơi, mở khoá), `source`. Không có số liệu hạng. |
 
 - Tìm bằng Grep theo tên (Việt hoặc Anh) hay id, **không đọc nguyên file lớn**. Ví dụ: Grep `"nameEn": "Jinx"` trong `data/set19/units.json` với vài dòng sau.

@@ -190,6 +190,8 @@ function buildItems(en, vi) {
       stats: resolveText(v.statLine || i.statLine, i),
       traits: i.associatedTraits || [],
       icon: icon('items', i.apiName),
+      // Khung viền game chồng lên ảnh (Ánh Sáng: vàng, Tạo tác: cam). Ảnh đồ Ánh Sáng trên CDN giống hệt đồ thường.
+      frame: i.overlays?.[0]?.url ? `${CDN}/${i.overlays[0].url}` : null,
     };
   }).filter(i => i.name);
 }
@@ -364,7 +366,7 @@ function buildUnitItems(comps) {
   return out;
 }
 
-// Tướng cầm tạo tác / ấn: số liệu từng cặp tướng + món từ MetaTFT Data Explorer (chỉ có ở rank, queue 1100).
+// Tướng cầm tạo tác / ấn / đồ Ánh Sáng: số liệu từng cặp tướng + món từ MetaTFT Data Explorer (chỉ có ở rank, queue 1100).
 // d = hạng TB khi cầm món đó − hạng TB thường ngày của tướng đó (âm = cầm vào tốt hơn).
 const RANKS = 'CHALLENGER,DIAMOND,EMERALD,GRANDMASTER,MASTER,PLATINUM';
 const EXPLORER_DAYS = 3;
@@ -373,7 +375,7 @@ async function fetchItemHolders(items) {
   const base = await getJson('https://api-hc.metatft.com/tft-comps-api/unit_items_processed').catch(e => { console.warn('Không tải được unit_items_processed:', e.message); return null; });
   if (!base || base.tft_set !== `TFTSet${SET}`) { console.warn('Số liệu tướng cầm đồ chưa có Set này, bỏ qua.'); return null; }
   const unitAvg = Object.fromEntries(Object.values(base.units || {}).map(u => [u.unit, u.avg]));
-  const targets = items.filter(i => i.kind === 'artifact' || i.kind === 'emblem');
+  const targets = items.filter(i => ['artifact', 'emblem', 'radiant'].includes(i.kind));
   const url = id => `https://api-hc.metatft.com/tft-explorer-api/unit_items_unique?formatnoarray=true&compact=true&queue=1100&patch=current&days=${EXPLORER_DAYS}&rank=${RANKS}&permit_filter_adjustment=true&item_unique=${encodeURIComponent(id + '-1')}`;
   const out = {}; let fail = 0, patch = null;
   let next = 0;

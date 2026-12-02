@@ -126,6 +126,7 @@ main { padding: 14px 18px 20px; }
 .units-row { display: flex; gap: 4px; flex-wrap: wrap; align-items: flex-start; }
 .it { width: 22px; height: 22px; border-radius: 4px; border: 1px solid #000; cursor: pointer; vertical-align: middle; }
 .ucell .it { width: 16px; height: 16px; border-radius: 3px; }
+.it.framed { background-size: cover; background-position: center; }
 .it.md { width: 32px; height: 32px; } .it.lg { width: 44px; height: 44px; border-radius: 8px; }
 .icons { display: inline-flex; gap: 4px; flex-wrap: wrap; align-items: center; }
 
@@ -205,6 +206,8 @@ main { padding: 14px 18px 20px; }
 .hchip.good { border-color: var(--good); } .hchip.good small { color: var(--good); }
 .hchip.bad { border-color: var(--bad); } .hchip.bad small { color: var(--bad); }
 .build-row.few { opacity: .55; }
+.sp-line { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 0 0 6px 30px; }
+.sp-line .sub-title { margin: 0 6px 0 0; min-width: 62px; }
 
 /* ---------- Cửa hàng đọc từ màn hình (OCR) ---------- */
 .shop .hint-inline { text-transform: none; letter-spacing: 0; font-weight: 500; }
