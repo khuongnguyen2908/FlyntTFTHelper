@@ -42,7 +42,7 @@ for (let s = 2; s <= 7; s++) for (let r = 1; r <= 7; r++) ROUNDS.push(`${s}-${r}
 
 const KEY = 'tft-helper-state-v1';
 const state = Object.assign(
-  { mine: [], contested: [], comps: {}, augs: [], augAt: {}, unlocked: [], done: [], stage: '', level: 5, gold: 20, hp: 100, target: null },
+  { mine: [], contested: [], comps: {}, emblems: {}, augs: [], augAt: {}, unlocked: [], done: [], stage: '', level: 5, gold: 20, hp: 100, target: null },
   (() => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } })()
 );
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch {} };
@@ -55,7 +55,8 @@ if (!(state.activeOpp >= 0 && state.activeOpp < 7)) state.activeOpp = 0;
 function syncContested() { state.contested = [...new Set(state.opponents.flatMap(o => o.units))]; }
 syncContested();
 // Bộ lọc giao diện (không lưu)
-const ui = { pathLevel: null, pathAlt: false, posFull: false, poolCost: 0, compLevel: '', unitCost: 0, unitTrait: '', traitType: '', itemKind: 'craftable', augRarity: '', augTag: '' };
+if (!state.emblems || typeof state.emblems !== 'object') state.emblems = {};
+const ui = { pathLevel: null, pathAlt: false, posFull: false, poolCost: 0, compLevel: '', compSort: '', unitCost: 0, unitTrait: '', traitType: '', itemKind: 'craftable', augRarity: '', augTag: '' };
 
 // =====================================================================
 // Tiện ích
@@ -219,6 +220,85 @@ function LOBBY() { const k = JSON.stringify(state.opponents); if (k !== _lobbyKe
 const holders = id => state.opponents.filter(o => o.units.includes(id)).length;
 const signed = d => (d > 0 ? '+' : '') + d.toFixed(2);
 
+// ---------- Ấn và lõi theo tộc hệ ----------
+const EMBLEMS = D.items.filter(i => i.kind === 'emblem' && i.traits?.length && T.has(i.traits[0])).sort((a, b) => a.name.localeCompare(b.name));
+const EMBLEM_OF_TRAIT = new Map(EMBLEMS.map(e => [e.traits[0], e.id]));
+// Tộc hệ tính mốc theo tổng số sao (không theo số tướng): ước mỗi tướng 2 sao.
+const STAR_TRAITS = new Set(['DA_KDA19']);
+// Lõi cho sẵn 1 ấn của tộc hệ (Vương Miện / Vòng Tròn, Tiến Trình Quản Lý...).
+const augEmblem = a => a && a.traits?.length === 1 && /Nhận 1 Ấn/i.test(a.desc || '') ? EMBLEM_OF_TRAIT.get(a.traits[0]) : null;
+// Ấn đang có: { itemId: { n, from: [nguồn] } } = ấn tự chọn + ấn từ lõi.
+function myEmblems() {
+  const out = {};
+  Object.entries(state.emblems).forEach(([id, n]) => { if (n > 0 && I.has(id)) out[id] = { n, from: [] }; });
+  state.augs.forEach(aid => {
+    const a = A.get(aid), id = augEmblem(a); if (!id) return;
+    out[id] = out[id] || { n: 0, from: [] }; out[id].n++; out[id].from.push(a.name);
+  });
+  return out;
+}
+const myTraitAugs = () => state.augs.map(id => A.get(id)).filter(a => a && a.traits?.length);
+const fitInput = () => Object.keys(myEmblems()).length > 0 || myTraitAugs().length > 0;
+// Ấn nào giúp đội c lên mốc tộc hệ mới. Trả { used, total, rows: [{emblem, trait, n, ok, why, holders}], augHit }
+function emblemFit(c, E = myEmblems()) {
+  const units = [...new Set(c.units)];
+  const rows = []; let used = 0, total = 0;
+  for (const [eid, { n: e }] of Object.entries(E)) {
+    const tid = I.get(eid).traits[0], t = T.get(tid);
+    const has = units.filter(u => U.get(u)?.traits.includes(tid));
+    const free = units.filter(u => !U.get(u)?.traits.includes(tid));
+    const star = STAR_TRAITS.has(tid);
+    // Mốc có hiệu ứng khác mốc trước (vd Ngoại Đạo 2 và 3 giống nhau thì 2→3 không tính là lên mốc).
+    const steps = []; let prev = null;
+    [...t.steps].filter(s => s.min).sort((a, b) => a.min - b.min).forEach(s => {
+      const d = String(s.desc || '').replace(/^\(\d+\)\s*/, '').trim();
+      if (d !== prev && !steps.includes(s.min)) steps.push(s.min);
+      prev = d;
+    });
+    // Tộc tính theo sao: hiện ~2 sao / tướng; sau khi thêm ấn ước ~2,5 sao / tướng (có vài tướng 3★).
+    const lvNow = n => steps.filter(m => (star ? n * 2 : n) >= m).length;
+    const lvMax = n => steps.filter(m => (star ? Math.floor(n * 2.5) : n) >= m).length;
+    const n0 = has.length;
+    // Người cầm ấn: tướng trong đội chưa mang tộc này, hoặc thêm 1 tướng ở cấp sau.
+    const k = Math.min(e, free.length + 1);
+    let need = 0;
+    if (lvMax(n0 + k) > lvNow(n0)) { need = 1; while (lvMax(n0 + need) < lvMax(n0 + k)) need++; }
+    const holders = free.filter(u => !c.carries.includes(u))
+      .sort((a, b) => (/Đỡ Đòn/.test(U.get(b)?.role || '') - /Đỡ Đòn/.test(U.get(a)?.role || '')) || (U.get(b)?.cost || 0) - (U.get(a)?.cost || 0));
+    const why = need ? (star ? `${n0}→${n0 + need} tướng (+${need * 2}–${need * 3}★)` : `${n0}→${n0 + need}`)
+      : !steps.length ? 'không có mốc'
+      : lvNow(n0) === steps.length ? 'đã đủ mốc cao nhất'
+      : star ? `~${Math.floor((n0 + k) * 2.5)}★/${steps.find(m => m > Math.floor((n0 + k) * 2.5))}★, chưa tới mốc`
+      : `${n0 + k}/${steps.find(m => m > n0 + k)}, chưa tới mốc`;
+    // Giá trị: ấn làm lên mốc càng cao càng đáng (mốc đạt được / số mốc).
+    const value = need ? lvMax(n0 + need) / steps.length : 0;
+    rows.push({ emblem: eid, trait: tid, e, ok: need, why, value, holders: holders.length ? holders : free, extra: need > free.length });
+    used += need; total += e;
+  }
+  rows.sort((a, b) => b.ok - a.ok || b.value - a.value);
+  const value = rows.reduce((s, r) => s + r.value, 0);
+  const cTraits = new Set((c.traits || []).map(t => t.id));
+  const augHit = myTraitAugs().filter(a => a.traits.some(t => cTraits.has(t)));
+  return { used, total, value, rows, augHit };
+}
+// Xếp hạng đội theo ấn + lõi: số ấn dùng được > mốc đạt được cao > số lõi hợp > hạng TB.
+function fitRank(list) {
+  const E = myEmblems();
+  return list.map(c => ({ c, f: emblemFit(c, E) }))
+    .sort((a, b) => b.f.used - a.f.used || b.f.augHit.length - a.f.augHit.length || Math.round((b.f.value - a.f.value) * 4) || (a.c.avg ?? 4.5) - (b.c.avg ?? 4.5));
+}
+function emblemFitHtml(f) {
+  const em = f.rows.map(r => {
+    const t = T.get(r.trait), cnt = r.e > 1 ? ` ×${r.e}` : '';
+    const who = r.holders[0] ? esc(uname(r.holders[0])) : 'tướng thêm ở cấp sau';
+    const tip = r.holders.length ? `Gắn cho: ${r.holders.slice(0, 3).map(uname).join(', ')}${r.extra ? ' + 1 tướng thêm ở cấp sau' : ''}` : 'Mọi tướng trong đội đã mang tộc này: gắn cho tướng thêm ở cấp sau (không mang tộc này)';
+    if (r.ok) return `<span class="emfit ok" data-tip-text="${esc(t.name)} ${esc(r.why)}. ${esc(tip)}">${iIcon(r.emblem)}✓ ${esc(t.name)}${cnt} ${esc(r.why)} → <b>${who}</b></span>`;
+    return `<span class="emfit no">${iIcon(r.emblem)}✗ ${esc(t.name)}${cnt}: ${esc(r.why)}</span>`;
+  }).join('');
+  const au = f.augHit.map(a => `<span class="emfit ok">✨ ${esc(a.name)}</span>`).join('');
+  return em || au ? `<div class="emfits">${em}${au}</div>` : '';
+}
+
 function scoreComp(c, L) {
   const mine = new Set(state.mine), cont = new Set(state.contested);
   let s = 0; const why = [];
@@ -238,6 +318,11 @@ function scoreComp(c, L) {
   }
   const augTraits = new Set(state.augs.flatMap(a => A.get(a)?.traits || []));
   if (c.traits.some(t => augTraits.has(t.id))) { s += 3; why.push('✨ hợp lõi'); }
+  if (Object.keys(myEmblems()).length) {
+    const f = emblemFit(c);
+    s += f.used * 3;
+    if (f.total) why.push(`<span class="${f.used ? 'good' : 'bad'}">💎 ${f.used}/${f.total} ấn</span>`);
+  }
   if (c.avg != null) s += (4.5 - c.avg) * 2;
   const li = lobbyImpact(c, L);
   if (li.parts.length) {
@@ -420,6 +505,16 @@ function renderComponents() {
     return `<div class="comp-btn ${n ? 'has' : ''}" data-comp="${esc(c.id)}" data-tipitem="${esc(c.id)}">${n ? `<span class="cnt">${n}</span>` : ''}<img src="${esc(c.icon)}" alt=""></div>`;
   }).join('');
 }
+function renderEmblems() {
+  const E = myEmblems();
+  $('#emblem-picker').innerHTML = EMBLEMS.map(e => {
+    const n = state.emblems[e.id] || 0, fromAug = (E[e.id]?.n || 0) - n;
+    const tip = fromAug > 0 ? ` data-tip-text="${esc(e.name)}: +${fromAug} từ lõi ${esc(E[e.id].from.join(', '))}"` : ` data-tipitem="${esc(e.id)}"`;
+    return `<div class="comp-btn ${n || fromAug ? 'has' : ''} ${fromAug > 0 ? 'aug' : ''}" data-emblem="${esc(e.id)}"${tip}>${n + fromAug ? `<span class="cnt">${n + fromAug}</span>` : ''}<img src="${esc(e.icon)}" alt=""></div>`;
+  }).join('');
+  const total = Object.values(E).reduce((s, x) => s + x.n, 0);
+  $('#emblem-count').textContent = total ? total : '';
+}
 function renderAugChosen() {
   $('#aug-chosen').innerHTML = state.augs.map((id, i) => A.get(id) ? augChip(A.get(id), '', i) : '').join('');
 }
@@ -463,6 +558,7 @@ function suggCard(r, opt = {}) {
     <span class="tier ${esc(c.tier)}">${esc(c.tier)}</span>
     <div class="info">
       <div class="name">${esc(c.name)} <span class="pill">${esc(c.levellingVi)}</span> ${avgPill(c)}</div>
+      ${opt.fit ? emblemFitHtml(opt.fit) : ''}
       ${a && !a.empty ? `<div class="mini"><div class="mbar ${a.verdict[0]}"><i style="width:${a.match}%"></i></div><span class="verdict ${a.verdict[0]}" style="font-size:12.5px">${a.match}%</span><span class="why">${r.why.join(' · ')}</span></div>` : ''}
       ${compUnitsRow(c, { mine, cont, dimMissing: a && !a.empty })}
     </div>
@@ -780,6 +876,13 @@ function remindersHtml() {
   </div>`;
 }
 
+function fitSectionHtml() {
+  if (!fitInput()) return '';
+  const E = myEmblems(), nE = Object.values(E).reduce((s, x) => s + x.n, 0);
+  const top = fitRank(D.comps.filter(c => c.tier !== '?')).slice(0, 5);
+  return `<div class="section-title">💎 Đội hợp ấn & lõi <span class="muted" style="font-size:12px;font-weight:400">${nE ? nE + ' ấn' : ''}${nE && myTraitAugs().length ? ' · ' : ''}${myTraitAugs().length ? myTraitAugs().length + ' lõi tộc hệ' : ''} · ✓ = ấn làm lên mốc tộc hệ, → gắn cho ai</span></div>
+    ${top.map(r => suggCard({ c: r.c, why: [] }, { fit: r.f })).join('')}`;
+}
 function renderOutput() {
   const out = $('#board-output');
   const target = state.target && D.comps.find(c => c.id === state.target);
@@ -793,6 +896,7 @@ function renderOutput() {
         <div class="steps3"><div><b>1. Tướng</b>Bấm trái: của bạn · bấm phải: nhà khác đang tranh. Gõ tên + Enter cho nhanh.</div>
         <div><b>2. Mảnh đồ</b>Bấm trái thêm, bấm phải bớt.</div><div><b>3. Nhắm đội</b>Bấm 🎯 Nhắm để xem kế hoạch chi tiết và copy mã đội.</div></div></div>
       <div class="card"><div class="card-title">📋 Bước tiếp theo</div>${linesHtml(tempoLines(null))}</div>
+      ${fitSectionHtml()}
       <div class="section-title">Đội mạnh nhất hiện tại</div>${top.map(r => suggCard(r)).join('')}`;
     return;
   }
@@ -802,6 +906,7 @@ function renderOutput() {
       <div class="card"><div class="card-title">📋 Bước tiếp theo</div>${linesHtml(tempoLines(null))}</div>
       <div class="card"><div class="card-title">🔷 Tộc hệ đang có</div>${traitChipsFor(state.mine) || '<span class="muted">Chưa chọn tướng.</span>'}</div>
     </div>
+    ${fitSectionHtml()}
     <div class="section-title">Đội hợp nhất lúc này</div>
     ${ranked.map(r => suggCard(r, { analysis: targetAnalysis(r.c) })).join('')}
     ${now.length ? `<div class="card"><div class="card-title">🧩 Ghép được ngay</div>${now.map(recipeHtml).join('')}</div>` : ''}`;
@@ -930,7 +1035,7 @@ function shopCardHtml() {
   </div>`;
 }
 
-function renderBoardState() { renderSteppers(); renderTrays(); renderComponents(); renderAugChosen(); markPool(); renderOutput(); }
+function renderBoardState() { renderSteppers(); renderTrays(); renderComponents(); renderEmblems(); renderAugChosen(); markPool(); renderOutput(); }
 function renderBoard() { renderPool(); renderBoardState(); }
 
 // Bấm tướng chưa có: thêm; đã có: bỏ. Trả về true nếu vừa thêm.
@@ -992,8 +1097,8 @@ function bindBoard() {
     if (name && name.trim()) { state.opponents[i].name = name.trim().slice(0, 24); save(); renderOpps(); renderOutput(); }
   });
   $('#new-game').addEventListener('click', () => {
-    if (!confirm('Bắt đầu ván mới? Sẽ xoá tướng, mảnh đồ, lõi, đội đang nhắm và các dấu đã xong / đã mở khoá.')) return;
-    Object.assign(state, { mine: [], contested: [], opponents: newOpponents(), activeOpp: 0, comps: {}, augs: [], augAt: {}, unlocked: [], done: [], stage: '1-2', level: 1, gold: 0, hp: 100, target: null, liveInfo: null });
+    if (!confirm('Bắt đầu ván mới? Sẽ xoá tướng, mảnh đồ, ấn, lõi, đội đang nhắm và các dấu đã xong / đã mở khoá.')) return;
+    Object.assign(state, { mine: [], contested: [], opponents: newOpponents(), activeOpp: 0, comps: {}, emblems: {}, augs: [], augAt: {}, unlocked: [], done: [], stage: '1-2', level: 1, gold: 0, hp: 100, target: null, liveInfo: null });
     ui.pathLevel = null; save(); renderBoard(); toast('🆕 Đã bắt đầu ván mới', 2000);
   });
   $('#clear-units').addEventListener('click', () => { state.mine = []; state.opponents.forEach(o => { o.units = []; }); syncContested(); save(); renderBoardState(); });
@@ -1008,6 +1113,18 @@ function bindBoard() {
     const el = e.target.closest('[data-comp]'); if (!el) return; e.preventDefault();
     const id = el.dataset.comp; state.comps[id] = Math.max(0, (state.comps[id] || 0) - 1); save(); renderComponents(); renderOutput();
   });
+  // Ấn
+  const emb = $('#emblem-picker');
+  const emblemChanged = () => { save(); renderEmblems(); renderOutput(); if ($('#tab-comps').classList.contains('active')) renderComps(); };
+  emb.addEventListener('click', e => {
+    const el = e.target.closest('[data-emblem]'); if (!el) return;
+    state.emblems[el.dataset.emblem] = (state.emblems[el.dataset.emblem] || 0) + 1; emblemChanged();
+  });
+  emb.addEventListener('contextmenu', e => {
+    const el = e.target.closest('[data-emblem]'); if (!el) return; e.preventDefault();
+    const id = el.dataset.emblem; state.emblems[id] = Math.max(0, (state.emblems[id] || 0) - 1); if (!state.emblems[id]) delete state.emblems[id]; emblemChanged(); hideTip();
+  });
+  $('#clear-emblems').addEventListener('click', () => { state.emblems = {}; emblemChanged(); });
   // Steppers
   const st = $('#steppers');
   st.addEventListener('click', e => {
@@ -1036,21 +1153,21 @@ function bindBoard() {
     sug.innerHTML = list.map((a, i) => `<div data-add-aug="${esc(a.id)}" class="${i === 0 ? 'sel' : ''}"><span>${esc(a.name)}</span><span class="muted">${RARITY_VI[a.rarity] || ''}</span></div>`).join('');
     sug.classList.toggle('show', list.length > 0);
   });
-  const addAug = id => { if (!state.augs.includes(id)) { state.augs.push(id); state.augAt[id] = state.stage || null; } as.value = ''; sug.classList.remove('show'); save(); renderAugChosen(); renderOutput(); };
+  const addAug = id => { if (!state.augs.includes(id)) { state.augs.push(id); state.augAt[id] = state.stage || null; } as.value = ''; sug.classList.remove('show'); save(); renderAugChosen(); renderEmblems(); renderOutput(); };
   as.addEventListener('keydown', e => { if (e.key === 'Enter') { const f = sug.querySelector('[data-add-aug]'); if (f) addAug(f.dataset.addAug); } if (e.key === 'Escape') { as.value = ''; sug.classList.remove('show'); } });
   as.addEventListener('blur', () => setTimeout(() => sug.classList.remove('show'), 150));
   sug.addEventListener('mousedown', e => { const el = e.target.closest('[data-add-aug]'); if (el) { e.preventDefault(); addAug(el.dataset.addAug); } });
   $('#aug-chosen').addEventListener('click', e => {
     const el = e.target.closest('[data-rm-aug]'); if (!el) return;
     const [rm] = state.augs.splice(Number(el.dataset.rmAug), 1); if (rm) { delete state.augAt[rm]; state.done = state.done.filter(k => k !== 'aug:' + rm); }
-    save(); renderAugChosen(); renderOutput(); hideTip();
+    save(); renderAugChosen(); renderEmblems(); renderOutput(); hideTip();
   });
 }
 
 // =====================================================================
 // Tab Đội hình mạnh
 // =====================================================================
-function compCard(c) {
+function compCard(c, fit = null) {
   return `<div class="card comp-card">
     <div class="head"><span class="tier ${esc(c.tier)}">${esc(c.tier)}</span><span class="name">${esc(c.name)}</span>
       <span class="pill">${esc(c.levellingVi)}</span><span class="spacer"></span>
@@ -1058,6 +1175,7 @@ function compCard(c) {
       <button class="icon-btn" data-comp-detail="${esc(c.id)}" data-tip-text="Xem chi tiết">ⓘ</button></div>
     ${c.guide ? `<div class="icons" style="margin-top:6px">${GUIDE_PILL}<span class="pill">${esc(c.levelling)}</span><span class="muted" style="font-size:12px">${esc(c.guide.source || '')}</span></div>`
       : `<div class="icons" style="margin-top:6px"><span class="pill">hạng TB <b>${fmt(c.avg)}</b></span><span class="pill">${(c.count || 0).toLocaleString('vi-VN')} trận</span><span class="pill">tỉ lệ chơi <b>${pct(c.share)}</b></span></div>`}
+    ${fit ? emblemFitHtml(fit) : ''}
     ${compUnitsRow(c)}
     <div>${traitChipsFor(c.units, true)}</div>
   </div>`;
@@ -1070,8 +1188,14 @@ function renderComps() {
     c.traits.some(t => norm(T.get(t.id)?.name).includes(q) || norm(T.get(t.id)?.nameEn).includes(q))));
   const isPbe = String(D.meta.compsQueue).toUpperCase() === 'PBE';
   $('#comps-note').innerHTML = `ⓘ Số liệu ${isPbe ? 'PBE' : 'rank'} (${esc(D.meta.compsSet)}), ${(D.meta.compsGames || 0).toLocaleString('vi-VN')} lượt chơi. Bậc S–D theo hạng trung bình (thấp = tốt).${isPbe ? ' Ở PBE số liệu còn dao động.' : ''}${GUIDE_COMPS.length ? ` 📒 = đội tự ghi từ bài hướng dẫn (${GUIDE_COMPS.length}), không có số liệu.` : ''}`;
-  const sorted = [...list.filter(c => c.guide), ...list.filter(c => !c.guide)];
-  $('#comp-list').innerHTML = sorted.map(compCard).join('') || '<p class="muted">Không có đội nào khớp.</p>';
+  const hasFit = fitInput();
+  if (!hasFit) ui.compSort = '';
+  $('#comp-sort').innerHTML = hasFit ? chipsHtml([['', 'Mặc định'], ['fit', '💎 Theo ấn & lõi của tôi']], ui.compSort)
+    : '<span class="chip off" data-tip-text="Chọn ấn (💎) hoặc lõi tộc hệ ở tab Tình huống để sắp đội theo ấn & lõi">💎 Theo ấn & lõi của tôi</span>';
+  const E = hasFit ? myEmblems() : null;
+  const rows = ui.compSort === 'fit' ? fitRank(list)
+    : [...list.filter(c => c.guide), ...list.filter(c => !c.guide)].map(c => ({ c, f: hasFit ? emblemFit(c, E) : null }));
+  $('#comp-list').innerHTML = rows.map(r => compCard(r.c, r.f)).join('') || '<p class="muted">Không có đội nào khớp.</p>';
 }
 function compDetail(id) {
   const c = D.comps.find(x => x.id === id); if (!c) return;
@@ -1366,6 +1490,7 @@ function init() {
   // Chip lọc ở các tab
   const chipBind = (sel, key, fn, num = false) => $(sel).addEventListener('click', e => { const c = e.target.closest('.chip'); if (c) { ui[key] = num ? Number(c.dataset.v) : c.dataset.v; fn(); } });
   chipBind('#comp-level', 'compLevel', renderComps);
+  $('#comp-sort').addEventListener('click', e => { const c = e.target.closest('.chip[data-v]'); if (c) { ui.compSort = c.dataset.v; renderComps(); } });
   chipBind('#unit-cost', 'unitCost', renderUnits, true);
   chipBind('#unit-trait', 'unitTrait', renderUnits);
   chipBind('#trait-type', 'traitType', renderTraits);

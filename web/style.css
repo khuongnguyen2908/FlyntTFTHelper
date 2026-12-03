@@ -89,6 +89,17 @@ main { padding: 14px 18px 20px; }
 .comp-btn:hover img { opacity: .9; }
 .comp-btn.has { border-color: var(--gold); background: #2a2413; } .comp-btn.has img { opacity: 1; }
 .comp-btn .cnt { position: absolute; top: -7px; right: -7px; background: var(--gold); color: #1a1408; border-radius: 10px; font-weight: 800; font-size: 12px; min-width: 20px; padding: 0 5px; text-align: center; box-shadow: 0 1px 4px #000a; }
+.components.emblems { grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 4px; margin-top: 4px; }
+.components.emblems .comp-btn { padding: 2px; aspect-ratio: auto; height: 32px; }
+.components.emblems .comp-btn img { width: auto; height: 100%; max-width: 100%; }
+.components.emblems .comp-btn .cnt { top: -6px; right: -6px; font-size: 11px; min-width: 16px; padding: 0 4px; }
+.comp-btn.aug { border-color: var(--hex); }
+#comp-sort .chip.off { opacity: .5; cursor: help; }
+.emfits { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.emfit { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; padding: 1px 7px 1px 2px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg2); }
+.emfit .it { width: 18px; height: 18px; }
+.emfit.ok { border-color: #2c6b45; color: var(--good); } .emfit.ok b { color: var(--text); }
+.emfit.no { color: var(--dim); }
 .aug-pick { position: relative; margin-top: 8px; }
 .aug-pick .input { width: 100%; }
 .suggest { position: absolute; left: 0; right: 0; top: 40px; z-index: 5; background: var(--panel2); border: 1px solid var(--line2); border-radius: 8px; max-height: 220px; overflow: auto; display: none; }

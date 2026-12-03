@@ -10,7 +10,7 @@ Quy trình và lúc nào cần ghi: `.claude/skills/quy-trinh-lam-viec/SKILL.md`
 | Nhóm | Đọc khi | Các bài |
 |---|---|---|
 | 1. Dữ liệu | Sửa `scripts/update-data.mjs` hoặc dữ liệu trong `data/` | |
-| 2. Web | Sửa `web/` | CSS cũ bị lưu đệm khi thử; Nút bấm không thấy kết quả; Trình duyệt tích hợp không chạy JS của file:// |
+| 2. Web | Sửa `web/` | Thử bằng JS không đọc được biến của app.js; CSS cũ bị lưu đệm khi thử; Nút bấm không thấy kết quả; Trình duyệt tích hợp không chạy JS của file:// |
 | 3. Tư vấn | Sửa skill `tft-tu-van` hoặc khi tư vấn sai | Claude đọc ảnh quá chậm để dùng trong ván |
 | 4. Đọc màn hình | Sửa `scripts/ocr-live.ps1` | OCR Windows bỏ sót số đứng riêng |
 
@@ -28,6 +28,13 @@ Mẫu một bài (ghi vào đúng nhóm, mới nhất lên đầu nhóm; trùng 
 ## 1. Dữ liệu
 
 ## 2. Web
+
+### Thử bằng JS không đọc được biến của app.js
+- Ngày: 03/12/2026
+- Chuyện gì xảy ra: gọi `D.comps` / `emblemFit()` bằng công cụ chạy JS trên trang thử thì báo "D is not defined".
+- Nguyên nhân: công cụ chạy JS trong phạm vi riêng, không thấy các biến `const` / hàm ở cấp đầu của `app.js`.
+- Đã sửa thế nào: kiểm tra qua giao diện: bấm nút (`.click()`), gõ ô tìm (`dispatchEvent(new Event('input'))`) rồi đọc chữ trong DOM.
+- Lần sau tránh bằng cách: viết lệnh thử theo kiểu thao tác như người dùng + đọc DOM, không gọi biến của app.js.
 
 ### Thêm nút cạnh lưới làm cột trái tràn ngang ở 1366
 - Ngày: 20/11/2026

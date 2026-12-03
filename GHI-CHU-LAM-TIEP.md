@@ -1,4 +1,4 @@
-# Ghi chú làm tiếp (cập nhật 02/12/2026, lần 11)
+# Ghi chú làm tiếp (cập nhật 03/12/2026, lần 15)
 
 ## Mở dự án ở máy mới
 - Cài Node.js 18+ (máy hiện tại: Node 24.14). Python chỉ dùng để chạy server xem thử (không bắt buộc).
@@ -11,6 +11,11 @@
   - Web tra cứu 7 tab: Tình huống của tôi, Đội hình mạnh, Tướng, Tộc hệ, Trang bị, Lõi, Mẹo nhanh.
   - Skill tư vấn `tft-tu-van` (đọc ảnh chụp game).
   - Lần 2: nút Copy mã đội hình; khung "Đội đang nhắm" (mức khớp, việc nên làm, đồ cần, lõi hợp).
+  - Lần 15 (03/12/2026, đã push): 💎 Ấn đang có + đội theo ấn & lõi.
+    - Tab Tình huống: lưới 22 ấn dưới ô lõi (`#emblem-picker`, `state.emblems {itemId: n}`, trái thêm / phải bớt, Ván mới xoá). Lõi "Nhận 1 Ấn X" có 1 tộc hệ (Vương Miện / Vòng Tròn, Tiến Trình Quản Lý) tự tính thêm 1 ấn (`augEmblem`, viền xanh ngọc trên lưới).
+    - `emblemFit(c)` trong `web/app.js`: mỗi ấn = +1 tướng mang tộc, ✓ khi lên mốc có hiệu ứng khác mốc trước (mốc trùng chữ như Ngoại Đạo 2/3 bị gộp). Người cầm: tướng trong đội chưa mang tộc (ưu tiên Đỡ Đòn, không phải chủ lực), hết thì "tướng thêm ở cấp sau". K/DA (`STAR_TRAITS`) tính theo sao: hiện ~2★ / tướng, sau khi thêm ấn ~2,5★ / tướng (ước, không có số liệu).
+    - Khung "💎 Đội hợp ấn & lõi" (top 5, `fitSectionHtml`) hiện khi có ấn hoặc lõi tộc hệ; xếp `fitRank`: số ấn dùng được > số lõi tộc hệ hợp > mốc đạt cao > hạng TB. `scoreComp` cộng 3 điểm / ấn dùng được. Tab Đội hình mạnh: chip "💎 Theo ấn & lõi của tôi" (`ui.compSort`) và dòng ✓/✗ trên từng thẻ.
+    - Lõi chung (không gắn tộc hệ) không dùng để đề xuất (người dùng chọn). Đã thử 1920×1000 và 1366×768 trên server thử.
   - Lần 14 (02/12/2026, đã push):
     - Ảnh đồ Ánh Sáng trên CDN MetaTFT giống hệt đồ thường; game chồng khung viền. Script lấy `overlays[0].url` → `items[].frame` (`cdn.metatft.com/file/metatft/itemframes/...`). `iIcon` vẽ khung làm `src`, ảnh đồ làm `background-image` (vẫn 1 thẻ img, class `framed`). Có khung: Ánh Sáng (vàng), Tạo tác (cam), đồ Hỗ trợ.
     - Số liệu cầm đồ thêm 37 món Ánh Sáng (`fetchItemHolders` lấy artifact + emblem + radiant, 92 món).
